@@ -75,14 +75,25 @@
 <!-- 头部导航栏 -->
 <header class="sticky top-0 z-40 bg-brand-cream/80 backdrop-blur-md border-b border-brand-moss/50 px-4 lg:px-8 py-4 transition-all duration-300">
     <div class="max-w-7xl mx-auto flex items-center justify-between">
-        <!-- 品牌ロゴ -->
-        <a href="#" class="flex items-center space-x-2">
-            <div class="w-10 h-10 rounded-full bg-brand-forest flex items-center justify-center shadow-md">
-                <i class="fa-solid fa-seedling text-white text-lg"></i>
-            </div>
-            <div>
-                <span class="text-xl font-black tracking-wider text-brand-forest block">めぐりレシピ</span>
-                <span class="text-[10px] text-brand-terracotta font-bold tracking-widest uppercase block -mt-1">Meguri-Recipe</span>
+        <!-- 品牌ロゴ (applogo放在网页顶部，顶部变成绿色) -->
+        <a href="#" class="flex items-center">
+            <div class="h-10 flex items-center">
+                <svg class="h-10 w-auto" viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Chopsticks (Green) -->
+                    <line x1="20" y1="32" x2="68" y2="14" stroke="#2C6B4E" stroke-width="5.5" stroke-linecap="round"/>
+                    <line x1="24" y1="38" x2="72" y2="20" stroke="#2C6B4E" stroke-width="5.5" stroke-linecap="round"/>
+                    <!-- Bowl (Green) -->
+                    <path d="M15 48 C15 48 15 80 50 80 C85 80 85 48 85 48 H15Z" fill="#2C6B4E"/>
+                    <path d="M38 80 L42 86 H58 L62 80 Z" fill="#2C6B4E"/>
+                    <!-- Stripes (Cream/White) -->
+                    <path d="M28 54 C29 65 34 72 34 72" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M39 54 V75" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M50 54 V76" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M61 54 V75" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M72 54 C71 65 66 72 66 72" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                    <!-- Text (Green) -->
+                    <text x="100" y="65" fill="#2C6B4E" font-family="'Inter', 'Noto Sans JP', sans-serif" font-weight="900" font-size="24" letter-spacing="1">めぐりレシピ</text>
+                </svg>
             </div>
         </a>
 
@@ -94,9 +105,9 @@
             <a href="#features" class="hover:text-brand-forest transition-colors">独自UI/UXの特徴</a>
         </nav>
 
-        <!-- 头部按钮 -->
+        <!-- 头部按钮 (demo体验的按钮改成米白色) -->
         <div class="flex items-center space-x-4">
-            <a href="#simulator" class="bg-brand-forest hover:bg-brand-forestLight text-white px-5 py-2.5 rounded-full text-xs font-bold tracking-wider shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+            <a href="#simulator" class="bg-brand-cream border border-brand-forest/20 text-brand-forest hover:bg-brand-clay px-5 py-2.5 rounded-full text-xs font-bold tracking-wider shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
                 <i class="fa-solid fa-mobile-screen-button mr-2"></i>デモを体験する
             </a>
         </div>
@@ -127,7 +138,7 @@
 
             <p class="text-base sm:text-lg text-brand-charcoal/70 leading-relaxed max-w-2xl mx-auto lg:mx-0">
                 「何を作るか（レシピ）」を起点とし、不慣れな地方食材の調理ハードルを極限まで引き下げながら、
-                決済時に「ふるさと納税」へとシームレスに統合。日常の買い物动线の中で、誰でも無意識に地方応援を完了できる、全く新しいメニュー駆動型フードプラットフォーム。
+                決済時に「ふるさと納税」へとシームレスに統合。日常の買い物動線の中で、誰でも無意識に地方応援を完了できる、全く新しいレシピ駆動型フードプラットフォーム。
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
@@ -143,7 +154,7 @@
             <div class="pt-8 grid grid-cols-3 gap-4 border-t border-brand-moss/60 max-w-md mx-auto lg:mx-0">
                 <div>
                     <span class="block text-2xl font-black text-brand-forest">100%</span>
-                    <span class="block text-xs text-brand-charcoal/60">メニュー起点購入</span>
+                    <span class="block text-xs text-brand-charcoal/60">レシピ起点購入</span>
                 </div>
                 <div>
                     <span class="block text-2xl font-black text-brand-forest">0 Friction</span>
@@ -164,21 +175,37 @@
                     <div class="w-2.5 h-2.5 rounded-full bg-neutral-800 mr-4"></div>
                     <div class="w-12 h-1 bg-neutral-800 rounded-full"></div>
                 </div>
-                <!-- 预加载界面 -->
+                <!-- 预加载界面 (Splash Screen) -->
                 <div class="w-full h-full rounded-[32px] bg-brand-cream overflow-hidden relative flex flex-col pt-6">
                     <div class="p-4 flex-1 flex flex-col justify-between text-center">
-                        <div class="pt-8">
-                            <span class="text-[10px] bg-brand-moss text-brand-forest font-bold px-2.5 py-1 rounded-full uppercase">Meguri-Recipe</span>
-                            <h3 class="text-xl font-bold text-brand-charcoal mt-3">めぐりレシピ</h3>
-                            <p class="text-xs text-brand-charcoal/60 mt-2">畑と食卓を最短距離で繋ぐ</p>
+                        <div class="pt-8 space-y-3">
+                            <div class="flex justify-center">
+                                <span class="text-[10px] bg-brand-terracotta text-white font-bold px-3 py-1 rounded-full tracking-wider">Meguri-Recipe</span>
+                            </div>
+                            <h3 class="text-2xl font-black text-brand-forest mt-1 tracking-wider">めぐりレシピ</h3>
+                            <p class="text-xs text-brand-charcoal/60 mt-1">畑と食卓を最短距離で繋ぐ</p>
                         </div>
                         <div class="my-6 flex justify-center">
-                            <div class="w-32 h-32 rounded-full bg-brand-moss/50 flex items-center justify-center animate-bounce duration-1000">
-                                <i class="fa-solid fa-basket-shopping text-brand-forest text-5xl"></i>
+                            <!-- 正常颜色logo.svg (正常颜色是显示在启动页) -->
+                            <div class="w-24 h-24 rounded-full bg-brand-moss/40 flex items-center justify-center animate-bounce duration-1000 p-2">
+                                <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Chopsticks (Green) -->
+                                    <line x1="20" y1="32" x2="68" y2="14" stroke="#2C6B4E" stroke-width="5.5" stroke-linecap="round"/>
+                                    <line x1="24" y1="38" x2="72" y2="20" stroke="#2C6B4E" stroke-width="5.5" stroke-linecap="round"/>
+                                    <!-- Bowl (Green) -->
+                                    <path d="M15 48 C15 48 15 80 50 80 C85 80 85 48 85 48 H15Z" fill="#2C6B4E"/>
+                                    <path d="M38 80 L42 86 H58 L62 80 Z" fill="#2C6B4E"/>
+                                    <!-- Stripes (Cream/White) -->
+                                    <path d="M28 54 C29 65 34 72 34 72" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                                    <path d="M39 54 V75" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                                    <path d="M50 54 V76" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                                    <path d="M61 54 V75" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                                    <path d="M72 54 C71 65 66 72 66 72" stroke="#FAF8F5" stroke-width="4.5" stroke-linecap="round"/>
+                                </svg>
                             </div>
                         </div>
                         <div class="space-y-2 mb-4">
-                            <a href="#simulator" class="block w-full bg-brand-forest text-white py-2.5 rounded-xl text-xs font-bold shadow">
+                            <a href="#simulator" class="block w-full bg-brand-forest text-white py-2.5 rounded-xl text-xs font-bold shadow-md hover:bg-brand-forestLight transition">
                                 シミュレーターを起動
                             </a>
                             <p class="text-[10px] text-brand-charcoal/40">※ 下部スクロールで実際の画面遷移が試せます</p>
@@ -197,7 +224,7 @@
             <span class="text-brand-terracotta text-sm font-bold tracking-widest uppercase">The Pain Points & Concept</span>
             <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">食卓が抱える「2大ペイン」とデザインアプローチ</h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base">
-                日本の素晴らしい地方食材が、なぜ日常的に選ばれないのか。ふるさと納税がなぜ身近にならないのか。UXデザインの観点からボトルネックを解消します。
+                日本の素晴らしい地方食材が、なぜ日常的に選ばれないのか。ふるさと納税がなぜ身近にならないのか。UXデザイン of 観点からボトルネックを解消します。
             </p>
         </div>
 
@@ -210,8 +237,8 @@
                     </div>
                     <div class="space-y-2">
                         <span class="text-xs text-brand-terracotta font-bold">PAIN POINT 01</span>
-                        <h3 class="text-xl font-bold text-brand-charcoal">未知の地方食材に対する「調理の壁」</h3>
-                        <p class="text-xs text-brand-charcoal/50">日本の豊かな食材、旬の農産物に興味はあるが、どう食べていいか分からない。</p>
+                        <h3 class="text-xl font-bold text-brand-charcoal">未知の地方食材に対する「調理 of 壁」</h3>
+                        <p class="text-xs text-brand-charcoal/50">日本の豊かな食材、旬 of 農産物に興味はあるが、どう食べていいか分からない。</p>
                     </div>
                     <p class="text-sm text-brand-charcoal/70 leading-relaxed">
                         スーパーやECで珍しい食材（伝統野菜や特産品）を見かけても、「選び方・組み合わせ・調理法」が分からず、失敗を恐れて結局いつもと同じ定番食材に逃げてしまう。
@@ -220,7 +247,7 @@
                 <div class="mt-8 pt-6 border-t border-brand-moss/50 space-y-2">
                     <span class="text-xs text-brand-forest font-bold block">【めぐりレシピのUXアプローチ】</span>
                     <p class="text-xs text-brand-charcoal/70">
-                        <strong>メニュー駆動型（Recipe-First）の提案：</strong> 食材から選ばせるのではなく、AI診断やGachaで「1食分の献立」をまず提案。不慣れな食材もレシピの一部として自然に認知させ、ワンタップで定番食材への代替提案（置換）も可能に。
+                        <strong>レシピ駆動型（Recipe-First）の提案：</strong> 食材から選ばせるのではなく、レシピ診断やガチャで「1食分の献立」をまず提案。不慣れな食材もレシピの一部として自然に認知させ、ワンタップで定番食材への代替提案（置換）も可能。
                     </p>
                 </div>
             </div>
@@ -259,7 +286,7 @@
             <span class="text-brand-forest text-sm font-bold tracking-widest uppercase">INTERACTIVE PROTOTYPE</span>
             <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">プロダクト実機検証コンソール</h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base">
-                企画提案の主要な5画面＋コア機能（AI診断、食材置換、ふるさと納税スライド）が、実際のスマートフォン上で動くインタラクション。各画面をクリック、またはスマホ下部のナビゲーションで切り替えてお試しください。
+                企画提案の主要な5画面＋コア機能（レシピ診断、食材置換、ふるさと納税スライド）が、実際のスマートフォン上で動くインタラクション。各画面をクリック、またはスマホ下部のナビゲーションで切り替えてお試しください。
             </p>
         </div>
 
@@ -275,7 +302,7 @@
                     <ul class="space-y-3 text-xs text-brand-charcoal/80 leading-relaxed">
                         <li class="flex items-start gap-2">
                             <span class="w-5 h-5 bg-brand-forest/15 text-brand-forest font-bold rounded-full flex items-center justify-center flex-shrink-0">1</span>
-                            <span><strong>① AI診断 & Gacha（正中タブ）：</strong> 「診断」で今日食べたい食感やプチ不調を入力するか、「Gacha」でランダムにメニューを生成。</span>
+                            <span><strong>① レシピ診断 & ガチャ（正中タブ）：</strong> 「診断」で今日食べたい食感やプチ不調を入力するか、「ガチャ」でレシピを生成。</span>
                         </li>
                         <li class="flex items-start gap-2">
                             <span class="w-5 h-5 bg-brand-forest/15 text-brand-forest font-bold rounded-full flex items-center justify-center flex-shrink-0">2</span>
@@ -283,11 +310,11 @@
                         </li>
                         <li class="flex items-start gap-2">
                             <span class="w-5 h-5 bg-brand-forest/15 text-brand-forest font-bold rounded-full flex items-center justify-center flex-shrink-0">3</span>
-                            <span><strong>③ メニュー構造化カート（右から2番目）：</strong> 食材が店舗別ではなく「レシピ別」に綺麗にまとめられたカートへ移動。</span>
+                            <span><strong>③ レシピ構造化カート（右から2番目）：</strong> 食材がレシピ別に綺麗にまとめられたカートへ移動。</span>
                         </li>
                         <li class="flex items-start gap-2">
                             <span class="w-5 h-5 bg-brand-forest/15 text-brand-forest font-bold rounded-full flex items-center justify-center flex-shrink-0">4</span>
-                            <span><strong>④ 決済（納税スライド）：</strong> 「購入手続き」に進むと、ふるさと納税（寄付枠）への変換提案ダイアログが表示され、驚くほど無感で制度が組み込まれます。</span>
+                            <span><strong>④ 決済（納税スライド）：</strong> 「購入手続き」に進むと、ふるさと納税への変換提案ダイアログが表示され、驚くほど無感で制度が組み込まれます。</span>
                         </li>
                     </ul>
                 </div>
@@ -308,7 +335,7 @@
                 </div>
             </div>
 
-            <!-- 右侧：高真度手机模型 (所有核心应用画面装载在此) -->
+            <!-- 右侧：高真度手机模型 -->
             <div class="lg:col-span-7 flex justify-center">
                 <!-- 手机外框 -->
                 <div class="relative w-80 sm:w-96 h-[720px] bg-neutral-900 rounded-[50px] p-3.5 shadow-2xl border-[6px] border-neutral-800">
@@ -331,10 +358,16 @@
                             </div>
                         </div>
 
+                        <!-- ==================== 浮动通知组件 (Toast) ==================== -->
+                        <div id="app-toast" class="absolute top-16 left-4 right-4 bg-brand-charcoal/95 text-white text-xs px-4 py-3 rounded-2xl shadow-xl z-50 transform -translate-y-24 opacity-0 transition-all duration-300 flex items-center space-x-2">
+                            <i id="toast-icon" class="fa-solid fa-circle-info text-brand-terracotta text-sm"></i>
+                            <span id="toast-message" class="flex-1 leading-normal">トーストメッセージ</span>
+                        </div>
+
                         <!-- ==================== 应用页面视口 ==================== -->
                         <div class="flex-1 overflow-y-auto no-scrollbar pt-6 pb-16 relative" id="screen-viewport">
                             
-                            <!-- 画面①：主页（AI诊断 / Gacha 触发源） [id: screen-home] -->
+                            <!-- 画面①：主页（レシピ提案 / ガチャ 触发源） [id: screen-home] -->
                             <div id="screen-home" class="p-4 space-y-6">
                                 <!-- 顶部定位 -->
                                 <div class="flex items-center justify-between pt-2">
@@ -351,13 +384,13 @@
                                 <div class="relative bg-brand-forest rounded-2xl p-5 text-white overflow-hidden shadow-sm">
                                     <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-brand-forestLight rounded-full opacity-40"></div>
                                     <span class="text-[9px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase">旬のめぐり</span>
-                                    <h3 class="text-lg font-black mt-2 leading-snug">日本の畑を、<br>献立から旅しよう</h3>
-                                    <p class="text-[10px] text-white/80 mt-1">今日のあなたに最適なメニューを提案</p>
+                                    <h3 class="text-lg font-black mt-2 leading-snug">日本の畑を、<br>レシピから旅しよう</h3>
+                                    <p class="text-[10px] text-white/80 mt-1">今日のあなたに最適なレシピを提案</p>
                                 </div>
 
                                 <!-- 诊断与抽取选择区 -->
                                 <div class="space-y-4">
-                                    <h4 class="text-xs font-black text-brand-charcoal/80 uppercase tracking-widest">メニュー提案を選ぶ</h4>
+                                    <h4 class="text-xs font-black text-brand-charcoal/80 uppercase tracking-widest">レシピ提案を選ぶ</h4>
                                     
                                     <!-- 触发诊断 -->
                                     <button onclick="startAiDiagnosis()" class="w-full bg-white border border-brand-moss hover:border-brand-forest p-4 rounded-2xl flex items-center justify-between text-left transition-all shadow-sm">
@@ -366,7 +399,7 @@
                                                 <i class="fa-solid fa-wand-magic-sparkles"></i>
                                             </div>
                                             <div>
-                                                <span class="block text-xs font-bold text-brand-charcoal">AI診断モード</span>
+                                                <span class="block text-xs font-bold text-brand-charcoal">レシピ診断モード</span>
                                                 <span class="block text-[10px] text-brand-charcoal/50 mt-0.5">気分や体調に寄り添うレシピ処方</span>
                                             </div>
                                         </div>
@@ -380,7 +413,7 @@
                                                 <i class="fa-solid fa-gift animate-bounce"></i>
                                             </div>
                                             <div>
-                                                <span class="block text-xs font-bold text-brand-charcoal">Gacha（ガチャ）モード</span>
+                                                <span class="block text-xs font-bold text-brand-charcoal">ガチャモード</span>
                                                 <span class="block text-[10px] text-brand-charcoal/50 mt-0.5">偶然の美味しい地方野菜と出会う</span>
                                             </div>
                                         </div>
@@ -411,7 +444,7 @@
                             <div id="screen-diagnosis" class="hidden p-4 space-y-6">
                                 <div class="flex items-center space-x-3 border-b border-brand-moss pb-3">
                                     <button onclick="switchScreen('screen-home')" class="text-brand-charcoal/50 hover:text-brand-charcoal"><i class="fa-solid fa-chevron-left"></i></button>
-                                    <h3 class="text-sm font-black text-brand-charcoal">AI診断コンシェルジュ</h3>
+                                    <h3 class="text-sm font-black text-brand-charcoal">レシピ診断コンシェルジュ</h3>
                                 </div>
 
                                 <!-- 诊断交互节点 -->
@@ -450,11 +483,11 @@
                                 </div>
                             </div>
 
-                            <!-- 画面①-B：Gacha盲盒抽取页 [id: screen-gacha] -->
+                            <!-- 画面①-B：ガチャ盲盒抽取页 [id: screen-gacha] -->
                             <div id="screen-gacha" class="hidden p-4 space-y-6">
                                 <div class="flex items-center space-x-3 border-b border-brand-moss pb-3">
                                     <button onclick="switchScreen('screen-home')" class="text-brand-charcoal/50 hover:text-brand-charcoal"><i class="fa-solid fa-chevron-left"></i></button>
-                                    <h3 class="text-sm font-black text-brand-charcoal">Gacha（ガチャ）メニュー</h3>
+                                    <h3 class="text-sm font-black text-brand-charcoal">ガチャレシピ</h3>
                                 </div>
 
                                 <div class="bg-white border border-brand-moss rounded-2xl p-5 space-y-5 shadow-sm">
@@ -490,8 +523,8 @@
                                     </div>
 
                                     <!-- ガチャ启动 -->
-                                    <button onclick="generateRecipe('gacha', 'ガチャメニュー')" class="w-full bg-brand-terracotta hover:bg-brand-terracottaLight text-white font-bold py-3.5 rounded-xl text-xs tracking-widest shadow-md transition transform active:scale-95">
-                                        ガチャを回して献立を決める！
+                                    <button onclick="generateRecipe('gacha', 'ガチャレシピ')" class="w-full bg-brand-terracotta hover:bg-brand-terracottaLight text-white font-bold py-3.5 rounded-xl text-xs tracking-widest shadow-md transition transform active:scale-95">
+                                        ガチャを回してレシピを決める！
                                     </button>
                                 </div>
                             </div>
@@ -509,7 +542,7 @@
                                 <!-- 菜谱标题 -->
                                 <div class="space-y-2">
                                     <h4 class="text-lg font-black text-brand-charcoal leading-tight" id="recipe-title">熊本デコポンのシャキシャキ夏サラダ</h4>
-                                    <p class="text-[10px] text-brand-charcoal/60 leading-relaxed" id="recipe-desc">阿蘇の火山灰土壌で豊かに育った甘いデコポンと、シャキシャキの博多蕾菜の組み合わせが抜群の一皿。</p>
+                                    <p class="text-[10px] text-brand-charcoal/60 leading-relaxed" id="recipe-desc">阿蘇 of 火山灰土壌で豊かに育った甘いデコポンと、シャキシャキの博多蕾菜の組み合わせが抜群の一皿。</p>
                                 </div>
 
                                 <!-- 食材列表 (包含肉、菜、调料等，可替换) -->
@@ -541,10 +574,10 @@
                                 </div>
                             </div>
 
-                            <!-- 画面③：菜单分组化购物车 [id: screen-cart] -->
+                            <!-- 画面③：レシピ分组化购物车 [id: screen-cart] -->
                             <div id="screen-cart" class="hidden p-4 space-y-6">
                                 <div class="flex items-center justify-between border-b border-brand-moss pb-3">
-                                    <h3 class="text-sm font-black text-brand-charcoal">メニュー構造化カート</h3>
+                                    <h3 class="text-sm font-black text-brand-charcoal">レシピ構造化カート</h3>
                                     <span class="text-[10px] text-brand-charcoal/40" id="cart-item-count">0点の商品</span>
                                 </div>
 
@@ -555,19 +588,19 @@
                                     </div>
                                     <div class="space-y-1">
                                         <h4 class="text-xs font-bold text-brand-charcoal">カートは空です</h4>
-                                        <p class="text-[10px] text-brand-charcoal/50">まずはメニュー診断やガチャから食材を追加しましょう</p>
+                                        <p class="text-[10px] text-brand-charcoal/50">まずはレシピ診断やガチャから食材を追加しましょう</p>
                                     </div>
                                     <button onclick="switchScreen('screen-home')" class="bg-brand-forest text-white px-5 py-2.5 rounded-xl text-xs font-bold">
-                                        メニューを提案してもらう
+                                        レシピを提案してもらう
                                     </button>
                                 </div>
 
-                                <!-- 有商品状态 (按菜谱而不是店铺分组) -->
+                                <!-- 有商品状态 (按レシピ机制而不是店铺分组) -->
                                 <div id="cart-content-wrapper" class="hidden space-y-5">
-                                    <!-- 菜谱组合模块 -->
+                                    <!-- レシピ组合模块 -->
                                     <div class="bg-white border border-brand-moss rounded-2xl p-4 shadow-sm space-y-3">
                                         <div class="flex items-center justify-between border-b border-brand-moss/60 pb-2">
-                                            <span class="text-[10px] bg-brand-moss text-brand-forest font-bold px-2 py-0.5 rounded">メニューA</span>
+                                            <span class="text-[10px] bg-brand-moss text-brand-forest font-bold px-2 py-0.5 rounded">レシピA</span>
                                             <h4 class="text-xs font-bold text-brand-charcoal flex-1 ml-2" id="cart-recipe-title">熊本デコポンのシャキシャキサラダ</h4>
                                         </div>
                                         
@@ -611,29 +644,85 @@
                                 <div class="bg-[#F4EFE6] rounded-2xl p-3 border border-brand-moss text-center space-y-3">
                                     <span class="text-[10px] text-brand-charcoal/50 block">タップで都道府県を選択して食材を見つける</span>
                                     
-                                    <div class="grid grid-cols-3 gap-2">
-                                        <button onclick="selectPrefecture('北海道')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">HOKKAIDO</span>
+                                    <!-- 像素块简化版日本地图容器 (9列结构) -->
+                                    <div class="relative w-full max-w-[280px] mx-auto grid grid-cols-9 gap-1 text-[8px] font-bold p-1 bg-[#EAECE6] rounded-xl overflow-hidden shadow-inner aspect-[9/7]">
+                                        <!-- Row 1 -->
+                                        <div class="col-span-8"></div>
+                                        <button id="pref-Hokkaido" onclick="selectPrefecture('北海道')" class="pref-btn bg-white border border-brand-moss rounded-md flex flex-col items-center justify-center transition-all duration-300 hover:border-brand-forest hover:scale-105 active:scale-95 shadow-sm text-brand-charcoal">
+                                            <span class="pref-sub text-[6px] text-brand-terracotta scale-75 block">HKD</span>
                                             <span>北海道</span>
                                         </button>
-                                        <button onclick="selectPrefecture('福岡県')" class="pref-btn bg-brand-forest text-white border border-brand-forest rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">FUKUOKA</span>
-                                            <span>福岡県</span>
+
+                                        <!-- Row 2 -->
+                                        <div class="col-span-7"></div>
+                                        <button onclick="showInactiveAreaAlert('東北')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">THK</span>
+                                            <span>東北</span>
                                         </button>
-                                        <button onclick="selectPrefecture('高知県')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">KOCHI</span>
-                                            <span>高知県</span>
+                                        <div></div>
+
+                                        <!-- Row 3 -->
+                                        <div class="col-span-4"></div>
+                                        <button onclick="showInactiveAreaAlert('北陸')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">HRK</span>
+                                            <span>北陸</span>
                                         </button>
-                                    </div>
-                                    <div class="grid grid-cols-2 gap-2">
-                                        <button onclick="selectPrefecture('熊本県')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">KUMAMOTO</span>
-                                            <span>熊本県</span>
+                                        <button onclick="showInactiveAreaAlert('甲信')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">KSN</span>
+                                            <span>甲信</span>
                                         </button>
-                                        <button onclick="selectPrefecture('京都府')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">KYOTO</span>
-                                            <span>京都府</span>
+                                        <button onclick="showInactiveAreaAlert('関東')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">KNT</span>
+                                            <span>関東</span>
                                         </button>
+                                        <div class="col-span-2"></div>
+
+                                        <!-- Row 4 -->
+                                        <div class="col-span-3"></div>
+                                        <button onclick="showInactiveAreaAlert('中国')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">CGK</span>
+                                            <span>中国</span>
+                                        </button>
+                                        <button id="pref-Kyoto" onclick="selectPrefecture('京都府')" class="pref-btn bg-white border border-brand-moss rounded-md flex flex-col items-center justify-center transition-all duration-300 hover:border-brand-forest hover:scale-105 active:scale-95 shadow-sm text-brand-charcoal">
+                                            <span class="pref-sub text-[6px] text-brand-terracotta scale-75 block">KYT</span>
+                                            <span>京都</span>
+                                        </button>
+                                        <button onclick="showInactiveAreaAlert('東海')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">TKI</span>
+                                            <span>東海</span>
+                                        </button>
+                                        <div class="col-span-3"></div>
+
+                                        <!-- Row 5 -->
+                                        <button id="pref-Fukuoka" onclick="selectPrefecture('福岡県')" class="pref-btn bg-white border border-brand-moss rounded-md flex flex-col items-center justify-center transition-all duration-300 hover:border-brand-forest hover:scale-105 active:scale-95 shadow-sm text-brand-charcoal">
+                                            <span class="pref-sub text-[6px] text-brand-terracotta scale-75 block">FUK</span>
+                                            <span>福岡</span>
+                                        </button>
+                                        <div></div>
+                                        <button id="pref-Kochi" onclick="selectPrefecture('高知県')" class="pref-btn bg-white border border-brand-moss rounded-md flex flex-col items-center justify-center transition-all duration-300 hover:border-brand-forest hover:scale-105 active:scale-95 shadow-sm text-brand-charcoal">
+                                            <span class="pref-sub text-[6px] text-brand-terracotta scale-75 block">KCH</span>
+                                            <span>高知</span>
+                                        </button>
+                                        <div></div>
+                                        <button onclick="showInactiveAreaAlert('関西')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">KNS</span>
+                                            <span>関西</span>
+                                        </button>
+                                        <div class="col-span-4"></div>
+
+                                        <!-- Row 6 -->
+                                        <button id="pref-Kumamoto" onclick="selectPrefecture('熊本県')" class="pref-btn bg-white border border-brand-moss rounded-md flex flex-col items-center justify-center transition-all duration-300 hover:border-brand-forest hover:scale-105 active:scale-95 shadow-sm text-brand-charcoal">
+                                            <span class="pref-sub text-[6px] text-brand-terracotta scale-75 block">KMM</span>
+                                            <span>熊本</span>
+                                        </button>
+                                        <div class="col-span-8"></div>
+
+                                        <!-- Row 7 -->
+                                        <button onclick="showInactiveAreaAlert('沖縄')" class="bg-neutral-200/50 text-neutral-400 rounded-md flex flex-col items-center justify-center hover:bg-neutral-300/30 transition text-[8px]">
+                                            <span class="scale-75 block text-[5px]">OKN</span>
+                                            <span>沖縄</span>
+                                        </button>
+                                        <div class="col-span-8"></div>
                                     </div>
                                 </div>
 
@@ -708,8 +797,8 @@
                                 </div>
                             </div>
 
-                            <!-- 画面⑥：我的页面 (Mypage) [id: screen-user] -->
-                            <div id="screen-user" class="hidden p-4 space-y-6">
+                            <!-- 画面⑥：我的页面 (Mypage) -->
+                            <div id="screen-user" class="hidden p-4 space-y-5">
                                 <div class="border-b border-brand-moss pb-2">
                                     <h3 class="text-sm font-black text-brand-charcoal">マイページ</h3>
                                 </div>
@@ -743,19 +832,37 @@
                                     </div>
                                 </div>
 
-                                <!-- 管理菜单 -->
+                                <!-- レシピ投稿記録 (新設セクション - 简洁无展开件数模式) -->
+                                <div class="bg-white border border-brand-moss rounded-2xl p-4 space-y-3 shadow-sm">
+                                    <div class="flex justify-between items-center pb-1">
+                                        <span class="text-xs font-bold text-brand-charcoal">レシピ投稿記録</span>
+                                        <span class="text-[10px] bg-brand-forest/10 text-brand-forest font-bold px-2.5 py-1 rounded-full">投稿済：2件</span>
+                                    </div>
+                                    <!-- 新規投稿アクションボタン -->
+                                    <button onclick="triggerMockPostRecipe()" class="w-full bg-brand-forest hover:bg-brand-forestLight text-white py-2.5 rounded-xl text-[10px] font-bold transition flex items-center justify-center gap-1.5 shadow-sm">
+                                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                                        <span>新しいレシピを新規作成・投稿する</span>
+                                    </button>
+                                </div>
+
+                                <!-- 管理メニュー -->
                                 <div class="space-y-2 text-xs">
-                                    <div class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between">
+                                    <div class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between hover:bg-brand-moss/20 cursor-pointer transition">
                                         <span>お支払い方法の管理</span>
                                         <i class="fa-solid fa-credit-card text-brand-charcoal/30"></i>
                                     </div>
-                                    <div class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between">
+                                    <div class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between hover:bg-brand-moss/20 cursor-pointer transition">
                                         <span>お届け先住所の管理</span>
                                         <i class="fa-solid fa-map-location-dot text-brand-charcoal/30"></i>
                                     </div>
-                                    <div class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between">
+                                    <div class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between hover:bg-brand-moss/20 cursor-pointer transition">
                                         <span>購入・寄付の履歴</span>
                                         <i class="fa-solid fa-clock-rotate-left text-brand-charcoal/30"></i>
+                                    </div>
+                                    <!-- お問い合わせ -->
+                                    <div onclick="triggerSupportAlert()" class="bg-white border border-brand-moss p-3 rounded-xl flex items-center justify-between hover:bg-brand-moss/20 cursor-pointer transition">
+                                        <span class="font-bold text-brand-forest">カスタマーサポートへ問い合わせ</span>
+                                        <i class="fa-solid fa-headset text-brand-forest/60"></i>
                                     </div>
                                 </div>
                             </div>
@@ -943,7 +1050,7 @@
 
                         <!-- ==================== /浮层组件 ==================== -->
 
-                        <!-- APP 底部导航栏 [已经完全修正顺序、高亮以及购物车红点定位] -->
+                        <!-- APP 底部导航栏 [logo是用做导航栏的icon的] -->
                         <div class="absolute bottom-0 left-0 w-full h-16 bg-white/95 border-t border-brand-moss/60 px-2 flex items-center justify-around text-[9px] text-brand-charcoal/50 font-bold z-30" id="app-navbar">
                             <!-- 1. 菜谱广场 (左1) -->
                             <button onclick="switchScreen('screen-square')" class="flex flex-col items-center space-y-1 py-1 w-12 text-brand-charcoal/50 hover:text-brand-forest">
@@ -957,9 +1064,22 @@
                                 <span>地図探索</span>
                             </button>
 
-                            <!-- 3. 正中叶子按钮：生成主导主页 (中间) -->
-                            <button onclick="switchScreen('screen-home')" class="flex flex-col items-center justify-center w-12 h-12 rounded-full bg-brand-forest text-white -translate-y-3.5 shadow-md transform hover:scale-105 active:scale-95 transition-all">
-                                <i class="fa-solid fa-seedling text-lg"></i>
+                            <!-- 3. レシピ作成 (正中・お椀ロゴ・アクティブ時に自動着色 - 使用logo.svg线稿) -->
+                            <button onclick="switchScreen('screen-home')" class="flex flex-col items-center justify-end w-14 h-16 pb-1 -translate-y-2.5 relative group text-brand-charcoal/50 hover:text-brand-forest">
+                                <div class="w-11 h-11 rounded-full bg-brand-forest text-white flex items-center justify-center shadow-md transform hover:scale-105 active:scale-95 transition-all mb-0.5">
+                                    <svg class="w-7 h-7" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <line x1="20" y1="36" x2="68" y2="18" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+                                        <line x1="24" y1="42" x2="72" y2="24" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+                                        <path d="M15 48 C15 48 15 80 50 80 C85 80 85 48 85 48 H15Z" fill="white"/>
+                                        <path d="M38 80 L42 86 H58 L62 80 Z" fill="white"/>
+                                        <path d="M28 54 C29 65 34 72 34 72" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                                        <path d="M39 54 V75" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                                        <path d="M50 54 V76" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                                        <path d="M61 54 V75" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                                        <path d="M72 54 C71 65 66 72 66 72" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <span class="text-[9px] font-bold transition-colors">レシピ作成</span>
                             </button>
                             
                             <!-- 4. 购物车 (右2) -->
@@ -985,7 +1105,7 @@
 
 <script>
     // ----------------------------------------------------
-    // APP 仿真模拟数据库定义 (Chinese comments for code understanding)
+    // APP 仿真模拟数据库定义
     // ----------------------------------------------------
     const MockRecipes = {
         diagnosis: {
@@ -1002,7 +1122,7 @@
                 ]},
                 { id: "ing_pork", name: "十勝ハーブポーク (極薄豚肉)", cate: "肉", origin: "北海道十勝", price: 980, icon: "🥓", desc: "ビタミンB1が極めて豊富。さわやかなデコポンソースと合わせることで、驚きの柔らかさと疲労回復を両立。", msg: "十勝の天然ハーブで育った健康な豚です。脂身の甘みが格別ですよ。", replacement: [
                     { name: "華味鳥 ささみスライス", price: 650, origin: "佐賀県" },
-                    { name: "糸島産大豆の厚揚げ豆腐", price: 220, origin: "福岡県糸島市" }
+                    { name: "糸島産大豆 of 厚揚げ豆腐", price: 220, origin: "福岡県糸島市" }
                 ]},
                 { id: "ing_dressing", name: "糸島ゆずポン酢（生醤油ベース）", cate: "調味料", origin: "福岡県糸島市", price: 510, icon: "🍶", desc: "生搾りゆず果汁をたっぷり使った、無添加ポン酢しょうゆ。", msg: "伝統の木桶で1年かけて醸造した生醤油に、糸島産の青ゆずを搾りました。", replacement: [
                     { name: "無添加ごまドレッシング", price: 420, origin: "熊本県" }
@@ -1033,9 +1153,9 @@
             { name: "糸島ゆずポン酢", price: 510, rating: "4.7", icon: "🍶", desc: "糸島産青ゆずをたっぷり使った芳醇ポン酢" }
         ],
         "北海道": [
-            { name: "十勝ハーブポーク", price: 980, rating: "4.9", icon: "🥓", desc: "ハーブで育った上品な肉質と甘い脂身" },
+            { name: "十勝ハーブポーク", price: 980, rating: "4.9", icon: "🥓", desc: "ハーブで育った上品な肉質 and 甘い脂身" },
             { name: "大粒ホタテ貝柱", price: 1400, rating: "4.8", icon: "🐚", desc: "オホーツク海で育った圧倒的な甘みと肉厚さ" },
-            { name: "完熟ゴールドラッシュ(トウモロコシ)", price: 280, rating: "4.6", icon: "🌽", desc: "フルーツ並みに甘い、もぎたてトうもろこし" }
+            { name: "完熟ゴールドラッシュ", price: 280, rating: "4.6", icon: "🌽", desc: "フルーツ並みに甘い、もぎたてトうもろこし" }
         ],
         "高知県": [
             { name: "四万十川天然鮎 (2尾)", price: 1200, rating: "4.9", icon: "🐟", desc: "日本最後の清流から届く、爽快なスイカのような香り" },
@@ -1050,12 +1170,39 @@
         "京都府": [
             { name: "聖護院かぶら", price: 420, rating: "4.7", icon: "🧅", desc: "きめ細かく絹のような美しさと深い甘み" },
             { name: "宇治伝統 手摘み抹茶", price: 880, rating: "4.8", icon: "🍵", desc: "お点前用の贅沢な香りと、上品な渋み" },
-            { name: "九条ねぎ (たっぷり束)", price: 320, rating: "4.6", icon: "🥬", desc: "じっくり育ち、甘くて柔らかい伝統京野菜" }
+            { name: "九条ねね (たっぷり束)", price: 320, rating: "4.6", icon: "🥬", desc: "じっくり育ち、甘くて柔らかい伝統京野菜" }
         ]
     };
 
     // ----------------------------------------------------
-    // 应用变量状态管理 (Chinese comments)
+    // 应用内无阻塞式 Toast 提示逻辑
+    // ----------------------------------------------------
+    function showToast(message, iconClass = "fa-circle-info") {
+        const toast = document.getElementById('app-toast');
+        const icon = document.getElementById('toast-icon');
+        const text = document.getElementById('toast-message');
+
+        icon.className = `fa-solid ${iconClass} text-brand-terracotta text-sm`;
+        text.innerText = message;
+
+        // 动画移入
+        toast.classList.remove('-translate-y-24', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+
+        // 3.2秒后动画移出
+        setTimeout(() => {
+            toast.classList.remove('translate-y-0', 'opacity-100');
+            toast.classList.add('-translate-y-24', 'opacity-0');
+        }, 3200);
+    }
+
+    // 针对非活跃区域的提示
+    function showInactiveAreaAlert(areaName) {
+        showToast(`${areaName}地方のレシピは、ただいま農家さんと共同開発中です！`, "fa-clock");
+    }
+
+    // ----------------------------------------------------
+    // 应用变量状态管理
     // ----------------------------------------------------
     let currentCart = [];
     let activeRecipe = null;
@@ -1063,7 +1210,7 @@
     let currentReplaceTargetIdx = null;
 
     // ----------------------------------------------------
-    // 画面切换与高亮渲染 (Chinese comments)
+    // 画面切换与高亮渲染
     // ----------------------------------------------------
     function switchScreen(screenId) {
         // 隐藏全部模拟器页面
@@ -1086,8 +1233,7 @@
             btn.classList.remove('text-brand-forest');
         });
 
-        // 根据重新修正的图标顺序进行索引着色
-        // 顺序：0: 广场, 1: 地图, 2: 核心主页, 3: 购物车, 4: 我的
+        // 底部导航栏高亮和联动
         if (screenId === 'screen-square') {
             navButtons[0].classList.remove('text-brand-charcoal/50');
             navButtons[0].classList.add('text-brand-forest');
@@ -1095,6 +1241,9 @@
             navButtons[1].classList.remove('text-brand-charcoal/50');
             navButtons[1].classList.add('text-brand-forest');
             selectPrefecture('福岡県'); // 默认选中福冈县
+        } else if (screenId === 'screen-home') {
+            navButtons[2].classList.remove('text-brand-charcoal/50');
+            navButtons[2].classList.add('text-brand-forest');
         } else if (screenId === 'screen-cart') {
             navButtons[3].classList.remove('text-brand-charcoal/50');
             navButtons[3].classList.add('text-brand-forest');
@@ -1116,7 +1265,7 @@
         document.getElementById('diag-q2').classList.remove('hidden');
     }
 
-    // Gacha 盲盒设置
+    // ガチャ 盲盒设置
     let gachaTime = 'dinner';
     let gachaPeople = 2;
 
@@ -1141,7 +1290,7 @@
     }
 
     // ----------------------------------------------------
-    // AI / 盲盒菜谱生成控制 (Chinese comments)
+    // AI / ガチャ 菜谱生成控制
     // ----------------------------------------------------
     function generateRecipe(type, extraInfo) {
         // 渲染加载动画状态
@@ -1160,7 +1309,7 @@
                 container.innerHTML = `
                     <div class="flex items-center space-x-3 border-b border-brand-moss pb-3">
                         <button onclick="switchScreen('screen-home')" class="text-brand-charcoal/50 hover:text-brand-charcoal"><i class="fa-solid fa-chevron-left"></i></button>
-                        <h3 class="text-sm font-black text-brand-charcoal">AI診断コンシェルジュ</h3>
+                        <h3 class="text-sm font-black text-brand-charcoal">レシピ診断コンシェルジュ</h3>
                     </div>
                     <div class="space-y-4" id="diagnosis-questions">
                         <div class="space-y-3" id="diag-q1">
@@ -1197,7 +1346,7 @@
                 container.innerHTML = `
                     <div class="flex items-center space-x-3 border-b border-brand-moss pb-3">
                         <button onclick="switchScreen('screen-home')" class="text-brand-charcoal/50 hover:text-brand-charcoal"><i class="fa-solid fa-chevron-left"></i></button>
-                        <h3 class="text-sm font-black text-brand-charcoal">Gacha（ガチャ）メニュー</h3>
+                        <h3 class="text-sm font-black text-brand-charcoal">ガチャレシピ</h3>
                     </div>
                     <div class="bg-white border border-brand-moss rounded-2xl p-5 space-y-5 shadow-sm">
                         <div class="text-center space-y-2">
@@ -1225,14 +1374,14 @@
                                 </div>
                             </div>
                         </div>
-                        <button onclick="generateRecipe('gacha', 'ガチャメニュー')" class="w-full bg-brand-terracotta hover:bg-brand-terracottaLight text-white font-bold py-3.5 rounded-xl text-xs tracking-widest shadow-md transition transform active:scale-95">
-                            ガチャを回して献立を決める！
+                        <button onclick="generateRecipe('gacha', 'ガチャレシピ')" class="w-full bg-brand-terracotta hover:bg-brand-terracottaLight text-white font-bold py-3.5 rounded-xl text-xs tracking-widest shadow-md transition transform active:scale-95">
+                            ガチャを回してレシピを決める！
                         </button>
                     </div>
                 `;
             }
 
-            // 深度复制菜谱对象，防止由于引用修改了源文件
+            // 深度复制
             activeRecipe = JSON.parse(JSON.stringify(MockRecipes[type]));
             
             // 来源标签
@@ -1248,10 +1397,8 @@
             document.getElementById('recipe-title').innerText = activeRecipe.title;
             document.getElementById('recipe-desc').innerText = activeRecipe.desc;
 
-            // 渲染列表
+            // 渲染
             renderRecipeIngredients();
-
-            // 推进到生成后的详情结果页
             switchScreen('screen-recipe');
         }, 1200);
     }
@@ -1289,9 +1436,6 @@
         });
     }
 
-    // ----------------------------------------------------
-    // 改变 & 详情子功能逻辑 (Chinese comments)
-    // ----------------------------------------------------
     function openIngredientDetail(idx) {
         const ing = activeRecipe.ingredients[idx];
         document.getElementById('detail-badge').innerText = ing.origin;
@@ -1315,6 +1459,14 @@
         setTimeout(() => {
             sheet.classList.add('hidden');
         }, 300);
+    }
+
+    function triggerMockPostRecipe() {
+        showToast("新規レシピ作成・投稿ウィザードを起動しました", "fa-cloud-arrow-up");
+    }
+
+    function triggerSupportAlert() {
+        showToast("レシピコンシェルジュに接続中。まもなく繋がります", "fa-headset");
     }
 
     function openIngredientReplace(idx) {
@@ -1350,12 +1502,11 @@
         const ing = activeRecipe.ingredients[ingIdx];
         const selectedOpt = ing.replacement[optIdx];
 
-        // 置换替换
         const oldIng = { ...ing };
         ing.name = selectedOpt.name;
         ing.price = selectedOpt.price;
         ing.origin = selectedOpt.origin;
-        ing.icon = "🔄"; // 显示可置换标识
+        ing.icon = "🔄";
 
         ing.replacement[optIdx] = {
             name: oldIng.name,
@@ -1376,20 +1527,14 @@
         }, 300);
     }
 
-    // ----------------------------------------------------
-    // 购物车结算控制 (Chinese comments)
-    // ----------------------------------------------------
     function addAllIngredientsToCart() {
         currentCart = JSON.parse(JSON.stringify(activeRecipe.ingredients));
         
-        // 渲染徽章数字
         const badge = document.getElementById('cart-badge');
         badge.innerText = currentCart.length;
         badge.classList.remove('hidden');
 
         document.getElementById('external-cart-count').innerText = `${currentCart.length} 件`;
-
-        // 导航至购物车
         switchScreen('screen-cart');
     }
 
@@ -1448,9 +1593,6 @@
         renderCartView();
     }
 
-    // ----------------------------------------------------
-    // 故乡纳税拦截交互与结算确认 (Chinese comments)
-    // ----------------------------------------------------
     function openFurusatoNudge() {
         document.getElementById('furusato-nudge-modal').classList.remove('hidden');
     }
@@ -1479,7 +1621,6 @@
         checkout.classList.remove('hidden');
 
         if (isFurusatoApplied) {
-            // 实质返礼率30%换算寄付额
             let fTotal = Math.round(totalVal * 3.3);
             document.getElementById('checkout-normal-total').innerText = "¥0";
             document.getElementById('checkout-furusato-total').innerText = `¥${fTotal}`;
@@ -1529,20 +1670,29 @@
         switchScreen('screen-home');
     }
 
-    // ----------------------------------------------------
-    // 日本地域地图交互逻辑 (Chinese comments)
-    // ----------------------------------------------------
     function selectPrefecture(prefName) {
         const buttons = document.querySelectorAll('.pref-btn');
         buttons.forEach(btn => {
-            btn.classList.remove('bg-brand-forest', 'text-white', 'border-brand-forest');
-            btn.classList.add('bg-white', 'border-brand-moss');
+            btn.classList.remove('bg-brand-forest', 'text-white', 'border-brand-forest', 'shadow-md', 'scale-105', 'z-10');
+            btn.classList.add('bg-white', 'border-brand-moss', 'text-brand-charcoal');
+            
+            const subtitle = btn.querySelector('.pref-sub');
+            if (subtitle) {
+                subtitle.classList.remove('text-brand-cream');
+                subtitle.classList.add('text-brand-terracotta');
+            }
         });
 
-        const activeBtn = Array.from(buttons).find(btn => btn.innerText.includes(prefName));
-        if (activeBtn) {
-            activeBtn.classList.remove('bg-white', 'border-brand-moss');
-            activeBtn.classList.add('bg-brand-forest', 'text-white', 'border-brand-forest');
+        const targetBtn = Array.from(buttons).find(btn => btn.innerText.includes(prefName.replace('県', '').replace('府', '')));
+        if (targetBtn) {
+            targetBtn.classList.remove('bg-white', 'border-brand-moss', 'text-brand-charcoal');
+            targetBtn.classList.add('bg-brand-forest', 'text-white', 'border-brand-forest', 'shadow-md', 'scale-105', 'z-10');
+            
+            const subtitle = targetBtn.querySelector('.pref-sub');
+            if (subtitle) {
+                subtitle.classList.remove('text-brand-terracotta');
+                subtitle.classList.add('text-brand-cream');
+            }
         }
 
         document.getElementById('map-selected-pref').innerText = prefName;
@@ -1609,11 +1759,11 @@
 
 </script>
 
-<!-- 核心设计特征/卡片板块 (修复了之前意外混入垃圾代码导致损毁的问题) -->
+<!-- 核心设计特征/卡片板块 (図4：3つのUI/UX原則カード) -->
 <section id="features" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/30 border-t border-brand-moss/50">
     <div class="max-w-7xl mx-auto space-y-16">
         <div class="text-center space-y-4 max-w-3xl mx-auto">
-            <span class="text-brand-terracotta text-sm font-bold tracking-widest uppercase">UX Value Proposition</span>
+            <span class="text-brand-terracotta text-sm font-bold tracking-widest uppercase">UX VALUE PROPOSITION</span>
             <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">ユーザーを「行動」に導く3つのUI/UX原則</h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base">
                 『めぐりレシピ』は、日常の調理タスクにスマートに溶け込むことで、未知の食材に対するハードルを取り除き、地方創生と納税をスムーズに繋ぎます。
@@ -1627,9 +1777,9 @@
                 <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
                     <i class="fa-solid fa-rectangle-list"></i>
                 </div>
-                <h3 class="text-lg font-bold text-brand-charcoal">メニュー駆動型のカート管理</h3>
+                <h3 class="text-lg font-bold text-brand-charcoal">レシピ駆動型のカート管理</h3>
                 <p class="text-xs text-brand-charcoal/60 leading-relaxed">
-                    お店や生産者単位ではなく、作成する「料理メニュー」ごとに食材が並ぶため、キッチンで調理する瞬間に最も低い認知負荷で作業を進めることができます。
+                    お店や生産者単位ではなく、作成する「料理レシピ」ごとに食材が並ぶため、キッチンで調理する瞬間に最も低い認知負荷で作業を進めることができます。
                 </p>
             </div>
 
@@ -1658,13 +1808,13 @@
     </div>
 </section>
 
-<!-- 地方创生愿景 -->
+<!-- 地方创生愿景 (図5：地方創生メッセージ・実績バッジ) -->
 <section id="vision" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-cream relative overflow-hidden">
     <div class="absolute -right-16 bottom-0 w-96 h-96 bg-brand-terracotta/5 rounded-full filter blur-3xl -z-10"></div>
     
     <div class="max-w-5xl mx-auto text-center space-y-8">
         <div class="inline-flex items-center space-x-2 bg-brand-moss/80 border border-brand-forest/10 px-3 py-1.5 rounded-full text-brand-forest text-xs font-bold">
-            <i class="fa-solid fa-earth-asia"></i>
+            <i class="fa-solid fa-earth-asia mr-1.5"></i>
             <span>地方創生 × デジタルデザインの未来</span>
         </div>
         <h2 class="text-3xl lg:text-5xl font-black text-brand-charcoal leading-tight">
@@ -1690,16 +1840,28 @@
     </div>
 </section>
 
-<!-- 底部页脚 -->
+<!-- 底部页脚 (フッター) -->
 <footer class="bg-brand-charcoal text-brand-cream/80 py-12 px-4 lg:px-8 border-t border-brand-moss/20">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 border-b border-brand-cream/10 pb-8">
-        <div class="flex items-center space-x-2">
-            <div class="w-8 h-8 rounded-full bg-brand-forest flex items-center justify-center">
-                <i class="fa-solid fa-seedling text-white text-sm"></i>
-            </div>
-            <div>
-                <span class="text-base font-black tracking-wider text-white block">めぐりレシピ</span>
-                <span class="text-[8px] text-brand-terracotta font-bold tracking-widest uppercase block -mt-1">Meguri-Recipe</span>
+        <!-- 品牌ロゴ (applogo放在网页尾部，与深色背景对比) -->
+        <div class="flex items-center">
+            <div class="h-10 flex items-center">
+                <svg class="h-10 w-auto" viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Chopsticks (White) -->
+                    <line x1="20" y1="32" x2="68" y2="14" stroke="#FAF8F5" stroke-width="5.5" stroke-linecap="round"/>
+                    <line x1="24" y1="38" x2="72" y2="20" stroke="#FAF8F5" stroke-width="5.5" stroke-linecap="round"/>
+                    <!-- Bowl (White) -->
+                    <path d="M15 48 C15 48 15 80 50 80 C85 80 85 48 85 48 H15Z" fill="#FAF8F5"/>
+                    <path d="M38 80 L42 86 H58 L62 80 Z" fill="#FAF8F5"/>
+                    <!-- Stripes (Green) -->
+                    <path d="M28 54 C29 65 34 72 34 72" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M39 54 V75" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M50 54 V76" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M61 54 V75" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M72 54 C71 65 66 72 66 72" stroke="#2C6B4E" stroke-width="4.5" stroke-linecap="round"/>
+                    <!-- Text (White) -->
+                    <text x="100" y="65" fill="#FAF8F5" font-family="'Inter', 'Noto Sans JP', sans-serif" font-weight="900" font-size="24" letter-spacing="1">めぐりレシピ</text>
+                </svg>
             </div>
         </div>
         <p class="text-[10px] text-brand-cream/50 max-w-md text-center md:text-right">
