@@ -309,14 +309,14 @@
                 </div>
             </div>
 
-            <div class="lg:col-span-7 flex justify-center">
-                <div class="relative w-[320px] h-[658px] sm:w-[430px] sm:h-[884px] bg-neutral-900 rounded-[50px] p-3.5 shadow-2xl border-[6px] border-neutral-800 flex-shrink-0">
+            <div class="lg:col-span-7 flex justify-center items-center overflow-visible" id="simulator-phone-wrapper">
+                <div id="simulator-phone" class="relative w-[320px] h-[658px] sm:w-[430px] sm:h-[884px] bg-neutral-900 rounded-[50px] p-3.5 shadow-2xl border-[6px] border-neutral-800 flex-shrink-0 transition-all duration-200">
                     <div class="absolute top-6 left-1/2 transform -translate-x-1/2 w-36 h-6 bg-neutral-900 rounded-full z-30 flex items-center justify-center">
                         <div class="w-3 h-3 rounded-full bg-neutral-800 mr-5"></div>
                         <div class="w-16 h-1.5 bg-neutral-800 rounded-full"></div>
                     </div>
 
-                    <div class="w-full h-full rounded-[38px] bg-[#FAF8F5] overflow-hidden relative flex flex-col pt-6 select-none font-sans" id="app-container">
+                    <div class="w-full h-full rounded-[38px] bg-[#FAF8F5] overflow-hidden relative flex flex-col pt-6 select-none font-sans" id="app-container" style="isolation: isolate;">
 
                         <!-- System status bar mockup -->
                         <div class="px-6 py-1 flex items-center justify-between text-xs text-brand-charcoal/50 absolute top-7 left-0 w-full z-20">
@@ -680,11 +680,10 @@
                                          </div>
                                      </div>
                                  </div>
-                                </div>
 
                                 <div class="bg-brand-forest text-white rounded-2xl p-4 relative overflow-hidden shadow-sm">
                                     <span class="text-[8px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase">特集</span>
-                                    <h4 class="text-xs font-black mt-1">旬の春野菜をおいしく、ヘルシーに。</h4>
+                                    <h4 class="text-xs font-black mt-1">旬の春夏野菜をおいしく、ヘルシーに。</h4>
                                     <p class="text-[9px] text-white/70 mt-1">今週の総合評価第1位：博多蕾菜のソテー</p>
                                 </div>
 
@@ -800,7 +799,7 @@
                         </div>
 
                         <!-- DRAWER A: Ingredient detail sheet [id: ingredient-detail-sheet] -->
-                        <div id="ingredient-detail-sheet" class="absolute inset-0 bg-black/40 z-40 hidden flex items-end">
+                        <div id="ingredient-detail-sheet" class="absolute inset-0 bg-black/40 z-40 hidden flex items-end rounded-[38px] overflow-hidden">
                             <div class="bg-white w-full rounded-t-[32px] p-5 space-y-4 max-h-[85%] overflow-y-auto no-scrollbar transform translate-y-full transition-transform duration-300" id="detail-sheet-content">
                                 <div class="flex justify-between items-start border-b border-brand-moss pb-3">
                                     <div>
@@ -826,7 +825,7 @@
                         </div>
 
                         <!-- DRAWER B: Swap Options Bottom Sheet [id: ingredient-replace-sheet] -->
-                        <div id="ingredient-replace-sheet" class="absolute inset-0 bg-black/40 z-40 hidden flex items-end">
+                        <div id="ingredient-replace-sheet" class="absolute inset-0 bg-black/40 z-40 hidden flex items-end rounded-[38px] overflow-hidden">
                             <div class="bg-white w-full rounded-t-[32px] p-5 space-y-4 max-h-[80%] overflow-y-auto no-scrollbar transform translate-y-full transition-transform duration-300" id="replace-sheet-content">
                                 <div class="flex justify-between items-start border-b border-brand-moss pb-3">
                                     <div>
@@ -845,7 +844,7 @@
                         </div>
 
                         <!-- DRAWER C: Furusato納税 Interception Prompt [id: furusato-nudge-modal] -->
-                        <div id="furusato-nudge-modal" class="absolute inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+                        <div id="furusato-nudge-modal" class="absolute inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4 rounded-[38px] overflow-hidden">
                             <div class="bg-white rounded-3xl p-5 space-y-4 w-full shadow-2xl max-w-sm">
                                 <div class="text-center space-y-2">
                                     <div class="w-12 h-12 rounded-full bg-brand-terracotta/10 text-brand-terracotta text-2xl flex items-center justify-center mx-auto animate-pulse">
@@ -880,7 +879,7 @@
                         </div>
 
                         <!-- DRAWER D: Order Confirmation Screen [id: screen-checkout] -->
-                        <div id="screen-checkout" class="hidden absolute inset-0 bg-[#FAF8F5] z-30 flex flex-col pt-12 p-4">
+                        <div id="screen-checkout" class="hidden absolute inset-0 bg-[#FAF8F5] z-30 flex flex-col pt-12 p-4 rounded-[38px] overflow-hidden">
                             <div class="flex items-center justify-between border-b border-brand-moss pb-3">
                                 <h3 class="text-sm font-black text-brand-charcoal">ご注文最終確認</h3>
                                 <button onclick="cancelCheckout()" class="text-brand-charcoal/50 text-xs hover:text-brand-charcoal">戻る</button>
@@ -932,7 +931,7 @@
                         </div>
 
                         <!-- DRAWER E: Order Success Screen [id: screen-order-success] -->
-                        <div id="screen-order-success" class="hidden absolute inset-0 bg-[#FAF8F5] z-30 flex flex-col justify-between pt-12 p-4">
+                        <div id="screen-order-success" class="hidden absolute inset-0 bg-[#FAF8F5] z-30 flex flex-col justify-between pt-12 p-4 rounded-[38px] overflow-hidden">
                             <div class="text-center space-y-6 flex-1 flex flex-col justify-center">
                                 <div class="w-20 h-20 rounded-full bg-brand-forest/10 text-brand-forest text-4xl flex items-center justify-center mx-auto animate-bounce">
                                     <i class="fa-solid fa-circle-check"></i>
@@ -975,7 +974,7 @@
                         </div>
 
                         <!-- Navigation Tab Bar -->
-                        <div class="absolute bottom-0 left-0 w-full h-16 bg-white/95 border-t border-brand-moss/60 px-2 flex items-center justify-around text-[9px] text-brand-charcoal/50 font-bold z-30" id="app-navbar">
+                        <div class="absolute bottom-0 left-0 w-full h-16 bg-white/95 border-t border-brand-moss/60 px-2 flex items-center justify-around text-[9px] text-brand-charcoal/50 font-bold z-30 rounded-b-[38px]" id="app-navbar">
                             <button onclick="switchScreen('screen-square')" class="flex flex-col items-center space-y-1 py-1 w-12 text-brand-charcoal/50 hover:text-brand-forest">
                                 <i class="fa-solid fa-square-rss text-base"></i>
                                 <span>レシピ広場</span>
@@ -1748,9 +1747,55 @@
         switchScreen('screen-recipe');
     }
 
+    function adjustSimulatorScale() {
+        const simulatorEl = document.getElementById('simulator-phone');
+        const wrapperEl = document.getElementById('simulator-phone-wrapper');
+        if (!simulatorEl || !wrapperEl) return;
+
+        const vh = window.innerHeight;
+        const vw = window.innerWidth;
+
+        // Target height should leave room for header, margins, and page sections
+        let targetMaxHeight = vh - 140;
+        if (targetMaxHeight < 360) targetMaxHeight = 360;
+
+        const isDesktop = vw >= 640;
+        const originalWidth = isDesktop ? 430 : 320;
+        const originalHeight = isDesktop ? 884 : 658;
+
+        let scale = targetMaxHeight / originalHeight;
+        if (scale > 1) scale = 1;
+
+        // Ensure we don't overflow the column layout width on desktop/tablet
+        let availableWidth = vw - 40;
+        if (vw >= 1024) {
+            const gridWidth = Math.min(vw, 1280) - 80;
+            availableWidth = (gridWidth * (7 / 12)) - 48;
+        }
+
+        let scaleW = availableWidth / originalWidth;
+        if (scaleW < scale) {
+            scale = scaleW;
+        }
+
+        if (scale > 1) scale = 1;
+        if (scale < 0.4) scale = 0.4;
+
+        simulatorEl.style.transform = `scale(${scale})`;
+        simulatorEl.style.transformOrigin = 'center center';
+
+        wrapperEl.style.height = `${originalHeight * scale}px`;
+        wrapperEl.style.width = `${originalWidth * scale}px`;
+        wrapperEl.style.display = 'flex';
+        wrapperEl.style.justifyContent = 'center';
+        wrapperEl.style.alignItems = 'center';
+    }
+
     window.onload = function() {
         switchScreen('screen-home');
+        adjustSimulatorScale();
     }
+    window.addEventListener('resize', adjustSimulatorScale);
 </script>
 
 <section id="features" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/30 border-t border-brand-moss/50">
