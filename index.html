@@ -310,7 +310,7 @@
             </div>
 
             <div class="lg:col-span-7 flex justify-center">
-                <div class="relative w-80 sm:w-96 h-[720px] bg-neutral-900 rounded-[50px] p-3.5 shadow-2xl border-[6px] border-neutral-800">
+                <div class="relative w-[320px] h-[658px] sm:w-[430px] sm:h-[884px] bg-neutral-900 rounded-[50px] p-3.5 shadow-2xl border-[6px] border-neutral-800 flex-shrink-0">
                     <div class="absolute top-6 left-1/2 transform -translate-x-1/2 w-36 h-6 bg-neutral-900 rounded-full z-30 flex items-center justify-center">
                         <div class="w-3 h-3 rounded-full bg-neutral-800 mr-5"></div>
                         <div class="w-16 h-1.5 bg-neutral-800 rounded-full"></div>
@@ -642,24 +642,44 @@
                                     <h3 class="text-sm font-black text-brand-charcoal">めぐりレシピ広場</h3>
                                     <p class="text-[9px] text-brand-charcoal/50">今みんなが作っている、地方食材レシピ</p>
                                 </div>
-
-                                <div class="space-y-2">
-                                    <span class="text-[10px] font-bold text-brand-charcoal/70 block">最近作ったレシピ</span>
-                                    <div class="flex space-x-3 overflow-x-auto no-scrollbar pb-1">
-                                        <div class="w-32 bg-white border border-brand-moss p-2.5 rounded-xl flex-shrink-0 space-y-1">
-                                            <div class="w-full h-16 bg-brand-moss rounded-lg flex items-center justify-center text-brand-forest text-sm"><i class="fa-solid fa-lemon"></i></div>
-                                            <span class="text-[10px] font-bold text-brand-charcoal block truncate">糸島有機トマトパスタ</span>
-                                            <span class="text-[8px] text-brand-terracotta font-bold">福岡県糸島市</span>
-                                        </div>
-                                        <div class="w-32 bg-white border border-brand-moss p-2.5 rounded-xl flex-shrink-0 space-y-1">
-                                            <div class="w-full h-16 bg-brand-moss rounded-lg flex items-center justify-center text-brand-forest text-sm"><i class="fa-solid fa-apple-whole"></i></div>
-                                            <span class="text-[10px] font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
-                                            <span class="text-[8px] text-brand-terracotta font-bold">北海道帯広市</span>
-                                        </div>
-                                        <div class="w-32 bg-white border border-brand-moss p-2.5 rounded-xl flex-shrink-0 flex flex-col justify-center items-center">
-                                            <span class="text-[10px] font-bold text-brand-charcoal block truncate text-center">他12件を表示</span>
-                                        </div>
-                                    </div>
+                                 <div class="space-y-2">
+                                     <span class="text-[10px] font-bold text-brand-charcoal/70 block">最近購入したレシピ</span>
+                                     <div class="flex space-x-3 overflow-x-auto no-scrollbar pb-1">
+                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 space-y-1.5 flex flex-col justify-between">
+                                             <div class="w-full h-[110px] rounded-xl overflow-hidden bg-brand-moss">
+                                                 <img src="assets/images/recipe_tomato_pasta.png" class="w-full h-full object-cover">
+                                             </div>
+                                             <div>
+                                                 <span class="text-[10px] font-bold text-brand-charcoal block truncate">糸島トマトパスタ</span>
+                                                 <span class="text-[8px] text-brand-terracotta font-bold block">福岡県糸島市</span>
+                                             </div>
+                                         </div>
+                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 space-y-1.5 flex flex-col justify-between">
+                                             <div class="w-full h-[110px] rounded-xl overflow-hidden bg-brand-moss">
+                                                 <img src="assets/images/recipe_pork_shogayaki.png" class="w-full h-full object-cover">
+                                             </div>
+                                             <div>
+                                                 <span class="text-[10px] font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
+                                                 <span class="text-[8px] text-brand-terracotta font-bold block">北海道帯広市</span>
+                                             </div>
+                                         </div>
+                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 space-y-1.5 flex flex-col justify-between">
+                                             <div class="w-full h-[110px] rounded-xl overflow-hidden bg-brand-moss">
+                                                 <img src="assets/images/recipe_sudachi_onigiri.png" class="w-full h-full object-cover">
+                                             </div>
+                                             <div>
+                                                 <span class="text-[10px] font-bold text-brand-charcoal block truncate">徳島すだちおにぎり</span>
+                                                 <span class="text-[8px] text-brand-terracotta font-bold block">徳島県徳島市</span>
+                                             </div>
+                                         </div>
+                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 flex flex-col justify-center items-center text-center">
+                                             <div class="w-8 h-8 rounded-full bg-brand-moss flex items-center justify-center text-brand-forest mb-2">
+                                                 <i class="fa-solid fa-ellipsis"></i>
+                                             </div>
+                                             <span class="text-[10px] font-bold text-brand-charcoal block">他の12件を表示</span>
+                                         </div>
+                                     </div>
+                                 </div>
                                 </div>
 
                                 <div class="bg-brand-forest text-white rounded-2xl p-4 relative overflow-hidden shadow-sm">
@@ -1011,19 +1031,19 @@
             title: "熊本デコポンと博多蕾菜のシャキシャキ極上サラダ",
             desc: "阿蘇の火山灰土壌が育んだ甘酸っぱいデコポンと、シャキシャキした博多つぼみ菜による、疲れた身体と胃腸を調えるAI処方薬膳風サラダです。",
             ingredients: [
-                { id: "ing_tsubomina", name: "博多つぼみ菜 (蕾菜)", cate: "野菜", origin: "福岡県糸島市", price: 380, icon: "🥬", desc: "アミノ酸の「GABA」が豊富で、血圧降下や精神安定を助ける春の伝統野菜です。サッと茹でて食感を楽しんで。", msg: "糸島の肥沃な大地で育てました。今しか採れない極上つぼみ菜です！", replacement: [
+                { id: "ing_tsubomina", name: "博多つぼみ菜 (蕾菜)", cate: "野菜", origin: "福岡県糸島市", price: 380, icon: "🥬", image: "assets/images/tsubomina.png", desc: "アミノ酸の「GABA」が豊富で、血圧降下や精神安定を助ける春の伝統野菜です。サッと茹でて食感を楽しんで。", msg: "糸島の肥沃な大地で育てました。今しか採れない極上つぼみ菜です！", replacement: [
                     { name: "糸島有機ブロッコリー", price: 290, origin: "福岡県" },
                     { name: "朝採りアスパラガス", price: 350, origin: "佐賀県" }
                 ]},
-                { id: "ing_decopon", name: "熊本みすみデコポン", cate: "果物", origin: "熊本県宇城市", price: 580, icon: "🍊", desc: "豊富なビタミンC and クエン酸。さわやかな甘みが疲労回復を強力にサポート。", msg: "有明海の潮風と太陽をたくさん浴びて、糖度限界まで高めました！", replacement: [
+                { id: "ing_decopon", name: "熊本みすみデコポン", cate: "果物", origin: "熊本県宇城市", price: 580, icon: "🍊", image: "assets/images/decopon.png", desc: "豊富なビタミンC and クエン酸。さわやかな甘みが疲労回復を強力にサポート。", msg: "有明海の潮風と太陽をたくさん浴びて、糖度限界まで高めました！", replacement: [
                     { name: "博多あまおう苺", price: 680, origin: "福岡県" },
                     { name: "甘夏みかん", price: 320, origin: "熊本県" }
                 ]},
-                { id: "ing_pork", name: "十勝ハーブポーク (極薄豚肉)", cate: "肉", origin: "北海道十勝", price: 980, icon: "🥓", desc: "ビタミンB1が極めて豊富。さわやかなデコポンソースと合わせることで、驚きの柔らかさと疲労回復を両立。", msg: "十勝の天然ハーブで育った健康な豚です。脂身の甘みが格別ですよ。", replacement: [
+                { id: "ing_pork", name: "十勝ハーブポーク (極薄豚肉)", cate: "肉", origin: "北海道十勝", price: 980, icon: "🥓", image: "assets/images/pork.png", desc: "ビタミンB1が極めて豊富。さわやかなデコポンソースと合わせることで、驚きの柔らかさと疲労回復を両立。", msg: "十勝の天然ハーブで育った健康な豚です。脂身の甘みが格別ですよ。", replacement: [
                     { name: "華味鳥 ささみスライス", price: 650, origin: "佐賀県" },
                     { name: "糸島産大豆の厚揚げ豆腐", price: 220, origin: "福岡県" }
                 ]},
-                { id: "ing_dressing", name: "糸島ゆずポン酢（生醤油ベース）", cate: "調味料", origin: "福岡県糸島市", price: 510, icon: "🍶", desc: "生搾りゆず果汁をたっぷり使った、無添加ポン酢しょうゆ。", msg: "伝統の木桶で1年かけて醸造した生醤油に、糸島産の青ゆずを搾りました。", replacement: [
+                { id: "ing_dressing", name: "糸島ゆずポン酢（生醤油ベース）", cate: "調味料", origin: "福岡県糸島市", price: 510, icon: "🍶", image: "assets/images/yuzu_ponzu.png", desc: "生搾りゆず果汁をたっぷり使った、無添加ポン酢しょうゆ。", msg: "伝統の木桶で1年かけて醸造した生醤油に、糸島産の青ゆずを搾りました。", replacement: [
                     { name: "無添加ごまドレッシング", price: 420, origin: "熊本県" }
                 ]}
             ]
@@ -1047,12 +1067,12 @@
 
     const PrefectureDatabase = {
         "福岡県": [
-            { name: "博多つぼみ菜 (蕾菜)", price: 380, rating: "4.8", icon: "🥬", desc: "福岡発の新しいお野菜、シャキシャキのほろ苦さ" },
-            { name: "博多あまおう苺", price: 680, rating: "4.9", icon: "🍓", desc: "「あかい・まるい・おきい・うまい」の代表格" },
-            { name: "糸島ゆずポン酢", price: 510, rating: "4.7", icon: "🍶", desc: "糸島産青ゆずをたっぷり使った芳醇ポン酢" }
+            { name: "博多つぼみ菜 (蕾菜)", price: 380, rating: "4.8", icon: "🥬", image: "assets/images/tsubomina.png", desc: "福岡发の新しいお野菜、シャキシャキのほろ苦さ" },
+            { name: "博多あまおう苺", price: 680, rating: "4.9", icon: "🍓", image: "assets/images/amaou_strawberry.png", desc: "「あかい・まるい・おきい・うまい」の代表格" },
+            { name: "糸島ゆずポン酢", price: 510, rating: "4.7", icon: "🍶", image: "assets/images/yuzu_ponzu.png", desc: "糸島产青ゆずをたっぷり使った芳醇ポン酢" }
         ],
         "北海道": [
-            { name: "十勝ハーブポーク", price: 980, rating: "4.9", icon: "🥓", desc: "ハーブで育った上品な肉質と甘い脂身" },
+            { name: "十勝ハーブポーク", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "ハーブで育った上品な肉質と甘い脂身" },
             { name: "大粒ホタテ貝柱", price: 1400, rating: "4.8", icon: "🐚", desc: "オホーツク海で育った圧倒的な甘みと肉厚さ" },
             { name: "完熟ゴールドラッシュ(トウモロコシ)", price: 280, rating: "4.6", icon: "🌽", desc: "フルーツ並みに甘い、もぎたてトうもろこし" }
         ],
@@ -1062,7 +1082,7 @@
             { name: "四万十原木キクラゲ", price: 450, rating: "4.5", icon: "🍄", desc: "信じられないほどの極厚ぷるぷる食感" }
         ],
         "熊本県": [
-            { name: "熊本みすみデコポン", price: 580, rating: "4.8", icon: "🍊", desc: "酸味と甘みの黄金比、ジューシーな果肉" },
+            { name: "熊本みすみデコポン", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーな果肉" },
             { name: "阿蘇の大地赤牛ステーキ肉", price: 2800, rating: "4.9", icon: "🥩", desc: "アミノ酸たっぷりのヘルシーで旨味の強い赤身肉" },
             { name: "湧水で育てたジャンボ舞茸", price: 390, rating: "4.6", icon: "🍄", desc: "豊かな阿蘇の地下水で大きく育った、抜群の香り" }
         ],
@@ -1216,9 +1236,12 @@
         activeRecipe.ingredients.forEach((ing, idx) => {
             const card = document.createElement('div');
             card.className = "bg-white border border-brand-moss rounded-2xl p-3.5 flex items-center justify-between shadow-sm hover:border-brand-forest/40 transition duration-300";
+            const mediaHtml = ing.image 
+                ? `<img src="${ing.image}" class="w-10 h-10 rounded-xl object-cover shadow-inner">`
+                : `<div class="w-10 h-10 rounded-xl bg-brand-moss/40 flex items-center justify-center text-lg shadow-inner">${ing.icon}</div>`;
             card.innerHTML = `
                 <div class="flex items-center space-x-3">
-                    <div class="w-10 h-10 rounded-xl bg-brand-moss/40 flex items-center justify-center text-lg shadow-inner">${ing.icon}</div>
+                    ${mediaHtml}
                     <div class="space-y-0.5">
                         <span class="block text-[8px] text-brand-terracotta font-bold tracking-wider">${ing.origin}</span>
                         <span class="block text-xs font-bold text-brand-charcoal">${ing.name}</span>
@@ -1244,7 +1267,11 @@
         document.getElementById('detail-title').innerText = ing.name;
         document.getElementById('detail-nutrition').innerText = ing.desc;
         document.getElementById('detail-farmer-msg').innerText = `「${ing.msg}」`;
-        document.getElementById('detail-img-box').innerHTML = `<span class="text-5xl">${ing.icon}</span>`;
+        if (ing.image) {
+            document.getElementById('detail-img-box').innerHTML = `<img src="${ing.image}" class="w-24 h-24 rounded-2xl object-cover shadow-md mx-auto">`;
+        } else {
+            document.getElementById('detail-img-box').innerHTML = `<span class="text-5xl">${ing.icon}</span>`;
+        }
 
         const sheet = document.getElementById('ingredient-detail-sheet');
         const content = document.getElementById('detail-sheet-content');
@@ -1363,9 +1390,12 @@
             total += ing.price;
             const item = document.createElement('div');
             item.className = "flex items-center justify-between text-xs py-2 border-b border-brand-moss/40 last:border-0";
+            const mediaHtml = ing.image 
+                ? `<img src="${ing.image}" class="w-10 h-10 rounded-xl object-cover shadow-sm">`
+                : `<span class="text-base">${ing.icon}</span>`;
             item.innerHTML = `
                 <div class="flex items-center space-x-2.5">
-                    <span class="text-base">${ing.icon}</span>
+                    <div class="w-10 h-10 flex items-center justify-center">${mediaHtml}</div>
                     <div>
                         <span class="block font-bold text-brand-charcoal">${ing.name}</span>
                         <span class="block text-[9px] text-brand-charcoal/40">${ing.origin}</span>
@@ -1496,9 +1526,12 @@
         items.forEach((item, idx) => {
             const card = document.createElement('div');
             card.className = "bg-white border border-brand-moss rounded-2xl p-3 flex items-center justify-between shadow-sm hover:border-brand-forest/30 transition duration-300";
+            const mediaHtml = item.image
+                ? `<img src="${item.image}" class="w-10 h-10 rounded-xl object-cover shadow-sm">`
+                : `<div class="w-10 h-10 rounded-xl bg-brand-moss/40 flex items-center justify-center text-lg">${item.icon}</div>`;
             card.innerHTML = `
                 <div class="flex items-center space-x-2.5">
-                    <div class="w-10 h-10 rounded-xl bg-brand-moss/40 flex items-center justify-center text-lg">${item.icon}</div>
+                    ${mediaHtml}
                     <div class="space-y-0.5">
                         <span class="block text-xs font-bold text-brand-charcoal">${item.name}</span>
                         <p class="text-[9px] text-brand-charcoal/50 leading-tight">${item.desc}</p>
@@ -1532,6 +1565,7 @@
                         origin: "福岡県糸島市",
                         price: 380,
                         icon: "🥬",
+                        image: "assets/images/tsubomina.png",
                         desc: "アミノ酸のGABAが豊富で、ほんのり香る苦味とパリッとした歯ごたえが特徴の伝統春野菜。",
                         msg: "糸島の朝採りつぼみ菜を新鮮な状態でお届けします！",
                         replacement: [{ name: "糸島ブロッコリー", price: 290, origin: "福岡県" }]
@@ -1543,6 +1577,7 @@
                         origin: "福岡県糸島市",
                         price: 880,
                         icon: "🥓",
+                        image: "assets/images/pork.png",
                         desc: "大自然で育った糸島豚は、脂身の雑味がなく上品な甘みが特徴です。",
                         msg: "つぼみ菜にぎゅっと巻きつけて焼くと、肉汁と野菜の旨味が溶け合いますよ！",
                         replacement: [{ name: "博多華味鳥ささみ", price: 650, origin: "福岡県" }]
@@ -1570,6 +1605,7 @@
                         origin: "福岡県八女市",
                         price: 680,
                         icon: "🍓",
+                        image: "assets/images/amaou_strawberry.png",
                         desc: "「あ」かい・「ま」るい・「お」おきい・「う」まい、糖度の限界に挑む大粒プレミアム苺。",
                         msg: "甘みと酸味のバランスが抜群。サラダとしてオリーブオイルとも高相性です！",
                         replacement: [{ name: "朝摘み旬のベリー", price: 580, origin: "佐賀県" }]
@@ -1619,6 +1655,7 @@
                         origin: "福岡県糸島市",
                         price: 510,
                         icon: "🍶",
+                        image: "assets/images/yuzu_ponzu.png",
                         desc: "化学調味料・保存料不使用。生搾りのフレッシュな青ゆず果汁をふんだんに使用した芳醇ポン酢。",
                         msg: "木桶仕込みのコク醤油とゆずの爽快感が、お肉の美味しさを最大限引き立てます！",
                         replacement: [{ name: "無添加ごまドレッシング", price: 420, origin: "熊本県" }]
@@ -1630,6 +1667,7 @@
                         origin: "福岡県糸島市",
                         price: 980,
                         icon: "🥓",
+                        image: "assets/images/pork.png",
                         desc: "サッと湯通しするだけで、上質な脂が溶けて驚くほど柔らかくなるしゃぶしゃぶ専用肉。",
                         msg: "お湯に日本酒をひと回ししてサッと茹で、自然に冷ますと固くなりません！",
                         replacement: [{ name: "十勝ハーブポーク", price: 980, origin: "北海道" }]
