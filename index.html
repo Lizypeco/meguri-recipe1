@@ -1092,29 +1092,21 @@
         
         document.getElementById(screenId).classList.remove('hidden');
 
-        const navButtons = document.querySelectorAll('#app-navbar button');
-        navButtons.forEach(btn => {
-            btn.classList.add('text-brand-charcoal/50');
-            btn.classList.remove('text-brand-forest');
-        });
-
-        if (screenId === 'screen-square') {
-            navButtons[0].classList.remove('text-brand-charcoal/50');
-            navButtons[0].classList.add('text-brand-forest');
-        } else if (screenId === 'screen-map') {
-            navButtons[1].classList.remove('text-brand-charcoal/50');
-            navButtons[1].classList.add('text-brand-forest');
-            selectPrefecture('福岡県'); 
-        } else if (screenId === 'screen-home') {
-            navButtons[2].classList.remove('text-brand-charcoal/50');
-            navButtons[2].classList.add('text-brand-forest');
-        } else if (screenId === 'screen-cart') {
-            navButtons[3].classList.remove('text-brand-charcoal/50');
-            navButtons[3].classList.add('text-brand-forest');
-            renderCartView();
-        } else if (screenId === 'screen-user') {
-            navButtons[4].classList.remove('text-brand-charcoal/50');
-            navButtons[4].classList.add('text-brand-forest');
+        const navbar = document.getElementById('app-navbar');
+        if (navbar) {
+            if (screenId === 'screen-square') {
+                navbar.style.backgroundImage = "url('assets/images/nav_square.svg')";
+            } else if (screenId === 'screen-map') {
+                navbar.style.backgroundImage = "url('assets/images/nav_mapping.svg')";
+                selectPrefecture('福岡県'); 
+            } else if (screenId === 'screen-home' || screenId === 'screen-diagnosis' || screenId === 'screen-gacha' || screenId === 'screen-recipe') {
+                navbar.style.backgroundImage = "url('assets/images/nav_create.svg')";
+            } else if (screenId === 'screen-cart') {
+                navbar.style.backgroundImage = "url('assets/images/nav_cart.svg')";
+                renderCartView();
+            } else if (screenId === 'screen-user') {
+                navbar.style.backgroundImage = "url('assets/images/nav_profile.svg')";
+            }
         }
     }
 
@@ -1207,14 +1199,9 @@
                         <span class="block text-[9px] text-brand-charcoal/40">${ing.cate} / ¥${ing.price}</span>
                     </div>
                 </div>
-                <div class="flex items-center space-x-1.5">
-                    <button onclick="openIngredientDetail(${idx})" class="bg-brand-moss/60 text-brand-forest hover:bg-brand-forest hover:text-white px-2.5 py-1.5 rounded-lg text-[9px] font-bold transition">
-                        詳細
-                    </button>
-                    <button onclick="openIngredientReplace(${idx})" class="bg-brand-moss/60 text-brand-charcoal hover:bg-brand-charcoal hover:text-white px-2.5 py-1.5 rounded-lg text-[9px] font-bold transition">
-                        変更
-                    </button>
-                </div>
+                <button onclick="openIngredientDetail(${idx})" class="bg-[#F3F4F0] border border-brand-forest/15 text-brand-forest hover:bg-brand-forest hover:text-white px-3 py-1 rounded-[10px] text-[10px] font-bold transition">
+                    詳細
+                </button>
             `;
             container.appendChild(card);
         });
