@@ -64,19 +64,87 @@
             -ms-overflow-style: none;
             scrollbar-width: none;
         }
-        /* iPhone 14 Simulator Sizing & Aspect Ratio */
-        #simulator-phone {
-            height: 75vh;
-            max-height: 640px;
-            min-height: 480px;
-            aspect-ratio: 393 / 852;
-            width: auto;
+        /* iPhone 14 Simulator Sizing & Aspect Ratio - STRICTLY INVARIANT */
+        #simulator-phone-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            max-width: 100%;
         }
-        @media (min-width: 1024px) {
-            #simulator-phone {
-                height: 85vh;
-                max-height: 820px;
-            }
+        #simulator-phone {
+            width: 418px !important;
+            min-width: 418px !important;
+            max-width: 418px !important;
+            height: 864px !important;
+            min-height: 864px !important;
+            max-height: 864px !important;
+            aspect-ratio: 418 / 864 !important;
+            flex-shrink: 0 !important;
+            overflow: hidden !important;
+            box-sizing: border-box !important;
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+        }
+        #app-container {
+            width: 390px !important;
+            min-width: 390px !important;
+            max-width: 390px !important;
+            height: 836px !important;
+            min-height: 836px !important;
+            max-height: 836px !important;
+            overflow: hidden !important;
+            box-sizing: border-box !important;
+        }
+        #screen-viewport {
+            width: 390px !important;
+            max-width: 390px !important;
+            min-width: 0 !important;
+            overflow-x: hidden !important;
+            overflow-y: auto !important;
+            box-sizing: border-box !important;
+        }
+        #screen-viewport > div {
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+        #app-navbar {
+            width: 390px !important;
+            min-width: 390px !important;
+            max-width: 390px !important;
+            height: 96px !important;
+            min-height: 96px !important;
+            max-height: 96px !important;
+            left: 0 !important;
+            right: 0 !important;
+            bottom: 0 !important;
+            background-size: 100% 100% !important;
+            background-repeat: no-repeat !important;
+            background-position: center bottom !important;
+            box-sizing: border-box !important;
+            border: none !important;
+        }
+        /* Draggable Horizontal Tray Styling */
+        .scroll-tray {
+            cursor: grab;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-overflow-scrolling: touch;
+            touch-action: pan-x;
+        }
+        .scroll-tray:active {
+            cursor: grabbing;
+        }
+        .map-grid-item {
+            grid-column: 1;
+            grid-row: 1;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .map-grid-item:hover {
+            filter: brightness(1.2);
+            transform: scale(1.15);
+            z-index: 25;
         }
     </style>
 </head>
@@ -332,8 +400,8 @@
                         <div class="flex-1 overflow-y-auto no-scrollbar pt-6 pb-28 relative" id="screen-viewport">
                             
                             <!-- SCREEN 1: Home/Creation Screen -->
-                            <div id="screen-home" class="p-4 space-y-6">
-                                <div class="flex items-center justify-between pt-2">
+                            <div id="screen-home" class="p-4 space-y-5">
+                                <div class="flex items-center justify-between pt-1">
                                     <div class="flex items-center space-x-2">
                                         <i class="fa-solid fa-location-dot text-brand-terracotta text-sm"></i>
                                         <span class="text-xs font-bold text-brand-charcoal/80">配送先：福岡市中央区</span>
@@ -345,55 +413,139 @@
 
                                 <div class="relative bg-brand-forest rounded-2xl p-5 text-white overflow-hidden shadow-sm">
                                     <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-brand-forestLight rounded-full opacity-40"></div>
-                                    <span class="text-[9px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase">旬のめぐり</span>
-                                    <h3 class="text-lg font-black mt-2 leading-snug">日本の畑を、<br>レシピから旅しよう</h3>
-                                    <p class="text-[10px] text-white/80 mt-1">今日のあなたに最適なレシピを提案</p>
+                                    <span class="text-[9px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">旬のめぐり</span>
+                                    <h3 class="text-base font-black mt-2 leading-snug">日本の畑を、<br>レシピから旅しよう</h3>
+                                    <p class="text-[10px] text-white/80 mt-1">今日の気分や体調に寄り添うレシピ処方</p>
                                 </div>
 
-                                <div class="space-y-4">
+                                <!-- Core Entry Buttons -->
+                                <div class="space-y-3">
                                     <h4 class="text-xs font-black text-brand-charcoal/80 uppercase tracking-widest">レシピ提案を選ぶ</h4>
                                     
-                                    <button onclick="startAiDiagnosis()" class="w-full bg-white border border-brand-moss hover:border-brand-forest p-4 rounded-2xl flex items-center justify-between text-left transition-all shadow-sm">
+                                    <button onclick="startAiDiagnosis()" class="w-full bg-white border border-brand-moss hover:border-brand-forest p-3.5 rounded-2xl flex items-center justify-between text-left transition-all shadow-sm group">
                                         <div class="flex items-center space-x-3.5">
-                                            <div class="w-10 h-10 rounded-xl bg-brand-forest/10 flex items-center justify-center text-brand-forest">
-                                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                            <div class="w-10 h-10 rounded-xl bg-brand-forest/10 flex items-center justify-center text-brand-forest group-hover:scale-105 transition-transform">
+                                                <i class="fa-solid fa-wand-magic-sparkles text-sm"></i>
                                             </div>
                                             <div>
                                                 <span class="block text-xs font-bold text-brand-charcoal">レシピ診断モード</span>
                                                 <span class="block text-[10px] text-brand-charcoal/50 mt-0.5">気分や体調に寄り添うレシピ処方</span>
                                             </div>
                                         </div>
-                                        <i class="fa-solid fa-chevron-right text-xs text-brand-charcoal/30"></i>
+                                        <i class="fa-solid fa-chevron-right text-xs text-brand-charcoal/30 group-hover:translate-x-0.5 transition-transform"></i>
                                     </button>
 
-                                    <button onclick="startGachaMode()" class="w-full bg-white border border-brand-moss hover:border-brand-terracotta p-4 rounded-2xl flex items-center justify-between text-left transition-all shadow-sm">
+                                    <button onclick="startGachaMode()" class="w-full bg-white border border-brand-moss hover:border-brand-terracotta p-3.5 rounded-2xl flex items-center justify-between text-left transition-all shadow-sm group">
                                         <div class="flex items-center space-x-3.5">
-                                            <div class="w-10 h-10 rounded-xl bg-brand-terracotta/10 flex items-center justify-center text-brand-terracotta">
-                                                <i class="fa-solid fa-gift animate-bounce"></i>
+                                            <div class="w-10 h-10 rounded-xl bg-brand-terracotta/10 flex items-center justify-center text-brand-terracotta group-hover:scale-105 transition-transform">
+                                                <i class="fa-solid fa-gift animate-bounce text-sm"></i>
                                             </div>
                                             <div>
                                                 <span class="block text-xs font-bold text-brand-charcoal">ガチャモード</span>
                                                 <span class="block text-[10px] text-brand-charcoal/50 mt-0.5">偶然の美味しい地方野菜と出会う</span>
                                             </div>
                                         </div>
-                                        <i class="fa-solid fa-chevron-right text-xs text-brand-charcoal/30"></i>
+                                        <i class="fa-solid fa-chevron-right text-xs text-brand-charcoal/30 group-hover:translate-x-0.5 transition-transform"></i>
                                     </button>
                                 </div>
 
-                                <div class="space-y-3">
+                                <!-- Figma Frame 5: 最近購入したレシピ (Horizontal Cards Tray) -->
+                                <div class="space-y-2.5 pt-1">
                                     <div class="flex items-center justify-between">
-                                        <h4 class="text-xs font-black text-brand-charcoal/80 uppercase">本日の注目エリア</h4>
-                                        <span class="text-[10px] text-brand-forest font-bold">もっと見る <i class="fa-solid fa-angle-right"></i></span>
+                                        <h4 class="text-xs font-black text-brand-charcoal/80 uppercase">最近購入したレシピ</h4>
+                                        <span onclick="showAppToast('過去の購入履歴', '過去の購入レシピ12件を読み込みました。タップして詳細を確認できます。')" class="text-[10px] text-brand-forest font-bold cursor-pointer hover:underline">他の12件を表示</span>
                                     </div>
-                                    <div class="bg-[#F4EFE6] rounded-2xl p-4 flex items-center justify-between">
-                                        <div class="space-y-1">
-                                            <span class="text-[9px] text-brand-terracotta font-bold">福岡・糸島（ITOSHIMA）</span>
-                                            <h5 class="text-xs font-bold text-brand-charcoal">今朝採れ！朝イチ便直売所</h5>
-                                            <p class="text-[10px] text-brand-charcoal/60">本日17:00までの注文で今晩お届け</p>
+                                    <div class="flex gap-3 overflow-x-auto no-scrollbar pb-1.5 -mx-4 px-4 scroll-tray" id="home-recipe-tray">
+                                        <!-- Card 1 -->
+                                        <div onclick="openFeaturedRecipe('itoshima_pasta')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/recipe_tomato_pasta.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">糸島トマトパスタ</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                            </div>
                                         </div>
-                                        <div class="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center">
-                                            <i class="fa-solid fa-truck-fast text-brand-forest text-lg"></i>
+                                        <!-- Card 2 -->
+                                        <div onclick="openFeaturedRecipe('tokachi_pork')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/recipe_pork_shogayaki.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">北海道帯広市</span>
+                                            </div>
                                         </div>
+                                        <!-- Card 3 -->
+                                        <div onclick="openFeaturedRecipe('sudachi_onigiri')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/recipe_sudachi_onigiri.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">徳島すだちおにぎり</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">徳島県神山町</span>
+                                            </div>
+                                        </div>
+                                        <!-- Card 4 -->
+                                        <div onclick="openFeaturedRecipe('itoshima_cold_shabu')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/itoshimapork_shabu.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">糸島ゆずポン冷しゃぶ</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                            </div>
+                                        </div>
+                                        <!-- Card 5 -->
+                                        <div onclick="showAppToast('過去の購入履歴', '過去の購入レシピ12件を読み込みました。タップして詳細を確認できます。')" class="w-[136px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 flex flex-col justify-center items-center text-center cursor-pointer hover:border-brand-forest/40 transition shadow-xs">
+                                            <div class="w-8 h-8 rounded-full bg-brand-moss/60 flex items-center justify-center text-brand-forest mb-2">
+                                                <i class="fa-solid fa-ellipsis"></i>
+                                            </div>
+                                            <span class="text-[11px] font-bold text-brand-charcoal block">他の12件を表示</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Figma Frame 5: 特集 Banner -->
+                                <div class="bg-gradient-to-r from-[#2C6B4E] to-[#3D8C68] rounded-2xl p-4 text-white relative overflow-hidden shadow-xs">
+                                    <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full"></div>
+                                    <span class="text-[9px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase">特集</span>
+                                    <h5 class="text-xs font-bold mt-1.5">旬の春夏野菜をおいしく、ヘルシーに。</h5>
+                                    <p class="text-[9px] text-white/80 mt-0.5">今週の総合売筋 × 価格 × 博多老舗のツケ</p>
+                                </div>
+
+                                <!-- Figma Frame 5: カテゴリ別に探す -->
+                                <div class="space-y-2.5">
+                                    <h4 class="text-xs font-black text-brand-charcoal/80 uppercase">カテゴリ別に探す</h4>
+                                    <div class="grid grid-cols-2 gap-2 text-xs">
+                                        <button onclick="gachaWithCategory('和食')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🌾</span>
+                                            <span class="text-[11px] font-bold text-brand-charcoal">農家伝承の和食</span>
+                                        </button>
+                                        <button onclick="gachaWithCategory('洋風')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🍝</span>
+                                            <span class="text-[11px] font-bold text-brand-charcoal">お洒落な洋風</span>
+                                        </button>
+                                        <button onclick="gachaWithCategory('酒の肴')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🍶</span>
+                                            <span class="text-[11px] font-bold text-brand-charcoal">10分で作る酒肴</span>
+                                        </button>
+                                        <button onclick="gachaWithCategory('無農薬')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🥗</span>
+                                            <span class="text-[11px] font-bold text-brand-charcoal">無農薬レシピ</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- 本日の注目エリア -->
+                                <div class="bg-[#F4EFE6] rounded-2xl p-3.5 flex items-center justify-between border border-brand-moss/60">
+                                    <div class="space-y-1">
+                                        <span class="text-[9px] text-brand-terracotta font-bold">福岡・糸島（ITOSHIMA）</span>
+                                        <h5 class="text-xs font-bold text-brand-charcoal">今朝採れ！朝イチ便直売所</h5>
+                                        <p class="text-[10px] text-brand-charcoal/60">本日17:00までの注文で今晩お届け</p>
+                                    </div>
+                                    <div class="w-10 h-10 bg-white rounded-xl shadow-xs flex items-center justify-center flex-shrink-0">
+                                        <i class="fa-solid fa-truck-fast text-brand-forest text-base"></i>
                                     </div>
                                 </div>
                             </div>
@@ -483,33 +635,44 @@
                             </div>
 
                             <!-- SCREEN 2: Recipe Detail with structural elements -->
-                            <div id="screen-recipe" class="hidden p-4 space-y-5">
-                                <div class="flex items-center space-x-3 border-b border-brand-moss pb-3">
-                                    <button onclick="switchScreen('screen-home')" class="text-brand-charcoal/80 hover:text-brand-forest focus:outline-none" aria-label="戻る">
-                                        <i class="fa-solid fa-arrow-left text-base"></i>
-                                    </button>
-                                    <h3 class="text-sm font-black text-brand-charcoal">今日の特選めぐりレシピ</h3>
-                                    <span id="recipe-source-badge" style="display: none !important;"></span>
+                            <div id="screen-recipe" class="hidden p-4 space-y-4">
+                                <div class="flex items-center justify-between border-b border-brand-moss pb-2.5">
+                                    <div class="flex items-center space-x-2.5">
+                                        <button onclick="switchScreen('screen-home')" class="w-7 h-7 rounded-full bg-brand-moss/60 hover:bg-brand-forest hover:text-white flex items-center justify-center text-brand-charcoal transition focus:outline-none" aria-label="戻る">
+                                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                                        </button>
+                                        <h3 class="text-xs font-black text-brand-charcoal">今日の特選めぐりレシピ</h3>
+                                    </div>
+                                    <span id="recipe-source-badge" class="text-[9px] font-bold px-2 py-0.5 rounded-full text-white bg-brand-forest"></span>
                                 </div>
 
-                                <div class="space-y-2">
-                                    <h4 class="text-lg font-black text-brand-charcoal leading-tight" id="recipe-title">熊本デコポンのシャキシャキ夏サラダ</h4>
-                                    <p class="text-[10px] text-brand-charcoal/60 leading-relaxed" id="recipe-desc">阿蘇の火山灰土壌で豊かに育った甘いデコポンと、シャキシャキの博多蕾菜の組み合わせが抜群の一皿。</p>
+                                <!-- Figma Frame 11 Hero Recipe Card with Image -->
+                                <div class="relative w-full h-36 rounded-2xl overflow-hidden shadow-sm border border-brand-moss/50 bg-[#F4EFE6] group" id="recipe-hero-wrapper">
+                                    <img id="recipe-hero-img" src="assets/images/itoshimapork_shabu.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent flex flex-col justify-end p-3.5">
+                                        <span class="text-[9px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase w-fit" id="recipe-hero-origin">福岡県糸島市</span>
+                                        <h4 class="text-xs font-black text-white mt-1 leading-snug drop-shadow-sm" id="recipe-title">福岡県の美味しい旬：「糸島ポークとシャキシャキ新たまねぎの極上ゆずポン冷しゃぶ」</h4>
+                                    </div>
                                 </div>
 
-                                <div class="space-y-4">
+                                <!-- Recipe Story Box -->
+                                <div class="bg-white border border-brand-moss/60 rounded-2xl p-3 shadow-xs">
+                                    <p class="text-[10px] text-brand-charcoal/70 leading-relaxed" id="recipe-desc">伝統製法の本醸造生醤油に青ゆずをブレンドした「糸島ゆずポン酢」が主役。糸島ポークをさっと茹で、地元名物の新たまねぎやシャキシャキの有機レタスと楽しむ冷しゃぶです。</p>
+                                </div>
+
+                                <div class="space-y-3">
                                     <div class="flex items-center justify-between text-xs border-b border-brand-moss/60 pb-1">
-                                        <span class="font-bold text-brand-charcoal/70">必要な食材（2人前）</span>
+                                        <span class="font-bold text-brand-charcoal/80 text-[11px]">必要な食材（2人前）</span>
                                         <span class="text-[10px] text-brand-charcoal/40">すべて地元厳選食材</span>
                                     </div>
 
-                                    <div class="space-y-3" id="recipe-ingredients-list">
+                                    <div class="space-y-2.5" id="recipe-ingredients-list">
                                         <!-- Dynamic content injected by JavaScript -->
                                     </div>
                                 </div>
 
-                                <div class="space-y-2.5 pt-4">
-                                    <button onclick="addAllIngredientsToCart()" class="w-full bg-brand-forest hover:bg-brand-forestLight text-white py-3 rounded-xl text-xs font-bold tracking-widest shadow-md flex items-center justify-center gap-2">
+                                <div class="space-y-2 pt-2">
+                                    <button onclick="addAllIngredientsToCart()" class="w-full bg-brand-forest hover:bg-brand-forestLight text-white py-3 rounded-xl text-xs font-bold tracking-widest shadow-md flex items-center justify-center gap-2 transition active:scale-98">
                                         <i class="fa-solid fa-cart-plus"></i>
                                         <span>食材をすべてカートに入れる</span>
                                     </button>
@@ -578,46 +741,144 @@
                                 </div>
                             </div>
 
-                            <!-- SCREEN 4: Interactive Japan Map Exploration -->
+                            <!-- SCREEN 4: Interactive Japan Map Exploration (Figma Frame 31) -->
                             <div id="screen-map" class="hidden p-4 space-y-4">
                                 <div class="border-b border-brand-moss pb-2">
-                                    <h3 class="text-sm font-black text-brand-charcoal">日本風土・地域探索</h3>
-                                    <p class="text-[9px] text-brand-charcoal/50">日本各地の優れた風土と生産者から選ぶ</p>
+                                    <h3 class="text-sm font-black text-brand-charcoal">産地から探す</h3>
+                                    <p class="text-[9px] text-brand-charcoal/50">タップで都道府県を選択して食材を見つけよう</p>
                                 </div>
 
-                                <div class="bg-[#F4EFE6] rounded-2xl p-3 border border-brand-moss text-center space-y-3">
-                                    <span class="text-[10px] text-brand-charcoal/50 block">タップで都道府県を選択して食材を見つける</span>
-                                    
-                                    <div class="grid grid-cols-3 gap-2">
-                                        <button onclick="selectPrefecture('北海道')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">HOKKAIDO</span>
-                                            <span>北海道</span>
-                                        </button>
-                                        <button onclick="selectPrefecture('福岡県')" class="pref-btn bg-brand-forest text-white border border-brand-forest rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">FUKUOKA</span>
-                                            <span>福岡県</span>
-                                        </button>
-                                        <button onclick="selectPrefecture('高知県')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">KOCHI</span>
-                                            <span>高知県</span>
-                                        </button>
+                                <!-- Japan Grid Map Container (1:1 from Figma map Container) -->
+                                <div class="bg-[rgba(244,232,216,0.3)] h-[204px] relative rounded-[16px] w-full border border-brand-moss/60 overflow-hidden shadow-inner flex items-center justify-center p-2 select-none" id="japan-map-container">
+                                    <!-- Floating Active Prefecture Badge (Top-Left) -->
+                                    <div class="absolute left-3 top-3 bg-[#f85f3b] text-white px-3 py-1 rounded-[10px] text-xs font-bold shadow-sm transition-all duration-300 flex items-center gap-1.5 z-20" id="map-active-badge">
+                                        <i class="fa-solid fa-location-dot text-[10px]"></i>
+                                        <span id="map-badge-text">福岡</span>
                                     </div>
-                                    <div class="grid grid-cols-2 gap-2">
-                                        <button onclick="selectPrefecture('熊本県')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">KUMAMOTO</span>
-                                            <span>熊本県</span>
-                                        </button>
-                                        <button onclick="selectPrefecture('京都府')" class="pref-btn bg-white border border-brand-moss rounded-xl py-3 text-xs font-bold hover:bg-brand-forest hover:text-white transition shadow-sm block">
-                                            <span class="block text-[8px] text-brand-terracotta font-bold">KYOTO</span>
-                                            <span>京都府</span>
-                                        </button>
+
+                                    <!-- Tap Hint (Top-Right) -->
+                                    <div class="absolute right-3 top-3 text-[10px] text-brand-charcoal/50 font-medium z-20">
+                                        <span class="bg-white/80 backdrop-blur-sm px-2 py-0.5 rounded-full border border-brand-moss/40 shadow-xs flex items-center gap-1">
+                                            <i class="fa-solid fa-map-pin text-[9px] text-[#f85f3b]"></i>
+                                            <span>列島タップ切替</span>
+                                        </span>
+                                    </div>
+
+                                    <!-- Japan Archipelago Grid Map Inline-Grid -->
+                                    <div class="relative w-[280px] h-[180px] flex items-center justify-center transform scale-95">
+                                        <div class="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0">
+                                            <!-- Block 1 (Saga/Nagasaki area) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-0 mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 2 -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-0 mt-[135.05px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 3 (Okinawa) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-0 mt-[164.99px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 4: 熊本県 (Interactive) -->
+                                            <button id="map-block-熊本県" onclick="selectPrefecture('熊本県')" data-default-color="#0c6a4a" title="熊本県" class="map-grid-item map-block bg-[#0c6a4a] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[18.15px] mt-[135.05px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
+                                            <!-- Block 5 (Kagoshima) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-0 mt-[149.7px] w-[33.873px] rounded-[2px]"></div>
+                                            <!-- Block 6: 福岡県 (Interactive - Active by default) -->
+                                            <button id="map-block-福岡県" onclick="selectPrefecture('福岡県')" data-default-color="#0c6a4a" title="福岡県" class="map-grid-item map-block bg-[#f85f3b] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[18.15px] mt-[120.4px] w-[15.727px] rounded-[2px] shadow-sm ring-2 ring-white scale-110 z-10 focus:outline-none"></button>
+                                            <!-- Block 7 (Chugoku - Shimane) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[75.61px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 8 (Hyogo North) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[110.69px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 9 (Shikoku - Ehime) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[71.38px] mt-[150.33px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 10 (Hiroshima) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[75.61px] mt-[135.68px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 11 (Hyogo South) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[110.69px] mt-[135.68px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 12 (Wakayama) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[110.69px] mt-[150.33px] w-[33.268px] rounded-[2px]"></div>
+                                            <!-- Block 13 (Fukushima) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[198.4px] mt-[89.82px] w-[33.268px] rounded-[2px]"></div>
+                                            <!-- Block 14 (Aomori) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[198.4px] mt-[45.86px] w-[33.268px] rounded-[2px]"></div>
+                                            <!-- Block 15: 北海道 (Interactive) -->
+                                            <button id="map-block-北海道" onclick="selectPrefecture('北海道')" data-default-color="#167e5a" title="北海道" class="map-grid-item map-block bg-[#167e5a] hover:bg-[#f85f3b] cursor-pointer h-[42.043px] ml-[198.4px] mt-0 w-[49.6px] rounded-[3px] focus:outline-none"></button>
+                                            <!-- Block 16: 高知県 (Interactive) -->
+                                            <button id="map-block-高知県" onclick="selectPrefecture('高知県')" data-default-color="#0c6a4a" title="高知県" class="map-grid-item map-block bg-[#0c6a4a] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[71.38px] mt-[165.62px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
+                                            <!-- Block 17 (Okayama) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[93.15px] mt-[135.68px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 18 (Osaka) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[128.23px] mt-[135.68px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 19 (Nara) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[145.78px] mt-[135.68px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 20 (Fukui) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[145.78px] mt-[105.11px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 21 (Tokushima) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[88.92px] mt-[165.62px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 22 (Tottori) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[93.15px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 23: 京都府 (Interactive) -->
+                                            <button id="map-block-京都府" onclick="selectPrefecture('京都府')" data-default-color="#117150" title="京都府" class="map-grid-item map-block bg-[#117150] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[128.23px] mt-[120.4px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
+                                            <!-- Block 24 (Shiga) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[145.78px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 25 (Ishikawa) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[145.78px] mt-[89.82px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 26 (Toyama) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[163.32px] mt-[89.82px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 27 (Gunma) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[198.4px] mt-[105.11px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 28 (Akita) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[198.4px] mt-[60.52px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 29 (Tokyo) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[198.4px] mt-[134.41px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 30 (Chiba South) -->
+                                            <div class="map-grid-item bg-[#117150] h-[28.028px] ml-[215.94px] mt-[134.41px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 31 (Saitama) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[198.4px] mt-[119.76px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 32 (Yamagata) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[198.4px] mt-[75.17px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 33 (Kanagawa) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[198.4px] mt-[149.06px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 34 (Gifu) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[28.665px] ml-[163.32px] mt-[105.11px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 35 (Nagano) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[28.665px] ml-[180.86px] mt-[105.11px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 36 (Aichi) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[163.32px] mt-[135.05px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 37 (Niigata) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[180.86px] mt-[89.82px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 38 (Tochigi) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[215.94px] mt-[105.11px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 39 (Iwate) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[215.94px] mt-[60.52px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 40 (Ibaraki) -->
+                                            <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[215.94px] mt-[119.76px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 41 (Miyagi) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[215.94px] mt-[75.17px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 42 (Shizuoka West) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[180.86px] mt-[135.05px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 43 (Shizuoka East) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[180.86px] mt-[149.7px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 44 (Kagawa) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[88.92px] mt-[150.33px] w-[15.727px] rounded-[2px]"></div>
+                                            <!-- Block 45 (Oita) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[35.69px] mt-[120.4px] w-[16.332px] rounded-[2px]"></div>
+                                            <!-- Block 46 (Miyazaki) -->
+                                            <div class="map-grid-item bg-[#0c6a4a] h-[28.028px] ml-[35.69px] mt-[135.05px] w-[16.332px] rounded-[2px]"></div>
+                                            <!-- Block 47 (Yamaguchi) -->
+                                            <div class="map-grid-item bg-[#167e5a] h-[28.665px] ml-[57.46px] mt-[120.4px] w-[16.332px] rounded-[2px]"></div>
+                                        </div>
                                     </div>
                                 </div>
 
-                                <div class="space-y-3">
-                                    <div class="flex items-center justify-between text-xs font-bold text-brand-charcoal/70">
-                                        <span id="map-selected-pref">福岡県</span>
-                                        <span>厳選3産品</span>
+                                <!-- Quick Selector Pills (Figma compatible) -->
+                                <div class="flex items-center justify-between gap-1 overflow-x-auto no-scrollbar pb-1 text-xs">
+                                    <button onclick="selectPrefecture('福岡県')" class="pref-btn bg-brand-forest text-white border border-brand-forest px-3 py-1.5 rounded-xl font-bold shadow-xs transition flex-shrink-0">福岡県</button>
+                                    <button onclick="selectPrefecture('熊本県')" class="pref-btn bg-white border border-brand-moss px-3 py-1.5 rounded-xl font-bold text-brand-charcoal hover:border-brand-forest shadow-xs transition flex-shrink-0">熊本県</button>
+                                    <button onclick="selectPrefecture('高知県')" class="pref-btn bg-white border border-brand-moss px-3 py-1.5 rounded-xl font-bold text-brand-charcoal hover:border-brand-forest shadow-xs transition flex-shrink-0">高知県</button>
+                                    <button onclick="selectPrefecture('京都府')" class="pref-btn bg-white border border-brand-moss px-3 py-1.5 rounded-xl font-bold text-brand-charcoal hover:border-brand-forest shadow-xs transition flex-shrink-0">京都府</button>
+                                    <button onclick="selectPrefecture('北海道')" class="pref-btn bg-white border border-brand-moss px-3 py-1.5 rounded-xl font-bold text-brand-charcoal hover:border-brand-forest shadow-xs transition flex-shrink-0">北海道</button>
+                                </div>
+
+                                <!-- Prefecture Items Section (Figma Frame 31) -->
+                                <div class="space-y-3 pt-1">
+                                    <div class="flex items-center justify-between text-xs font-bold text-brand-charcoal">
+                                        <h4 class="text-sm font-bold text-brand-charcoal flex items-center gap-1.5" id="map-selected-pref">福岡県</h4>
+                                        <span class="text-[11px] text-[#7d6f5f] font-normal" id="map-item-count">厳選3商品</span>
                                     </div>
 
                                     <div class="space-y-2.5" id="map-prefecture-items">
@@ -632,70 +893,90 @@
                                     <h3 class="text-sm font-black text-brand-charcoal">めぐりレシピ広場</h3>
                                     <p class="text-[9px] text-brand-charcoal/50">今みんなが作っている、地方食材レシピ</p>
                                 </div>
-                                 <div class="space-y-2">
-                                     <span class="text-[10px] font-bold text-brand-charcoal/70 block">最近購入したレシピ</span>
-                                     <div class="flex space-x-3 overflow-x-auto no-scrollbar pb-1">
-                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 space-y-1.5 flex flex-col justify-between">
-                                             <div class="w-full h-[110px] rounded-xl overflow-hidden bg-brand-moss">
-                                                 <img src="assets/images/recipe_tomato_pasta.png" class="w-full h-full object-cover">
-                                             </div>
-                                             <div>
-                                                 <span class="text-[10px] font-bold text-brand-charcoal block truncate">糸島トマトパスタ</span>
-                                                 <span class="text-[8px] text-brand-terracotta font-bold block">福岡県糸島市</span>
-                                             </div>
-                                         </div>
-                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 space-y-1.5 flex flex-col justify-between">
-                                             <div class="w-full h-[110px] rounded-xl overflow-hidden bg-brand-moss">
-                                                 <img src="assets/images/recipe_pork_shogayaki.png" class="w-full h-full object-cover">
-                                             </div>
-                                             <div>
-                                                 <span class="text-[10px] font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
-                                                 <span class="text-[8px] text-brand-terracotta font-bold block">北海道帯広市</span>
-                                             </div>
-                                         </div>
-                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 space-y-1.5 flex flex-col justify-between">
-                                             <div class="w-full h-[110px] rounded-xl overflow-hidden bg-brand-moss">
-                                                 <img src="assets/images/recipe_sudachi_onigiri.png" class="w-full h-full object-cover">
-                                             </div>
-                                             <div>
-                                                 <span class="text-[10px] font-bold text-brand-charcoal block truncate">徳島すだちおにぎり</span>
-                                                 <span class="text-[8px] text-brand-terracotta font-bold block">徳島県徳島市</span>
-                                             </div>
-                                         </div>
-                                         <div class="w-[145px] h-[174px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 flex flex-col justify-center items-center text-center">
-                                             <div class="w-8 h-8 rounded-full bg-brand-moss flex items-center justify-center text-brand-forest mb-2">
-                                                 <i class="fa-solid fa-ellipsis"></i>
-                                             </div>
-                                             <span class="text-[10px] font-bold text-brand-charcoal block">他の12件を表示</span>
-                                         </div>
-                                     </div>
-                                 </div>
-
-                                <div class="bg-brand-forest text-white rounded-2xl p-4 relative overflow-hidden shadow-sm">
-                                    <span class="text-[8px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase">特集</span>
-                                    <h4 class="text-xs font-black mt-1">旬の春夏野菜をおいしく、ヘルシーに。</h4>
-                                    <p class="text-[9px] text-white/70 mt-1">今週の総合評価第1位：博多蕾菜のソテー</p>
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between">
+                                        <h4 class="text-xs font-black text-brand-charcoal/80 uppercase">最近購入したレシピ</h4>
+                                        <span onclick="showAppToast('過去の購入履歴', '過去の購入レシピ12件を読み込みました。タップして詳細を確認できます。')" class="text-[10px] text-brand-forest font-bold cursor-pointer hover:underline">他の12件を表示</span>
+                                    </div>
+                                    <div class="flex gap-3 overflow-x-auto no-scrollbar pb-1.5 -mx-4 px-4 scroll-tray" id="square-recipe-tray">
+                                        <!-- Card 1 -->
+                                        <div onclick="openFeaturedRecipe('itoshima_pasta')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/recipe_tomato_pasta.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">糸島トマトパスタ</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                            </div>
+                                        </div>
+                                        <!-- Card 2 -->
+                                        <div onclick="openFeaturedRecipe('tokachi_pork')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/recipe_pork_shogayaki.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">北海道帯広市</span>
+                                            </div>
+                                        </div>
+                                        <!-- Card 3 -->
+                                        <div onclick="openFeaturedRecipe('sudachi_onigiri')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/recipe_sudachi_onigiri.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">徳島すだちおにぎり</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">徳島県神山町</span>
+                                            </div>
+                                        </div>
+                                        <!-- Card 4 -->
+                                        <div onclick="openFeaturedRecipe('itoshima_cold_shabu')" class="w-[136px] bg-white border border-brand-moss rounded-2xl p-2.5 flex-shrink-0 space-y-1.5 flex flex-col justify-between cursor-pointer hover:border-brand-forest/40 transition group shadow-xs">
+                                            <div class="w-full h-24 rounded-xl overflow-hidden bg-brand-moss">
+                                                <img src="assets/images/itoshimapork_shabu.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                            </div>
+                                            <div>
+                                                <span class="text-xs font-bold text-brand-charcoal block truncate">糸島ゆずポン冷しゃぶ</span>
+                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                            </div>
+                                        </div>
+                                        <!-- Card 5 -->
+                                        <div onclick="showAppToast('過去の購入履歴', '過去の購入レシピ12件を読み込みました。タップして詳細を確認できます。')" class="w-[136px] bg-white border border-brand-moss p-2.5 rounded-2xl flex-shrink-0 flex flex-col justify-center items-center text-center cursor-pointer hover:border-brand-forest/40 transition shadow-xs">
+                                            <div class="w-8 h-8 rounded-full bg-brand-moss/60 flex items-center justify-center text-brand-forest mb-2">
+                                                <i class="fa-solid fa-ellipsis"></i>
+                                            </div>
+                                            <span class="text-[11px] font-bold text-brand-charcoal block">他の12件を表示</span>
+                                        </div>
+                                    </div>
                                 </div>
 
-                                <div class="space-y-3">
-                                    <span class="text-[10px] font-bold text-brand-charcoal/70 block">カテゴリ別に探す</span>
-                                    <div class="grid grid-cols-2 gap-2.5 text-xs">
-                                        <div onclick="gachaWithCategory('和食')" class="bg-white border border-brand-moss hover:border-brand-forest p-3 rounded-xl flex items-center justify-between cursor-pointer">
-                                            <span>農家伝承の和食</span>
+                                <!-- 特集 Banner (Image 2) -->
+                                <div class="bg-[#166948] text-white rounded-2xl p-4 relative overflow-hidden shadow-xs">
+                                    <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full"></div>
+                                    <span class="text-[9px] bg-brand-terracotta text-white font-bold px-2 py-0.5 rounded-full uppercase">特集</span>
+                                    <h4 class="text-xs font-bold mt-1.5 leading-snug">旬の春夏野菜をおいしく、ヘルシーに。</h4>
+                                    <p class="text-[9px] text-white/80 mt-0.5">今週の総合売筋×価格×博多老舗のツケ</p>
+                                </div>
+
+                                <!-- カテゴリ別に探す (Image 2) -->
+                                <div class="space-y-2.5">
+                                    <span class="text-xs font-black text-brand-charcoal/80 uppercase block">カテゴリ別に探す</span>
+                                    <div class="grid grid-cols-2 gap-2 text-xs">
+                                        <button onclick="gachaWithCategory('和食')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-3 rounded-2xl text-left flex items-center justify-between transition shadow-xs">
+                                            <span class="text-[11px] font-bold text-brand-charcoal">農家伝承の和食</span>
                                             <i class="fa-solid fa-chevron-right text-[10px] text-brand-charcoal/30"></i>
-                                        </div>
-                                        <div onclick="gachaWithCategory('洋食')" class="bg-white border border-brand-moss hover:border-brand-forest p-3 rounded-xl flex items-center justify-between cursor-pointer">
-                                            <span>お洒落な洋風アレンジ</span>
+                                        </button>
+                                        <button onclick="gachaWithCategory('洋食')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-3 rounded-2xl text-left flex items-center justify-between transition shadow-xs">
+                                            <span class="text-[11px] font-bold text-brand-charcoal">お洒落な洋風アレンジ</span>
                                             <i class="fa-solid fa-chevron-right text-[10px] text-brand-charcoal/30"></i>
-                                        </div>
-                                        <div onclick="gachaWithCategory('おつまみ')" class="bg-white border border-brand-moss hover:border-brand-forest p-3 rounded-xl flex items-center justify-between cursor-pointer">
-                                            <span>10分で作る酒の肴</span>
+                                        </button>
+                                        <button onclick="gachaWithCategory('おつまみ')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-3 rounded-2xl text-left flex items-center justify-between transition shadow-xs">
+                                            <span class="text-[11px] font-bold text-brand-charcoal">10分で作る酒の肴</span>
                                             <i class="fa-solid fa-chevron-right text-[10px] text-brand-charcoal/30"></i>
-                                        </div>
-                                        <div onclick="gachaWithCategory('子供ごはん')" class="bg-white border border-brand-moss hover:border-brand-forest p-3 rounded-xl flex items-center justify-between cursor-pointer">
-                                            <span>子供向け無農薬レシピ</span>
+                                        </button>
+                                        <button onclick="gachaWithCategory('子供ごはん')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-3 rounded-2xl text-left flex items-center justify-between transition shadow-xs">
+                                            <span class="text-[11px] font-bold text-brand-charcoal">子供向け無農薬レシピ</span>
                                             <i class="fa-solid fa-chevron-right text-[10px] text-brand-charcoal/30"></i>
-                                        </div>
+                                        </button>
                                     </div>
                                 </div>
                             </div>
@@ -913,7 +1194,7 @@
                                 </div>
                             </div>
 
-                            <div class="pb-8">
+                            <div class="pb-28">
                                 <button onclick="confirmOrder()" class="w-full bg-brand-forest hover:bg-brand-forestLight text-white py-3.5 rounded-xl text-xs font-bold tracking-widest shadow-md transition">
                                     注文を確定して、地方を応援する！
                                 </button>
@@ -956,7 +1237,7 @@
                                 </div>
                             </div>
 
-                            <div class="pb-8">
+                            <div class="pb-28">
                                 <button onclick="resetAppFlow()" class="w-full bg-brand-forest text-white py-3 rounded-xl text-xs font-bold shadow transition">
                                     ホームに戻る
                                 </button>
@@ -964,12 +1245,12 @@
                         </div>
 
                         <!-- Navigation Tab Bar -->
-                        <div class="absolute bottom-0 left-0 w-full z-30 flex items-center justify-around select-none border-t border-brand-moss/30 rounded-b-[38px]" id="app-navbar" style="height: 76px; background-size: 100% 100%; background-repeat: no-repeat; background-image: url('assets/images/nav_create.svg');">
+                        <div class="absolute bottom-0 left-0 w-full z-30 flex items-center justify-around select-none rounded-b-[38px]" id="app-navbar" style="height: 96px; width: 390px; background-size: 100% 100%; background-repeat: no-repeat; background-image: url('assets/images/nav_create.svg');">
                             <button onclick="switchScreen('screen-square')" class="w-1/5 h-full focus:outline-none" aria-label="レシピ広場"></button>
                             <button onclick="switchScreen('screen-map')" class="w-1/5 h-full focus:outline-none" aria-label="地図探索"></button>
                             <button onclick="switchScreen('screen-home')" class="w-1/5 h-full focus:outline-none" aria-label="レシピ作成"></button>
                             <button onclick="switchScreen('screen-cart')" class="w-1/5 h-full relative focus:outline-none" aria-label="カート">
-                                <span class="absolute top-2 right-4 w-4 h-4 bg-brand-terracotta text-white rounded-full flex items-center justify-center text-[8px] hidden" id="cart-badge">0</span>
+                                <span class="absolute top-8 right-5 w-4 h-4 bg-brand-terracotta text-white rounded-full flex items-center justify-center text-[8px] hidden" id="cart-badge">0</span>
                             </button>
                             <button onclick="switchScreen('screen-user')" class="w-1/5 h-full focus:outline-none" aria-label="マイページ"></button>
                         </div>
@@ -1024,31 +1305,80 @@
         }
     };
 
+    const FeaturedRecipes = {
+        "itoshima_pasta": {
+            title: "福岡県糸島発：「糸島完熟トマトと有機ハーブの極上生パスタ」",
+            desc: "玄界灘の豊かな陽光を浴びて完熟した糸島産トマトの濃厚な甘酸っぱさをベースに、採れたての有機バジルとEXVオリーブオイルで香り高く仕上げた絶品パスタです。",
+            origin: "福岡県糸島市",
+            image: "assets/images/recipe_tomato_pasta.png",
+            ingredients: [
+                { id: "feat_tomato", name: "糸島産濃厚完熟トマト (4玉)", cate: "特選野菜", origin: "福岡県糸島市", price: 420, icon: "🍅", rating: "4.9", image: "assets/images/recipe_tomato_pasta.png", desc: "自然熟成で糖度を高めた甘みたっぷりの濃厚トマト。", msg: "ソースにすると旨味がジュワッと凝縮されます！", replacement: [] },
+                { id: "feat_pasta", name: "糸島手延べもちもち生パスタ麺", cate: "主食", origin: "福岡県糸島市", price: 380, icon: "🍝", rating: "4.8", desc: "福岡県産小麦100%使用。ソースが絡む絶妙なコシ。", msg: "茹で時間3分で極上のアルデンテになります。", replacement: [] },
+                { id: "feat_basil", name: "糸島有機生バジル＆EXVオリーブオイル", cate: "調味料", origin: "福岡県糸島市", price: 410, icon: "🌿", rating: "4.7", desc: "摘みたてバジルの鮮烈な香りと最高級オリーブオイル。", msg: "仕上げにひと回しして豊かな香りをお楽しみください。", replacement: [] },
+                { id: "feat_salt", name: "糸島またいちの塩 (結晶塩)", cate: "調味料", origin: "福岡県糸島市", price: 220, icon: "🧂", rating: "4.8", desc: "立体塩田でじっくり天日濃縮した旨み塩。", msg: "塩ひとつでパスタ全体の味がキュッと引き締まります。", replacement: [] }
+            ]
+        },
+        "tokachi_pork": {
+            title: "北海道十勝発：「十勝ハーブポークと有機根生姜の極厚生姜焼き」",
+            desc: "北海道十勝の広大な自然と17種類の天然ハーブで育ったハーブポーク。きめ細かく甘みのある極上ロース肉に、高知産囲い生姜のすりおろし特製タレを絡めました。",
+            origin: "北海道帯広市",
+            image: "assets/images/recipe_pork_shogayaki.png",
+            ingredients: [
+                { id: "feat_pork", name: "十勝ハーブポーク極薄スライス (300g)", cate: "特選肉", origin: "北海道十勝", price: 980, icon: "🥓", rating: "4.9", image: "assets/images/pork.png", desc: "ハーブ飼育で脂の融点が低く、口どけと甘みが最高峰。", msg: "サッと強火で両面を焼くだけで、極上の柔らかさに！", replacement: [] },
+                { id: "feat_ginger", name: "高知土佐有機栽培 囲い生姜", cate: "香味野菜", origin: "高知県香美市", price: 320, icon: "🫚", rating: "4.8", desc: "熟成させた生姜ならではの深みある辛みと豊かな芳香。", msg: "皮ごとすりおろして使うのが一番香り高いですよ！", replacement: [] },
+                { id: "feat_onion", name: "北海道北見産新たまねぎ (3玉)", cate: "野菜", origin: "北海道北見市", price: 260, icon: "🧅", rating: "4.7", desc: "日照時間の長さが育んだ、甘みが際立つ北の大地の玉ねぎ。", msg: "お肉と一緒に炒めて甘辛タレを吸わせてください。", replacement: [] }
+            ]
+        },
+        "sudachi_onigiri": {
+            title: "四国徳島発：「徳島すだちと一本釣り本枯節の香ばし焼きおにぎり」",
+            desc: "徳島県神山町の清流沿いで育ったもぎたてすだちの清々しい酸味と、鹿児島県枕崎産の一本釣り本枯節の芳醇な旨味が、新米コシヒカリの焦がし醤油と絶妙に調和します。",
+            origin: "徳島県神山町",
+            image: "assets/images/recipe_sudachi_onigiri.png",
+            ingredients: [
+                { id: "feat_sudachi", name: "徳島神山もぎたて露地すだち (4個入)", cate: "果実", origin: "徳島県神山町", price: 350, icon: "🍋", rating: "4.9", desc: "爽快な酸味とビタミンCがギュッと詰まった旬のすだち。", msg: "焼きあがった熱々のおにぎりにキュッと搾ってどうぞ！", replacement: [] },
+                { id: "feat_katsuobushi", name: "枕崎産一本釣り本枯節 削り粉", cate: "乾物", origin: "鹿児島県枕崎市", price: 420, icon: "🐟", rating: "4.9", desc: "伝統カビ付け製法で半年熟成させた芳醇な最高級鰹節。", msg: "ご飯の中にも外側にもたっぷりまぶして香ばしく！", replacement: [] },
+                { id: "feat_rice", name: "魚沼産特別栽培コシヒカリ新米 (1kg)", cate: "主食", origin: "新潟県魚沼市", price: 580, icon: "🍙", rating: "4.8", desc: "雪解け水で育った粒立ちと甘みが際立つプレミアム米。", msg: "少し固めに炊いて香ばしく焼き上げてください。", replacement: [] }
+            ]
+        },
+        "itoshima_cold_shabu": {
+            title: "福岡県糸島発：「糸島豚とシャキシャキ旬野菜の極上ゆずポン冷しゃぶ」",
+            desc: "木桶仕込み本醸造醤油に青ゆず果汁をブレンドした特製ゆずポン酢が主役。糸島ポークをさっと茹で、地元名物の新たまねぎとシャキシャキつぼみ菜で楽しむ冷しゃぶです。",
+            origin: "福岡県糸島市",
+            image: "assets/images/itoshimapork_shabu.png",
+            ingredients: [
+                { id: "feat_shabu_pork", name: "糸島豚しゃぶしゃぶ用薄切り (200g)", cate: "特選肉", origin: "福岡県糸島市", price: 980, icon: "🥓", rating: "4.9", image: "assets/images/pork.png", desc: "サッと湯通しするだけで上質な甘みが広がる極上豚肉。", msg: "お湯にくぐらせて自然に冷ますとふんわり仕上がります！", replacement: [] },
+                { id: "feat_tsubomi", name: "博多つぼみ菜 (蕾菜)", cate: "特選野菜", origin: "福岡県糸島市", price: 380, icon: "🥬", rating: "4.8", image: "assets/images/tsubomina.png", desc: "春を告げるシャキシャキ野菜。ほろ苦さがアクセント。", msg: "軽く塩茹でして冷しゃぶに添えてください！", replacement: [] },
+                { id: "feat_ponzu", name: "糸島ゆずポン酢（生醤油ベース）", cate: "特選調味料", origin: "福岡県糸島市", price: 510, icon: "🍶", rating: "4.7", image: "assets/images/yuzu_ponzu.png", desc: "生搾り青ゆずの爽やかな酸味と熟成醤油のまろやかさ。", msg: "食べる直前にたっぷりかけてお召し上がりください！", replacement: [] },
+                { id: "feat_cucumber", name: "糸島産有機栽培シャキシャキきゅうり", cate: "野菜", origin: "福岡県糸島市", price: 240, icon: "🥒", rating: "4.6", image: "assets/images/cucumber.png", desc: "みずみずしく歯切れの良い有機露地きゅうり。", msg: "千切りにして敷き詰めると清涼感が抜群です！", replacement: [] }
+            ]
+        }
+    };
+
     const PrefectureDatabase = {
         "福岡県": [
-            { name: "博多つぼみ菜 (蕾菜)", price: 380, rating: "4.8", icon: "🥬", image: "assets/images/tsubomina.png", desc: "福岡发の新しいお野菜、シャキシャキのほろ苦さ" },
-            { name: "博多あまおう苺", price: 680, rating: "4.9", icon: "🍓", image: "assets/images/amaou_strawberry.png", desc: "「あかい・まるい・おきい・うまい」の代表格" },
-            { name: "糸島ゆずポン酢", price: 510, rating: "4.7", icon: "🍶", image: "assets/images/yuzu_ponzu.png", desc: "糸島产青ゆずをたっぷり使った芳醇ポン酢" }
+            { name: "博多つぼみ菜 (蕾菜)", price: 380, rating: "4.8", icon: "🥬", image: "assets/images/tsubomina.png", desc: "福岡発の新しいお野菜、シャキシャキのほろ苦さ" },
+            { name: "博多あまおう苺", price: 680, rating: "4.9", icon: "🍓", image: "assets/images/amaou_strawberry.png", desc: "「あかい・まるい・おおきい・うまい」の代表格" },
+            { name: "糸島ゆずポン酢", price: 510, rating: "4.7", icon: "🍶", image: "assets/images/yuzu_ponzu.png", desc: "糸島産青ゆずをたっぷり使った芳醇ポン酢" }
         ],
         "北海道": [
             { name: "十勝ハーブポーク", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "ハーブで育った上品な肉質と甘い脂身" },
-            { name: "大粒ホタテ貝柱", price: 1400, rating: "4.8", icon: "🐚", desc: "オホーツク海で育った圧倒的な甘みと肉厚さ" },
-            { name: "完熟ゴールドラッシュ(トウモロコシ)", price: 280, rating: "4.6", icon: "🌽", desc: "フルーツ並みに甘い、もぎたてトうもろこし" }
+            { name: "大粒ホタテ貝柱", price: 1400, rating: "4.8", icon: "🐚", image: "assets/images/hotate.png", desc: "オホーツク海で育った圧倒的な甘みと肉厚さ" },
+            { name: "完熟ゴールドラッシュ(トウモロコシ)", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "フルーツ並みに甘い、もぎたてとうもろこし" }
         ],
         "高知県": [
-            { name: "四万十川天然鮎 (2尾)", price: 1200, rating: "4.9", icon: "🐟", desc: "日本最後の清流から届く、体験したことのない川魚の香り" },
-            { name: "土佐のわら焼き戻り鰹（たたき）", price: 1580, rating: "4.9", icon: "🥩", desc: "本格的な藁焼きの香ばしさと極上の脂のり" },
-            { name: "四万十原木キクラゲ", price: 450, rating: "4.5", icon: "🍄", desc: "信じられないほどの極厚ぷるぷる食感" }
+            { name: "四万十川天然鮎 (2尾)", price: 1200, rating: "4.9", icon: "🐟", image: "assets/images/ayu.png", desc: "日本最後の清流から届く、体験したことのない川魚の香り" },
+            { name: "土佐のわら焼き戻り鰹（たたき）", price: 1580, rating: "4.9", icon: "🥩", image: "assets/images/katsuo.png", desc: "本格的な藁焼きの香ばしさと極上の脂のり" },
+            { name: "四万十原木キクラゲ", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "信じられないほどの極厚ぷるぷる食感" }
         ],
         "熊本県": [
             { name: "熊本みすみデコポン", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーな果肉" },
-            { name: "阿蘇の大地赤牛ステーキ肉", price: 2800, rating: "4.9", icon: "🥩", desc: "アミノ酸たっぷりのヘルシーで旨味の強い赤身肉" },
-            { name: "湧水で育てたジャンボ舞茸", price: 390, rating: "4.6", icon: "🍄", desc: "豊かな阿蘇の地下水で大きく育った、抜群の香り" }
+            { name: "阿蘇の大地赤牛ステーキ肉", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "アミノ酸たっぷりのヘルシーで旨味の強い赤身肉" },
+            { name: "湧水で育てたジャンボ舞茸", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "豊かな阿蘇の地下水で大きく育った、抜群の香り" }
         ],
         "京都府": [
-            { name: "聖護院かぶら", price: 420, rating: "4.7", icon: "🧅", desc: "きめ細かく絹のような美しさと深い甘み" },
-            { name: "宇治伝統 手摘み抹茶", price: 880, rating: "4.8", icon: "🍵", desc: "お点前用の贅沢な香りと、上品な渋み" },
-            { name: "九条ねぎ (たっぷり束)", price: 320, rating: "4.6", icon: "🥬", desc: "じっくり育ち、甘くて柔らかい伝統京野菜" }
+            { name: "聖護院かぶら", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "きめ細かく絹のような美しさと深い甘み" },
+            { name: "宇治伝統 手摘み抹茶", price: 880, rating: "4.8", icon: "🍵", image: "assets/images/macha.png", desc: "お点前用の贅沢な香りと、上品な渋み" },
+            { name: "九条ねぎ (たっぷり束)", price: 320, rating: "4.6", icon: "🥬", image: "assets/images/kujonegi.png", desc: "じっくり育ち、甘くて柔らかい伝統京野菜" }
         ]
     };
 
@@ -1108,6 +1438,7 @@
                 navbar.style.backgroundImage = "url('assets/images/nav_profile.svg')";
             }
         }
+        initDraggableTrays();
     }
 
     function startAiDiagnosis() {
@@ -1160,12 +1491,21 @@
             activeRecipe = JSON.parse(JSON.stringify(MockRecipes[type]));
             
             const badge = document.getElementById('recipe-source-badge');
+            const heroImg = document.getElementById('recipe-hero-img');
+            const heroOrigin = document.getElementById('recipe-hero-origin');
+
             if (type === 'diagnosis') {
+                activeRecipe.isDiagnosis = true;
                 badge.innerText = `診断処方：${extraInfo}`;
                 badge.className = "text-[9px] font-bold px-2.5 py-0.5 rounded-full text-white bg-brand-forest";
+                if (heroImg) heroImg.src = "assets/images/decopon.png";
+                if (heroOrigin) heroOrigin.innerText = "熊本県宇城市";
             } else {
+                activeRecipe.isDiagnosis = false;
                 badge.innerText = `ガチャ：${gachaPeople}人前・${extraInfo}`;
                 badge.className = "text-[9px] font-bold px-2.5 py-0.5 rounded-full text-white bg-brand-terracotta";
+                if (heroImg) heroImg.src = "assets/images/ayu.png";
+                if (heroOrigin) heroOrigin.innerText = "高知県四万十市";
             }
 
             document.getElementById('recipe-title').innerText = activeRecipe.title;
@@ -1180,28 +1520,74 @@
         generateRecipe('gacha', cat);
     }
 
+    function openFeaturedRecipe(key) {
+        const feat = FeaturedRecipes[key];
+        if (!feat) return;
+        activeRecipe = JSON.parse(JSON.stringify(feat));
+        
+        const heroImg = document.getElementById('recipe-hero-img');
+        const heroOrigin = document.getElementById('recipe-hero-origin');
+        const badge = document.getElementById('recipe-source-badge');
+        
+        if (heroImg && feat.image) heroImg.src = feat.image;
+        if (heroOrigin && feat.origin) heroOrigin.innerText = feat.origin;
+        if (badge) {
+            badge.innerText = "最近購入したレシピ";
+            badge.className = "text-[9px] font-bold px-2.5 py-0.5 rounded-full text-white bg-brand-forest";
+        }
+
+        document.getElementById('recipe-title').innerText = activeRecipe.title;
+        document.getElementById('recipe-desc').innerText = activeRecipe.desc;
+
+        renderRecipeIngredients();
+        switchScreen('screen-recipe');
+    }
+
     function renderRecipeIngredients() {
         const container = document.getElementById('recipe-ingredients-list');
+        if (!container || !activeRecipe || !activeRecipe.ingredients) return;
         container.innerHTML = '';
 
         activeRecipe.ingredients.forEach((ing, idx) => {
             const card = document.createElement('div');
-            card.className = "bg-white border border-brand-moss rounded-2xl p-3.5 flex items-center justify-between shadow-sm hover:border-brand-forest/40 transition duration-300";
+            card.className = "bg-white border border-brand-moss/60 rounded-2xl p-3 flex items-center justify-between shadow-xs hover:border-brand-forest/40 transition duration-200";
+            
             const mediaHtml = ing.image 
-                ? `<img src="${ing.image}" class="w-10 h-10 rounded-xl object-cover shadow-inner">`
-                : `<div class="w-10 h-10 rounded-xl bg-brand-moss/40 flex items-center justify-center text-lg shadow-inner">${ing.icon}</div>`;
+                ? `<div class="size-14 rounded-xl bg-[rgba(244,232,216,0.4)] overflow-hidden shrink-0 shadow-inner flex items-center justify-center"><img src="${ing.image}" class="w-full h-full object-cover"></div>`
+                : `<div class="size-14 rounded-xl bg-[rgba(244,232,216,0.5)] flex items-center justify-center text-2xl shrink-0 shadow-inner">${ing.icon || '🥬'}</div>`;
+            
+            const rating = ing.rating || (4.6 + (idx * 0.1)).toFixed(1);
+            
+            // If the recipe has replacement options available (e.g. diagnosis or any item with replacement array), provide change button
+            const hasReplacement = ing.replacement && ing.replacement.length > 0;
+            const changeBtn = hasReplacement ? `
+                <button onclick="openIngredientReplace(${idx})" class="bg-[#FFF5F2] border border-[#f85f3b]/30 text-[#f85f3b] hover:bg-[#ffe8e0] px-2.5 py-1 rounded-[10px] text-[11px] font-bold transition flex items-center gap-1 shadow-xs" title="別の食材に変更">
+                    <i class="fa-solid fa-arrows-rotate text-[10px]"></i>
+                    <span>変更</span>
+                </button>
+            ` : '';
+
             card.innerHTML = `
-                <div class="flex items-center space-x-3">
+                <div class="flex items-center gap-3 min-w-0 flex-1 pr-2">
                     ${mediaHtml}
-                    <div class="space-y-0.5">
-                        <span class="block text-[8px] text-brand-terracotta font-bold tracking-wider">${ing.origin}</span>
-                        <span class="block text-xs font-bold text-brand-charcoal">${ing.name}</span>
-                        <span class="block text-[9px] text-brand-charcoal/40">${ing.cate} / ¥${ing.price}</span>
+                    <div class="min-w-0 flex-1 space-y-0.5">
+                        <div class="flex items-center gap-1">
+                            <span class="text-[9px] bg-brand-terracotta/10 text-brand-terracotta font-bold px-1.5 py-0.2 rounded">${ing.origin || '国内厳選産地'}</span>
+                        </div>
+                        <span class="block text-xs font-bold text-[#3d3229] truncate">${ing.name}</span>
+                        <div class="flex items-center gap-1 text-[11px]">
+                            <span class="text-[#fc7153] font-bold">★</span>
+                            <span class="text-[#fc7153] font-semibold">${rating}</span>
+                            <span class="text-[#7d6f5f]">/ ¥${ing.price}</span>
+                        </div>
                     </div>
                 </div>
-                <button onclick="openIngredientDetail(${idx})" class="bg-[#F3F4F0] border border-brand-forest/15 text-brand-forest hover:bg-brand-forest hover:text-white px-3 py-1 rounded-[10px] text-[10px] font-bold transition">
-                    詳細
-                </button>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button onclick="openIngredientDetail(${idx})" class="bg-[#F3F4F0] border border-brand-forest/15 text-[#0f7653] hover:bg-brand-forest hover:text-white px-2.5 py-1 rounded-[10px] text-[11px] font-bold transition shadow-xs">
+                        詳細
+                    </button>
+                    ${changeBtn}
+                </div>
             `;
             container.appendChild(card);
         });
@@ -1283,6 +1669,14 @@
         ing.origin = selectedOpt.origin;
         ing.icon = "🔄"; 
 
+        if (selectedOpt.name.includes("アスパラ")) ing.image = "assets/images/asparagus.png";
+        else if (selectedOpt.name.includes("あまおう")) ing.image = "assets/images/amaou_strawberry.png";
+        else if (selectedOpt.name.includes("赤牛")) ing.image = "assets/images/beef.png";
+        else if (selectedOpt.name.includes("つぼみ")) ing.image = "assets/images/tsubomina.png";
+        else if (selectedOpt.name.includes("ポーク") || selectedOpt.name.includes("豚")) ing.image = "assets/images/pork.png";
+        else if (selectedOpt.name.includes("舞茸")) ing.image = "assets/images/maitake.png";
+        else delete ing.image;
+
         ing.replacement[optIdx] = {
             name: oldIng.name,
             price: oldIng.price,
@@ -1291,6 +1685,7 @@
 
         renderRecipeIngredients();
         closeIngredientReplace();
+        showAppToast("食材を変更しました", `「${selectedOpt.name}」に変更しました。カート追加時に自動で反映されます。`);
     }
 
     function closeIngredientReplace() {
@@ -1314,6 +1709,12 @@
         switchScreen('screen-cart');
     }
 
+    function saveRecipe() {
+        if (!activeRecipe) return;
+        const titleShort = activeRecipe.title.includes('：') ? activeRecipe.title.split('：')[1].replace(/[「」]/g, '') : activeRecipe.title;
+        showAppToast("レシピを保存しました", `「${titleShort}」をお気に入り保存しました。マイページからいつでも確認できます。`);
+    }
+
     function renderCartView() {
         if (currentCart.length === 0) {
             document.getElementById('cart-empty-state').classList.remove('hidden');
@@ -1335,21 +1736,21 @@
         currentCart.forEach((ing, idx) => {
             total += ing.price;
             const item = document.createElement('div');
-            item.className = "flex items-center justify-between text-xs py-2 border-b border-brand-moss/40 last:border-0";
+            item.className = "flex items-center justify-between text-xs py-2.5 border-b border-brand-moss/40 last:border-0";
             const mediaHtml = ing.image 
-                ? `<img src="${ing.image}" class="w-10 h-10 rounded-xl object-cover shadow-sm">`
-                : `<span class="text-base">${ing.icon}</span>`;
+                ? `<img src="${ing.image}" class="w-full h-full object-cover">`
+                : `<span class="text-xl">${ing.icon || '🥬'}</span>`;
             item.innerHTML = `
-                <div class="flex items-center space-x-2.5">
-                    <div class="w-10 h-10 flex items-center justify-center">${mediaHtml}</div>
-                    <div>
-                        <span class="block font-bold text-brand-charcoal">${ing.name}</span>
-                        <span class="block text-[9px] text-brand-charcoal/40">${ing.origin}</span>
+                <div class="flex items-center space-x-3 min-w-0 flex-1 pr-2">
+                    <div class="size-11 rounded-xl bg-[rgba(244,232,216,0.4)] overflow-hidden shrink-0 shadow-inner flex items-center justify-center">${mediaHtml}</div>
+                    <div class="min-w-0 flex-1">
+                        <span class="block font-bold text-brand-charcoal text-xs truncate">${ing.name}</span>
+                        <span class="block text-[10px] text-brand-terracotta font-medium">${ing.origin || ''}</span>
                     </div>
                 </div>
-                <div class="text-right flex items-center space-x-3">
-                    <span class="font-bold text-brand-charcoal">¥${ing.price}</span>
-                    <button onclick="removeCartItem(${idx})" class="text-brand-charcoal/30 hover:text-brand-terracotta"><i class="fa-solid fa-trash-can"></i></button>
+                <div class="text-right flex items-center space-x-3 shrink-0">
+                    <span class="font-bold text-brand-charcoal text-xs">¥${ing.price}</span>
+                    <button onclick="removeCartItem(${idx})" class="text-brand-charcoal/30 hover:text-brand-terracotta transition p-1" title="削除"><i class="fa-solid fa-trash-can"></i></button>
                 </div>
             `;
             container.appendChild(item);
@@ -1450,42 +1851,73 @@
     }
 
     function selectPrefecture(prefName) {
+        // 1. Update quick pill buttons
         const buttons = document.querySelectorAll('.pref-btn');
         buttons.forEach(btn => {
             btn.classList.remove('bg-brand-forest', 'text-white', 'border-brand-forest');
-            btn.classList.add('bg-white', 'border-brand-moss');
+            btn.classList.add('bg-white', 'border-brand-moss', 'text-brand-charcoal');
         });
 
         const activeBtn = Array.from(buttons).find(btn => btn.innerText.includes(prefName));
         if (activeBtn) {
-            activeBtn.classList.remove('bg-white', 'border-brand-moss');
+            activeBtn.classList.remove('bg-white', 'border-brand-moss', 'text-brand-charcoal');
             activeBtn.classList.add('bg-brand-forest', 'text-white', 'border-brand-forest');
         }
 
-        document.getElementById('map-selected-pref').innerText = prefName;
+        // 2. Update Japan Map Grid highlight
+        const mapBlocks = document.querySelectorAll('.map-block');
+        mapBlocks.forEach(b => {
+            b.classList.remove('scale-110', 'ring-2', 'ring-white', 'z-10', 'shadow-md');
+            const defColor = b.getAttribute('data-default-color') || '#0c6a4a';
+            b.style.backgroundColor = defColor;
+        });
 
+        const targetBlock = document.getElementById('map-block-' + prefName);
+        if (targetBlock) {
+            targetBlock.style.backgroundColor = '#f85f3b';
+            targetBlock.classList.add('scale-110', 'ring-2', 'ring-white', 'z-10', 'shadow-md');
+        }
+
+        // 3. Update floating badge
+        const badgeText = document.getElementById('map-badge-text');
+        if (badgeText) {
+            badgeText.innerText = prefName.replace('県', '').replace('府', '');
+        }
+
+        // 4. Update section title
+        const titleEl = document.getElementById('map-selected-pref');
+        if (titleEl) titleEl.innerText = prefName;
+        const countEl = document.getElementById('map-item-count');
+        if (countEl) countEl.innerText = '厳選3商品';
+
+        // 5. Render items matching Figma Frame 31 card styling
         const container = document.getElementById('map-prefecture-items');
+        if (!container) return;
         container.innerHTML = '';
 
         const items = PrefectureDatabase[prefName] || [];
 
         items.forEach((item, idx) => {
             const card = document.createElement('div');
-            card.className = "bg-white border border-brand-moss rounded-2xl p-3 flex items-center justify-between shadow-sm hover:border-brand-forest/30 transition duration-300";
+            card.className = "bg-white border border-brand-moss/60 rounded-[16px] p-3 shadow-xs hover:border-brand-forest/40 transition duration-200 flex items-center justify-between gap-3";
             const mediaHtml = item.image
-                ? `<img src="${item.image}" class="w-10 h-10 rounded-xl object-cover shadow-sm">`
-                : `<div class="w-10 h-10 rounded-xl bg-brand-moss/40 flex items-center justify-center text-lg">${item.icon}</div>`;
+                ? `<img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">`
+                : `<span class="text-2xl">${item.icon || '🥬'}</span>`;
             card.innerHTML = `
-                <div class="flex items-center space-x-2.5">
+                <div class="relative rounded-[13px] bg-[rgba(244,232,216,0.5)] size-[62px] flex items-center justify-center overflow-hidden shrink-0 shadow-inner">
                     ${mediaHtml}
-                    <div class="space-y-0.5">
-                        <span class="block text-xs font-bold text-brand-charcoal">${item.name}</span>
-                        <p class="text-[9px] text-brand-charcoal/50 leading-tight">${item.desc}</p>
-                        <span class="block text-[9px] text-brand-terracotta font-bold">評価 ⭐ ${item.rating} / ¥${item.price}</span>
+                </div>
+                <div class="flex-1 min-w-0 pr-1">
+                    <h5 class="text-[#3d3229] font-bold text-[13px] leading-tight truncate">${item.name}</h5>
+                    <p class="text-[#7d6f5f] text-[10px] leading-snug line-clamp-2 mt-0.5">${item.desc}</p>
+                    <div class="flex items-center gap-1 mt-1 text-[11px]">
+                        <span class="text-[#fc7153] font-bold">★</span>
+                        <span class="text-[#fc7153] font-semibold">${item.rating}</span>
+                        <span class="text-[#7d6f5f]">/ ¥${item.price}</span>
                     </div>
                 </div>
-                <button onclick="injectMapItemToRecipeAndOpen('${prefName}', ${idx})" class="bg-brand-forest text-white hover:bg-brand-forestLight text-[10px] font-bold px-2.5 py-2 rounded-xl transition">
-                    レシピを見る
+                <button onclick="injectMapItemToRecipeAndOpen('${prefName}', ${idx})" class="bg-[#0f7653] hover:bg-[#0c6a4a] text-white text-xs font-medium px-3 py-2 rounded-[10px] shadow-xs shrink-0 transition flex items-center gap-1 active:scale-95">
+                    <span>レシピを見る</span>
                 </button>
             `;
             container.appendChild(card);
@@ -1496,13 +1928,16 @@
         const item = PrefectureDatabase[prefName][idx];
         let recipeTitle = "";
         let recipeDesc = "";
+        let recipeOrigin = prefName;
+        let recipeHeroImg = item.image || "assets/images/itoshimapork_shabu.png";
         let ingredientsList = [];
 
-        // Determine specific recipes for Fukuoka-prefecture's three featured items
         if (prefName === "福岡県") {
             if (item.name.includes("つぼみ菜")) {
                 recipeTitle = "福岡県糸島発：「博多つぼみ菜の旨み溢れる極上豚肉巻き」";
                 recipeDesc = "博多つぼみ菜のシャキッとした食感と春ならではの程よいほろ苦さを、ジューシーな糸島極上豚バラ肉で丁寧に包み込みました。蒸し焼きにしたシンプルな味付けが最高の逸品です。";
+                recipeOrigin = "福岡県糸島市";
+                recipeHeroImg = "assets/images/itoshimapork_shabu.png";
                 ingredientsList = [
                     {
                         id: "map_ing_tsubomina",
@@ -1510,6 +1945,7 @@
                         cate: "特選野菜",
                         origin: "福岡県糸島市",
                         price: 380,
+                        rating: "4.8",
                         icon: "🥬",
                         image: "assets/images/tsubomina.png",
                         desc: "アミノ酸のGABAが豊富で、ほんのり香る苦味とパリッとした歯ごたえが特徴の伝統春野菜。",
@@ -1522,6 +1958,7 @@
                         cate: "特選お肉",
                         origin: "福岡県糸島市",
                         price: 880,
+                        rating: "4.9",
                         icon: "🥓",
                         image: "assets/images/pork.png",
                         desc: "大自然で育った糸島豚は、脂身の雑味がなく上品な甘みが特徴です。",
@@ -1534,8 +1971,9 @@
                         cate: "特選調味料",
                         origin: "福岡県糸島市",
                         price: 220,
+                        rating: "4.7",
                         icon: "🧂",
-                        desc: "玄界灘の海水を立体塩田でじっくり結晶化させた、旨味の強い最高品質 of 天然塩。",
+                        desc: "玄界灘の海水を立体塩田でじっくり結晶化させた、旨味の強い最高品質天然塩。",
                         msg: "余計なタレは不要。この旨み塩をパラパラと振ってシンプルにお召し上がりください。",
                         replacement: [{ name: "普通塩コショウ", price: 100, origin: "一般流通" }]
                     }
@@ -1543,6 +1981,8 @@
             } else if (item.name.includes("あまおう")) {
                 recipeTitle = "福岡県の美味しい旬：「あまおう苺とフレッシュモッツァレラのごちそうカプレーゼ」";
                 recipeDesc = "福岡県の代名詞『博多あまおう』の濃厚な甘酸っぱさに、生ハムの塩気、フレッシュモッツァレラのとろけるコクを合わせた、特別な日の贅沢サラダ。お好みでオリーブオイルをどうぞ。";
+                recipeOrigin = "福岡県八女市";
+                recipeHeroImg = "assets/images/amaou_strawberry.png";
                 ingredientsList = [
                     {
                         id: "map_ing_amaou",
@@ -1550,6 +1990,7 @@
                         cate: "特選果物",
                         origin: "福岡県八女市",
                         price: 680,
+                        rating: "4.9",
                         icon: "🍓",
                         image: "assets/images/amaou_strawberry.png",
                         desc: "「あ」かい・「ま」るい・「お」おきい・「う」まい、糖度の限界に挑む大粒プレミアム苺。",
@@ -1562,6 +2003,7 @@
                         cate: "乳製品",
                         origin: "福岡県糸島市",
                         price: 540,
+                        rating: "4.8",
                         icon: "🧀",
                         desc: "今朝搾りたての新鮮な牛乳を100%使用し、職人が練り上げたぷるぷるクリーミーな仕上がり。",
                         msg: "手で食べやすい大きさに優しくちぎって、いちごと盛り付けてください。",
@@ -1569,30 +2011,22 @@
                     },
                     {
                         id: "map_ing_prosciutto",
-                        name: "糸島手造りハム謹製 豚プレミアム生ハム (スライス)",
+                        name: "糸島手造りハム謹製 豚プレミアム生ハム",
                         cate: "加工肉",
                         origin: "福岡県糸島市",
                         price: 720,
+                        rating: "4.8",
                         icon: "🍖",
                         desc: "じっくり乾燥熟成。程よい塩分があまおうの瑞々しい果肉の甘さを極限まで引き出します。",
                         msg: "カプレーゼの周りにふんわりとお皿に添えるように美しく飾ってね！",
                         replacement: [{ name: "通常スライスハム", price: 300, origin: "一般流通" }]
-                    },
-                    {
-                        id: "map_ing_basil_oil",
-                        name: "有機栽培生バジル＆EXVオリーブオイル",
-                        cate: "調味料",
-                        origin: "福岡県糸島市",
-                        price: 410,
-                        icon: "🌿",
-                        desc: "フレッシュなバジルの豊かな芳香と、爽やかな酸味をまとめる極上の一滴。",
-                        msg: "仕上げにオリーブオイルをさらりとかけ、ちぎったバジルを散らして完成です。",
-                        replacement: [{ name: "一般オリーブオイル", price: 200, origin: "一般流通" }]
                     }
                 ];
             } else if (item.name.includes("ゆずポン")) {
                 recipeTitle = "福岡県の美味しい旬：「糸島ポークとシャキシャキ新たまねぎの極上ゆずポン冷しゃぶ」";
                 recipeDesc = "伝統製法の本醸造生醤油に青ゆずをブレンドした『糸島ゆずポン酢』が主役。糸島ポークをさっと茹で、地元名物の新たまねぎやシャキシャキの有機レタスと楽しむ冷しゃぶです。";
+                recipeOrigin = "福岡県糸島市";
+                recipeHeroImg = "assets/images/itoshimapork_shabu.png";
                 ingredientsList = [
                     {
                         id: "map_ing_ponzu",
@@ -1600,6 +2034,7 @@
                         cate: "特選調味料",
                         origin: "福岡県糸島市",
                         price: 510,
+                        rating: "4.7",
                         icon: "🍶",
                         image: "assets/images/yuzu_ponzu.png",
                         desc: "化学調味料・保存料不使用。生搾りのフレッシュな青ゆず果汁をふんだんに使用した芳醇ポン酢。",
@@ -1612,6 +2047,7 @@
                         cate: "特選お肉",
                         origin: "福岡県糸島市",
                         price: 980,
+                        rating: "4.9",
                         icon: "🥓",
                         image: "assets/images/pork.png",
                         desc: "サッと湯通しするだけで、上質な脂が溶けて驚くほど柔らかくなるしゃぶしゃぶ専用肉。",
@@ -1619,73 +2055,161 @@
                         replacement: [{ name: "十勝ハーブポーク", price: 980, origin: "北海道" }]
                     },
                     {
-                        id: "map_ing_onion_lettuce",
-                        name: "糸島産新たまねぎと瑞々しい有機レタスセット",
-                        cate: "特選野菜",
-                        origin: "福岡県糸島市",
-                        price: 350,
-                        icon: "🥬",
-                        desc: "シャキシャキ感が抜群。新たまねぎは極薄にスライスし、水にさらさず食べるのが甘みを生かすコツ。",
-                        msg: "お皿の下にたっぷりレタスとスライスオニオンを敷いてくださいね！",
-                        replacement: [{ name: "一般レタスセット", price: 200, origin: "一般流通" }]
-                    },
-                    {
                         id: "map_ing_cucumber",
                         name: "糸島産有機栽培シャキシャキきゅうり",
                         cate: "特選野菜",
                         origin: "福岡県糸島市",
                         price: 240,
+                        rating: "4.6",
                         icon: "🥒",
+                        image: "assets/images/cucumber.png",
                         desc: "みずみずしく、皮まで柔らかい有機きゅうり。千切りにして添えるのがおすすめ。",
                         msg: "このきゅうりのシャキシャキ食感が、冷しゃぶの素晴らしいアクセントになりますよ。",
                         replacement: [{ name: "一般きゅうり", price: 120, origin: "一般流通" }]
                     }
                 ];
             }
-        } 
-        
-        // Dynamic fallback generation for other prefectures or items
-        if (ingredientsList.length === 0) {
-            recipeTitle = `${prefName}の美味しい旬：「${item.name}」を楽しむ郷土メニュー`;
-            recipeDesc = `${item.name}の自然本来の味を最大限に活かした、地元生産者秘伝のレシピです。風土が香る極上の体験をぜひ食卓で。`;
-            ingredientsList = [
-                {
-                    id: "map_ing_main_fallback",
-                    name: item.name,
-                    cate: "特選食材",
-                    origin: prefName,
-                    price: item.price,
-                    icon: item.icon,
-                    desc: `${item.desc}。極上の栄養価とみずみずしい風土を持っています。`,
-                    msg: "一生懸命、手塩にかけて育て上げました。是非一度味わってみてください！",
-                    replacement: [
-                        { name: "地域代替品A", price: item.price - 50, origin: prefName },
-                        { name: "地域代替品B", price: item.price + 80, origin: prefName }
-                    ]
-                },
-                {
-                    id: "map_ing_sub1_fallback",
-                    name: `${prefName}の大地が育んだ極上地産野菜`,
-                    cate: "新鮮お野菜",
-                    origin: prefName,
-                    price: 350,
-                    icon: "🥬",
-                    desc: "澄んだ水と肥沃な土壌で栽培された、自然な風味をそのまま感じられる新鮮な農産物です。",
-                    msg: "新鮮そのもの！美味しく食べて生産者の輪を広げましょう！",
-                    replacement: [{ name: "一般的な定番お野菜", price: 200, origin: "一般流通" }]
-                }
-            ];
+        } else if (prefName === "熊本県") {
+            if (item.name.includes("デコポン")) {
+                recipeTitle = "熊本県宇城発：「熊本みすみデコポンと生ハムの贅沢フルーツサラダ」";
+                recipeDesc = "有明海の潮風と太陽を浴びて甘みたっぷりに育ったデコポン果肉と生ハムの塩気、まろやかな特製オリーブドレッシングが絶妙に溶け合うフレッシュサラダです。";
+                recipeOrigin = "熊本県宇城市";
+                recipeHeroImg = "assets/images/decopon.png";
+                ingredientsList = [
+                    { id: "map_ing_deco", name: "熊本みすみデコポン", cate: "特選果物", origin: "熊本県宇城市", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーで濃厚な果肉。", msg: "薄皮をむいて、果肉を贅沢に盛り付けてください！", replacement: [] },
+                    { id: "map_ing_deco_beef", name: "阿蘇の大地赤牛ステーキ肉", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "アミノ酸豊富でヘルシーな阿蘇あか牛のロースト。", msg: "薄切りにしてデコポンと合わせると絶品です！", replacement: [] },
+                    { id: "map_ing_maitake", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "阿蘇の清冽な伏流水で育った驚きの芳香と食感。", msg: "サッとグリルしてサラダにトッピングしてね！", replacement: [] }
+                ];
+            } else if (item.name.includes("赤牛")) {
+                recipeTitle = "熊本阿蘇名物：「阿蘇赤牛ステーキとジャンボ舞茸の芳醇ソテー」";
+                recipeDesc = "大自然の恵みを受けた阿蘇あか牛の赤身肉に、南阿蘇の湧水で育ったジャンボ舞茸を香ばしく添えた、力強い旨味を堪能する極上ディナー。";
+                recipeOrigin = "熊本県阿蘇市";
+                recipeHeroImg = "assets/images/beef.png";
+                ingredientsList = [
+                    { id: "map_ing_beef_main", name: "阿蘇の大地赤牛ステーキ肉 (250g)", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "噛むほどに旨味が溢れ出るヘルシーな赤身肉。", msg: "ミディアムレアに焼き上げるのが一番のおすすめ！", replacement: [] },
+                    { id: "map_ing_maitake_beef", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "阿蘇の地下水で大きく育った肉厚舞茸。", msg: "肉汁を吸わせるようにソテーしてください。", replacement: [] },
+                    { id: "map_ing_deco_garnish", name: "熊本みすみデコポン", cate: "特選果物", origin: "熊本県宇城市", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "ステーキの爽やかな口直しに最適な完熟柑橘。", msg: "お肉の後にさっぱりとお楽しみください。", replacement: [] }
+                ];
+            } else {
+                recipeTitle = "南阿蘇の恵み：「湧水ジャンボ舞茸と地鶏の極上炊き込みご飯」";
+                recipeDesc = "阿蘇の清冽な伏流水で育まれた極太ジャンボ舞茸の芳醇な香りと歯ごたえを新米とともに炊き上げた、秋・冬の阿蘇を代表する郷土の逸品。";
+                recipeOrigin = "熊本県南阿蘇村";
+                recipeHeroImg = "assets/images/maitake.png";
+                ingredientsList = [
+                    { id: "map_ing_maitake_solo", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "阿蘇の湧水が育んだ豊かな香りとシャキッとした歯切れ。", msg: "手で大きめにほぐして炊飯器に入れると香りが格別！", replacement: [] },
+                    { id: "map_ing_beef_rice", name: "阿蘇の大地赤牛ステーキ肉", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "赤牛の上品な牛脂がご飯全体にコクをプラス。", msg: "角切りにして一緒に炊き込んでください。", replacement: [] }
+                ];
+            }
+        } else if (prefName === "高知県") {
+            if (item.name.includes("鮎")) {
+                recipeTitle = "高知四万十川の鮎と春野菜の香ばしアヒージョ";
+                recipeDesc = "四万十川の豊かなコケを食べて育った極上の川鮎を、香ばしいニンニクオイルと、歯触りのよい旬のアスパラガス、原木キクラゲでじっくり煮込んだ大人のごちそうレシピ。";
+                recipeOrigin = "高知県四万十市";
+                recipeHeroImg = "assets/images/ayu.png";
+                ingredientsList = [
+                    { id: "map_ing_ayu", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, rating: "4.9", icon: "🐟", image: "assets/images/ayu.png", desc: "清流四万十の香り高き天然鮎。ふんわりとした白身の旨味。", msg: "オリーブオイルでじっくり煮込むと骨まで柔らか！", replacement: [] },
+                    { id: "map_ing_kikurage", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "極厚ぷるぷる食感。オイルの旨味をたっぷり吸い込みます。", msg: "水で戻して大きめにちぎってアヒージョに投入！", replacement: [] },
+                    { id: "map_ing_aspa", name: "朝採りアスパラガス", cate: "特選野菜", origin: "佐賀県唐津市", price: 350, rating: "4.7", icon: "🎋", image: "assets/images/asparagus.png", desc: "みずみずしく甘みのある旬のアスパラガス。", msg: "鮎の香ばしさとアスパラの甘みがベストマッチ！", replacement: [] }
+                ];
+            } else if (item.name.includes("鰹")) {
+                recipeTitle = "土佐伝統：「土佐一本釣りわら焼き戻り鰹の極厚塩たたき」";
+                recipeDesc = "豪快な藁焼きの煙で皮目をパリッと香ばしく焼き上げた戻り鰹。土佐流にニンニクスライスと天然塩、すだちをギュッと搾ってお召し上がりください。";
+                recipeOrigin = "高知県黒潮町";
+                recipeHeroImg = "assets/images/katsuo.png";
+                ingredientsList = [
+                    { id: "map_ing_katsuo", name: "土佐のわら焼き戻り鰹（たたき）", cate: "特選鮮魚", origin: "高知県黒潮町", price: 1580, rating: "4.9", icon: "🥩", image: "assets/images/katsuo.png", desc: "藁焼きの芳ばしさと極上の脂のりを持つ本場たたき。", msg: "厚さ1.5cmに豪快に切って塩とニンニクでどうぞ！", replacement: [] },
+                    { id: "map_ing_kikurage_side", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "ぷるぷる食感が箸休めの酢の物に最高。", msg: "さっと湯通ししてポン酢和えにするのがおすすめ！", replacement: [] }
+                ];
+            } else {
+                recipeTitle = "四万十清流仕立て：「四万十原木キクラゲと天然鮎の中華風卵とじ」";
+                recipeDesc = "信じられないほどの極厚ぷるぷる食感を持つ四万十原木キクラゲを、川鮎の出汁とふんわり地卵でとじた滋味深い一皿。";
+                recipeOrigin = "高知県四万十町";
+                recipeHeroImg = "assets/images/kikurage.png";
+                ingredientsList = [
+                    { id: "map_ing_kikurage_main", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "原木栽培ならではの圧倒的な肉厚感と心地よい歯ごたえ。", msg: "火を通してもプルプルの弾力がそのまま残ります！", replacement: [] },
+                    { id: "map_ing_ayu_dashi", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, rating: "4.9", icon: "🐟", image: "assets/images/ayu.png", desc: "清流の天然鮎から出る極上の出汁。", msg: "身をほぐしてスープに溶け込ませて召し上がれ。", replacement: [] }
+                ];
+            }
+        } else if (prefName === "北海道") {
+            if (item.name.includes("ホタテ")) {
+                recipeTitle = "オホーツク海発：「大粒ホタテ貝柱と濃厚焦がしバター醤油ソテー」";
+                recipeDesc = "冷たいオホーツク海で育った極上の大粒ホタテ。強火で表面を香ばしくキャラメリゼし、中はしっとり甘いレア食感に仕上げました。";
+                recipeOrigin = "北海道オホーツク";
+                recipeHeroImg = "assets/images/hotate.png";
+                ingredientsList = [
+                    { id: "map_ing_hotate", name: "大粒ホタテ貝柱 (特大5玉)", cate: "特選海鮮", origin: "北海道オホーツク", price: 1400, rating: "4.8", icon: "🐚", image: "assets/images/hotate.png", desc: "圧倒的な甘みと肉厚さを持つオホーツクの恵み。", msg: "焼きすぎ厳禁！さっと両面を香ばしく焼いてね。", replacement: [] },
+                    { id: "map_ing_corn_side", name: "完熟ゴールドラッシュ(トウモロコシ)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "生でも甘いもぎたてとうもろこし。", msg: "ホタテと一緒にバターで炒めると最高です！", replacement: [] },
+                    { id: "map_ing_pork_side", name: "十勝ハーブポーク (スライス)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "ハーブ育ちのすっきりした甘い脂身。", msg: "ホタテに巻いて焼くアレンジも絶品ですよ！", replacement: [] }
+                ];
+            } else if (item.name.includes("ゴールドラッシュ")) {
+                recipeTitle = "富良野の夏味：「完熟ゴールドラッシュの贅沢生とうもろこしご飯」";
+                recipeDesc = "フルーツ並みの糖度を誇る富良野産ゴールドラッシュの実を芯ごと土鍋で炊き込み、香ばしいバターと醤油をひと垂らしした、夏の北海道の恵み溢れる主食レシピ。";
+                recipeOrigin = "北海道富良野市";
+                recipeHeroImg = "assets/images/corn.png";
+                ingredientsList = [
+                    { id: "map_ing_corn_main", name: "完熟ゴールドラッシュ(トウモロコシ 2本)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "果汁が弾けるようなジューシーな甘み。", msg: "包丁で実をそぎ落とし、芯も一緒に入れて炊いてください！", replacement: [] },
+                    { id: "map_ing_hotate_rice", name: "大粒ホタテ貝柱", cate: "特選海鮮", origin: "北海道オホーツク", price: 1400, rating: "4.8", icon: "🐚", image: "assets/images/hotate.png", desc: "ホタテの旨味がご飯全体に染み渡ります。", msg: "仕上げにホタテをほぐして混ぜ合わせると贅沢！", replacement: [] }
+                ];
+            } else {
+                recipeTitle = "十勝平野の恵み：「十勝ハーブポークと完熟コーンの甘辛味噌炒め」";
+                recipeDesc = "ハーブで育った上品な肉質の十勝ポークに、もぎたてゴールドラッシュの弾ける甘みを合わせた、ご飯が進むスタミナ満点メニュー。";
+                recipeOrigin = "北海道十勝";
+                recipeHeroImg = "assets/images/pork.png";
+                ingredientsList = [
+                    { id: "map_ing_pork_main", name: "十勝ハーブポーク (300g)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "上質な脂と赤身のバランスが完璧な十勝ブランド豚。", msg: "強火でさっと炒めて野菜と絡めてください！", replacement: [] },
+                    { id: "map_ing_corn_pork", name: "完熟ゴールドラッシュ(トウモロコシ)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "もぎたての甘みが豚肉の旨味を引き立てます。", msg: "粒ごとたっぷり入れて炒め合わせてね！", replacement: [] }
+                ];
+            }
+        } else if (prefName === "京都府") {
+            if (item.name.includes("かぶら")) {
+                recipeTitle = "京野菜の真髄：「聖護院かぶらと九条ねぎの極上京風ふろふき」";
+                recipeDesc = "絹のようにきめ細かく煮崩れしない聖護院かぶらに、昆布出汁の旨味をじっくり含ませ、甘くて柔らかな九条ねぎと特製柚子味噌だれを添えた伝統の京料理。";
+                recipeOrigin = "京都府京都市";
+                recipeHeroImg = "assets/images/kabura.png";
+                ingredientsList = [
+                    { id: "map_ing_kabura", name: "聖護院かぶら (大玉 1個)", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "きめ細かく絹のような美しさと深い甘みを持つ伝統かぶ。", msg: "厚めに皮を剥いて、弱火でコトコト煮込んでください！", replacement: [] },
+                    { id: "map_ing_negi", name: "九条ねぎ (たっぷり束)", cate: "伝統京野菜", origin: "京都府宇治市", price: 320, rating: "4.6", icon: "🥬", image: "assets/images/kujonegi.png", desc: "じっくり育ち、甘くて柔らかい伝統の青ねぎ。", msg: "小口切りにして熱々のふろふきにたっぷりのせて！", replacement: [] },
+                    { id: "map_ing_macha_side", name: "宇治伝統 手摘み抹茶", cate: "特選茶", origin: "京都府宇治市", price: 880, rating: "4.8", icon: "🍵", image: "assets/images/macha.png", desc: "お点前用の贅沢な香りと上品な渋み。", msg: "食後に心落ち着く一服をお楽しみください。", replacement: [] }
+                ];
+            } else if (item.name.includes("抹茶")) {
+                recipeTitle = "宇治の雅び：「手摘み宇治抹茶と聖護院かぶらの濃厚和風リゾット」";
+                recipeDesc = "伝統の手摘み宇治抹茶の上品なほろ苦さと、聖護院かぶらの優しい甘みが溶け合う、京都ならではの和洋折衷おもてなしメニュー。";
+                recipeOrigin = "京都府宇治市";
+                recipeHeroImg = "assets/images/macha.png";
+                ingredientsList = [
+                    { id: "map_ing_macha_main", name: "宇治伝統 手摘み抹茶 (30g缶)", cate: "特選茶", origin: "京都府宇治市", price: 880, rating: "4.8", icon: "🍵", image: "assets/images/macha.png", desc: "芳醇な香りと鮮やかな緑、上質な甘みを持つ宇治抹茶。", msg: "火を止める直前に溶いて混ぜ合わせると色鮮やか！", replacement: [] },
+                    { id: "map_ing_kabura_risotto", name: "聖護院かぶら", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "リゾットに柔らかな甘みと優しい食感を加えます。", msg: "角切りにして米と一緒に炒めて炊いてください。", replacement: [] }
+                ];
+            } else {
+                recipeTitle = "京の旬彩：「九条ねぎと地鶏の香ばし治部煮風煮込み」";
+                recipeDesc = "甘くてとろみのある九条ねぎを贅沢に1束使い、地鶏の旨味とともにすき焼き風の甘辛出汁でさっと煮立てた、京都の冬の定番ごちそう鍋。";
+                recipeOrigin = "京都府宇治市";
+                recipeHeroImg = "assets/images/kujonegi.png";
+                ingredientsList = [
+                    { id: "map_ing_negi_main", name: "九条ねぎ (たっぷり束)", cate: "伝統京野菜", origin: "京都府宇治市", price: 320, rating: "4.6", icon: "🥬", image: "assets/images/kujonegi.png", desc: "ぬめりと甘みが強く、加熱するととろける柔らかさに。", msg: "5cm幅に切って、最後にどっさり入れてさっと火を通して！", replacement: [] },
+                    { id: "map_ing_kabura_soup", name: "聖護院かぶら", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "出汁をたっぷり吸い込んだ聖護院かぶらのとろける味わい。", msg: "乱切りにして一緒にお鍋で煮込んでください。", replacement: [] }
+                ];
+            }
         }
 
         activeRecipe = {
             title: recipeTitle,
             desc: recipeDesc,
+            origin: recipeOrigin,
+            image: recipeHeroImg,
             ingredients: ingredientsList
         };
 
+        const heroImg = document.getElementById('recipe-hero-img');
+        const heroOrigin = document.getElementById('recipe-hero-origin');
+        if (heroImg && recipeHeroImg) heroImg.src = recipeHeroImg;
+        if (heroOrigin) heroOrigin.innerText = recipeOrigin;
+
         const badge = document.getElementById('recipe-source-badge');
-        badge.innerText = `地図から発見：${prefName}`;
-        badge.className = "text-[9px] font-bold px-2.5 py-0.5 rounded-full text-white bg-brand-forest";
+        if (badge) {
+            badge.innerText = `産地発見：${prefName}`;
+            badge.className = "text-[9px] font-bold px-2.5 py-0.5 rounded-full text-white bg-brand-forest";
+        }
 
         document.getElementById('recipe-title').innerText = activeRecipe.title;
         document.getElementById('recipe-desc').innerText = activeRecipe.desc;
@@ -1693,6 +2217,57 @@
         renderRecipeIngredients();
         switchScreen('screen-recipe');
     }
+
+    function initDraggableTrays() {
+        const trays = document.querySelectorAll('.scroll-tray');
+        trays.forEach(tray => {
+            if (tray.dataset.dragInitialized) return;
+            tray.dataset.dragInitialized = 'true';
+
+            let isDown = false;
+            let startX = 0;
+            let scrollLeft = 0;
+            let hasDragged = false;
+
+            tray.addEventListener('mousedown', (e) => {
+                isDown = true;
+                hasDragged = false;
+                startX = e.pageX - tray.offsetLeft;
+                scrollLeft = tray.scrollLeft;
+            });
+
+            tray.addEventListener('mouseleave', () => {
+                isDown = false;
+            });
+
+            tray.addEventListener('mouseup', () => {
+                isDown = false;
+                setTimeout(() => { hasDragged = false; }, 60);
+            });
+
+            tray.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - tray.offsetLeft;
+                const walk = (x - startX) * 1.5;
+                if (Math.abs(walk) > 4) {
+                    hasDragged = true;
+                }
+                tray.scrollLeft = scrollLeft - walk;
+            });
+
+            // Prevent firing card click when user was dragging
+            tray.addEventListener('click', (e) => {
+                if (hasDragged) {
+                    e.stopImmediatePropagation();
+                    e.preventDefault();
+                }
+            }, true);
+        });
+    }
+
+    const basePhoneWidth = 418;
+    const basePhoneHeight = 864;
 
     function adjustSimulatorScale() {
         const simulatorEl = document.getElementById('simulator-phone');
@@ -1702,37 +2277,31 @@
         const vh = window.innerHeight;
         const vw = window.innerWidth;
 
-        // Target height should leave room for header, margins, and page sections
-        let targetMaxHeight = vh - 140;
-        if (targetMaxHeight < 360) targetMaxHeight = 360;
+        // Leave sufficient room for header and margins
+        let targetMaxHeight = vh - 130;
+        if (targetMaxHeight < 420) targetMaxHeight = 420;
 
-        const isDesktop = vw >= 640;
-        const originalWidth = isDesktop ? 430 : 320;
-        const originalHeight = isDesktop ? 884 : 658;
-
-        let scale = targetMaxHeight / originalHeight;
-        if (scale > 1) scale = 1;
-
-        // Ensure we don't overflow the column layout width on desktop/tablet
-        let availableWidth = vw - 40;
+        let availableWidth = vw - 32;
         if (vw >= 1024) {
-            const gridWidth = Math.min(vw, 1280) - 80;
-            availableWidth = (gridWidth * (7 / 12)) - 48;
+            const containerWidth = Math.min(vw, 1280) - 64;
+            availableWidth = (containerWidth * (7 / 12)) - 32;
         }
 
-        let scaleW = availableWidth / originalWidth;
-        if (scaleW < scale) {
-            scale = scaleW;
-        }
+        // Calculate uniform scale strictly preserving basePhoneWidth:basePhoneHeight
+        let scaleH = targetMaxHeight / basePhoneHeight;
+        let scaleW = availableWidth / basePhoneWidth;
+        let scale = Math.min(scaleH, scaleW);
 
-        if (scale > 1) scale = 1;
-        if (scale < 0.4) scale = 0.4;
+        // Clamp between 0.45 and 1.0
+        if (scale > 1.0) scale = 1.0;
+        if (scale < 0.45) scale = 0.45;
 
         simulatorEl.style.transform = `scale(${scale})`;
         simulatorEl.style.transformOrigin = 'center center';
 
-        wrapperEl.style.height = `${originalHeight * scale}px`;
-        wrapperEl.style.width = `${originalWidth * scale}px`;
+        wrapperEl.style.height = `${Math.round(basePhoneHeight * scale)}px`;
+        wrapperEl.style.width = `${Math.round(basePhoneWidth * scale)}px`;
+        wrapperEl.style.margin = '0 auto';
         wrapperEl.style.display = 'flex';
         wrapperEl.style.justifyContent = 'center';
         wrapperEl.style.alignItems = 'center';
@@ -1740,6 +2309,7 @@
 
     window.onload = function() {
         switchScreen('screen-home');
+        initDraggableTrays();
         adjustSimulatorScale();
     }
     window.addEventListener('resize', adjustSimulatorScale);

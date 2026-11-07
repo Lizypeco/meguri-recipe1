@@ -10,3 +10,5 @@ Thumbs.db
 .env.production.local
 figmafile.env
 *.env
+assets/images/figma_export/
+assets/images/figma_frames/
