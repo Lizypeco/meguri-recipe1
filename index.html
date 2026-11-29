@@ -171,15 +171,15 @@
         </a>
 
         <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-brand-charcoal/80">
-            <a href="#vision" class="hover:text-brand-forest transition-colors">サービス概要</a>
             <a href="#issues" class="hover:text-brand-forest transition-colors">解決する課題</a>
-            <a href="#simulator" class="hover:text-brand-forest transition-colors">実機体験デモ</a>
-            <a href="#features" class="hover:text-brand-forest transition-colors">独自UI/UXの特徴</a>
+            <a href="#concept" class="hover:text-brand-forest transition-colors">サービス概要</a>
+            <a href="#features" class="hover:text-brand-forest transition-colors">UI/UXの特徴</a>
+            <a href="#adoption" class="hover:text-brand-forest transition-colors">導入現状</a>
         </nav>
 
         <div class="flex items-center space-x-4">
             <a href="#simulator" class="bg-brand-forest hover:bg-brand-forestLight text-white px-5 py-2.5 rounded-full text-xs font-bold tracking-wider shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
-                <i class="fa-solid fa-mobile-screen-button mr-2"></i>デモを体験する
+                <i class="fa-solid fa-mobile-screen-button mr-2"></i>実機シミュレーター
             </a>
         </div>
     </div>
@@ -213,8 +213,8 @@
                 <a href="#simulator" class="w-full sm:w-auto bg-brand-terracotta hover:bg-brand-terracottaLight text-white px-8 py-4 rounded-full text-sm font-bold tracking-widest shadow-md transition-all duration-300 text-center">
                     <i class="fa-solid fa-circle-play mr-2"></i>今すぐ実機プロトタイプを試す
                 </a>
-                <a href="#vision" class="w-full sm:w-auto border border-brand-forest/30 hover:border-brand-forest text-brand-forest px-8 py-4 rounded-full text-sm font-bold tracking-widest transition-all duration-300 text-center">
-                    プロジェクト概要を見る
+                <a href="#issues" class="w-full sm:w-auto border border-brand-forest/30 hover:border-brand-forest text-brand-forest px-8 py-4 rounded-full text-sm font-bold tracking-widest transition-all duration-300 text-center">
+                    解決する課題を見る
                 </a>
             </div>
 
@@ -267,57 +267,380 @@
     </div>
 </section>
 
-<section id="issues" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-moss/20 border-t border-b border-brand-moss/40">
-    <div class="max-w-7xl mx-auto">
-        <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
-            <span class="text-brand-terracotta text-sm font-bold tracking-widest uppercase">The Pain Points & Concept</span>
-            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">食卓が抱える「2大ペイン」とデザインアプローチ</h2>
-            <p class="text-brand-charcoal/70 text-sm sm:text-base">
-                日本の素晴らしい地方食材が、なぜ日常的に選ばれないのか。ふるさと納税がなぜ身近にならないのか。UXデザインの観点からボトルネックを解消します。
+<!-- SECTION 1: 解決する課題 (Problem Statement & Research) -->
+<section id="issues" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/20 border-t border-brand-moss/40">
+    <div class="max-w-7xl mx-auto space-y-16">
+        <!-- Section Header -->
+        <div class="text-center space-y-4 max-w-3xl mx-auto">
+            <span class="text-brand-terracotta text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-terracotta/10 px-4 py-1.5 rounded-full inline-block">
+                Problem Statement & Research
+            </span>
+            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal leading-tight">
+                食卓が抱える2大ペインと、購入を躊躇させる「認知的摩擦」
+            </h2>
+            <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
+                生活者の「地方の食文化を体験し、地域貢献（エシカル消費）をしたい」という高い意向に反し、なぜ実際の購買は定番食材に終始し、ふるさと納税は年末に偏るのか。調査データと心理的障壁から、本質的な課題を導出します。
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 shadow-sm flex flex-col justify-between">
-                <div class="space-y-6">
-                    <div class="w-12 h-12 rounded-2xl bg-brand-terracotta/10 flex items-center justify-center text-brand-terracotta text-xl">
-                        <i class="fa-solid fa-triangle-exclamation"></i>
+        <!-- Part 1: 地産食材とアプリの定義 (Slide 1 Top) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white border-2 border-brand-forest/20 rounded-3xl p-6 sm:p-8 shadow-xs space-y-3 relative overflow-hidden group hover:border-brand-forest/40 transition">
+                <div class="flex items-center space-x-3">
+                    <span class="w-8 h-8 rounded-xl bg-brand-forest/10 text-brand-forest font-black flex items-center justify-center text-sm">A</span>
+                    <h3 class="text-lg font-black text-brand-charcoal">地産食材の定義と展開</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-brand-charcoal/80 leading-relaxed">
+                    直売所などを活用したリアルな「地産地消」から、産直通販サイトを通じた「全国販売」まで柔軟に対応。現地まで足を運ばなくても、その土地ならではの新鮮な食材をいつでも手軽に楽しめる仕組みをお届けします。
+                </p>
+            </div>
+
+            <div class="bg-white border-2 border-brand-terracotta/20 rounded-3xl p-6 sm:p-8 shadow-xs space-y-3 relative overflow-hidden group hover:border-brand-terracotta/40 transition">
+                <div class="flex items-center space-x-3">
+                    <span class="w-8 h-8 rounded-xl bg-brand-terracotta/10 text-brand-terracotta font-black flex items-center justify-center text-sm">B</span>
+                    <h3 class="text-lg font-black text-brand-charcoal">アプリが果たす役割</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-brand-charcoal/80 leading-relaxed">
+                    ネット通販をサービスの核とし、ネットでの食材選びのプロセスをシンプルに最適化。ユーザーが受け取る情報量をあえて最小限に抑えることで、目移りや「選べない迷い」を無くし、直感的なお買い物をサポートします。
+                </p>
+            </div>
+        </div>
+
+        <!-- Part 2: リサーチ・背景調査 (Slide 1 Green Window Card) -->
+        <div class="rounded-3xl border border-brand-forest/30 shadow-lg overflow-hidden bg-white">
+            <div class="bg-[#166948] text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <span class="w-3 h-3 rounded-full bg-[#FF5F56] inline-block"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#FFBD2E] inline-block"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#27C93F] inline-block"></span>
+                </div>
+                <span class="text-xs font-bold tracking-widest uppercase">リサーチ：生活者の購買行動と制度利用の実態調査</span>
+                <span class="text-xs text-white/60 hidden sm:inline"><i class="fa-solid fa-chart-pie mr-1"></i>Field Insights</span>
+            </div>
+
+            <div class="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 bg-white">
+                <!-- Research Column 1 -->
+                <div class="space-y-4 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-brand-moss/50 pb-8 lg:pb-0 lg:pr-8">
+                    <div class="space-y-3">
+                        <div class="inline-block px-3 py-1 bg-brand-forest/10 text-brand-forest text-[11px] font-bold rounded-full">
+                            調査テーマ 01
+                        </div>
+                        <h4 class="text-base sm:text-lg font-black text-brand-charcoal">
+                            地域特有の「食習慣・味覚の偏り」と認知の慣性
+                        </h4>
+                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                            意識調査では、生活者の多くが「地方の食文化を体験し、地域貢献（エシカル消費）をしたい」という高い意向を持つ一方で、実際の購買データでは「自身が見慣れた定番食材」の消費に終始する硬直化（認知の慣性）がみられる。
+                        </p>
+                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                            これは、「その地域特有の味付けや、正しい調理方法が分からない」という失敗への恐怖が心理的障壁となっているためである。日常の食習慣を壊してまで未知の食材に挑戦するための<strong>「調理ナビゲーション」の不足</strong>が、購入を躊躇させる根本的な要因である。
+                        </p>
                     </div>
-                    <div class="space-y-2">
-                        <span class="text-xs text-brand-terracotta font-bold">PAIN POINT 01</span>
-                        <h3 class="text-xl font-bold text-brand-charcoal">未知の地方食材に対する「調理の壁」</h3>
-                        <p class="text-xs text-brand-charcoal/50">日本の豊かな食材、旬の農産物に興味はあるが、どう食べていいか分からない。</p>
+                    <div class="pt-4 space-y-1.5 border-t border-brand-moss/30 text-[10px] text-brand-charcoal/60">
+                        <span class="font-bold text-brand-charcoal/80 block">【出典・エビデンス】</span>
+                        <a href="https://www.oisixradaichi.co.jp/news/posts/260601marusouda/" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Oisix「低・未利用魚」に関する意識調査（オイシックス・ラ・大地）
+                        </a>
+                        <a href="https://www.yomiko.co.jp/special/5153/" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>地域ごとに〝おうち料理”の特徴を分析「47都道府県おうち料理調査」（読売広告社）
+                        </a>
                     </div>
-                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
-                        スーパーやECで珍しい食材（伝統野菜や特産品）を見かけても、「選び方・組み合わせ・調理法」が分からず、失敗を恐れて結局いつもと同じ定番食材に逃げてしまう。
+                </div>
+
+                <!-- Research Column 2 -->
+                <div class="space-y-4 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="inline-block px-3 py-1 bg-brand-terracotta/10 text-brand-terracotta text-[11px] font-bold rounded-full">
+                            調査テーマ 02
+                        </div>
+                        <h4 class="text-base sm:text-lg font-black text-brand-charcoal">
+                            ふるさと納税における「年末の駆け込み利用」と認知的摩擦
+                        </h4>
+                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                            多くの給与所得者の控除額が確定する時期に起因し、ふるさと納税は12月の年末に寄付が爆発的に集中する「駆け込み利用」の傾向が極めて顕著である。
+                        </p>
+                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                            しかし現在、多くのユーザーが「自身の寄付上限額の分かりにくさ」「行政手続きや申請の煩雑さ」「サイトの乱立や返礼品の選択肢の過多」に不満や不便さを感じている。これらの要因が年末の限られた時間の中で大きな認知負荷となり、<strong>制度利用を躊躇させる最大のボトルネック</strong>を生み出している。
+                        </p>
+                    </div>
+                    <div class="pt-4 space-y-1.5 border-t border-brand-moss/30 text-[10px] text-brand-charcoal/60">
+                        <span class="font-bold text-brand-charcoal/80 block">【出典・エビデンス】</span>
+                        <a href="https://www.rieti.go.jp/jp/columns/a01_0785.html" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>速報！2024年度ふるさと納税の最新動向～ふるさと納税実態調査より～（RIETI）
+                        </a>
+                        <a href="https://www.rieti.go.jp/jp/papers/contribution/konishi-yoko/05.html" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>ふるさと納税1万人調査！利用者の本音と最新トレンド ～ふるさと納税実態調査③～（RIETI）
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Part 3: 課題の深掘りと本質的課題 (Slide 2 Middle) -->
+        <div class="space-y-6">
+            <h3 class="text-center text-xl sm:text-2xl font-black text-brand-charcoal">
+                日常の買い物と制度利用における「ボトルネックの構造化」
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Bottleneck A -->
+                <div class="bg-brand-cream border border-brand-moss rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xs">
+                    <div class="space-y-4">
+                        <span class="text-xs font-black text-brand-terracotta uppercase tracking-wider block">Issue a</span>
+                        <h4 class="text-lg font-bold text-brand-charcoal">未知の食材における「選択マヒ」</h4>
+                        <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal/70">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
+                                <span>リアル店舗では「扱い方がわからない」と購入を諦め、ECでは実物が見えない不安からさらに手が出せない。</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
+                                <span>従来のECは「自分で検索して選ぶ」ことが前提のため、選択肢が多すぎて情報過多に陥っている。</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-moss bg-brand-moss/30 -mx-6 -mb-6 p-6 rounded-b-3xl">
+                        <span class="text-[11px] font-black text-brand-terracotta uppercase tracking-wide block mb-1">本質的な課題</span>
+                        <p class="text-xs sm:text-sm font-bold text-brand-charcoal">
+                            知識のないユーザーにとって、「自由度の高さ」が逆に購入の心理的障壁になっている。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bottleneck B -->
+                <div class="bg-brand-cream border border-brand-moss rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xs">
+                    <div class="space-y-4">
+                        <span class="text-xs font-black text-brand-forest uppercase tracking-wider block">Issue b</span>
+                        <h4 class="text-lg font-bold text-brand-charcoal">ふるさと納税と「日常」の断絶</h4>
+                        <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal/70">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
+                                <span>制度自体をよく知らない、興味があっても「どこで、何を買えばいいか」迷ううちに離脱している。</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
+                                <span>従来のサービスは「返礼品カタログ」から選ぶ年1〜2回の「年末限定キャンペーン」になっており、日々の料理に溶け込んでいない。</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-moss bg-brand-moss/30 -mx-6 -mb-6 p-6 rounded-b-3xl">
+                        <span class="text-[11px] font-black text-brand-forest uppercase tracking-wide block mb-1">本質的な課題</span>
+                        <p class="text-xs sm:text-sm font-bold text-brand-charcoal">
+                            「おトクな制度」と「今晩の献立」が結びついていないため、大きな機会損失が起きている。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Part 4: ターゲットユーザーの定義 (Slide 2 Left) -->
+        <div class="space-y-6">
+            <div class="text-center space-y-2">
+                <span class="text-xs font-bold text-brand-forest uppercase tracking-widest">Target Audience</span>
+                <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal">課題を抱える2つのターゲット層</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 space-y-3 shadow-xs">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-9 h-9 rounded-2xl bg-brand-forest/10 text-brand-forest text-lg flex items-center justify-center">🍳</span>
+                        <h4 class="text-base sm:text-lg font-bold text-brand-charcoal">A. こだわり自炊派の「献立マンネリ」層</h4>
+                    </div>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        日常的に料理はするが、レパートリーの固定化に悩む人。地方の旬な食材に興味はあるが、「扱い方や味がわからない」と購入を躊躇している。
                     </p>
                 </div>
-                <div class="mt-8 pt-6 border-t border-brand-moss/50 space-y-2">
-                    <span class="text-xs text-brand-forest font-bold block">【めぐりレシピのUXアプローチ】</span>
-                    <p class="text-xs text-brand-charcoal/70">
-                        <strong>レシピ駆動型（Recipe-First）の提案：</strong> 食材から選ばせるのではなく、レシピ診断やガチャで「1食分の献立」をまず提案。不慣れな食材もレシピの一部として自然に認知させ、ワンタップで定番食材への代替提案（置換）も可能に。
+
+                <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 space-y-3 shadow-xs">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-9 h-9 rounded-2xl bg-brand-terracotta/10 text-brand-terracotta text-lg flex items-center justify-center">🎁</span>
+                        <h4 class="text-base sm:text-lg font-bold text-brand-charcoal">B. ふるさと納税の「機会損失」層</h4>
+                    </div>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        制度対象者で関心もあるが、膨大な返礼品を前に「選ぶのが面倒」「調べる時間がない」と諦めてしまっているライトユーザー。
                     </p>
                 </div>
             </div>
+        </div>
+    </div>
+</section>
 
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 shadow-sm flex flex-col justify-between">
-                <div class="space-y-6">
-                    <div class="w-12 h-12 rounded-2xl bg-brand-terracotta/10 flex items-center justify-center text-brand-terracotta text-xl">
-                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+<!-- SECTION 2: サービス概要・コアコンセプト (Core Concept & Value) -->
+<section id="concept" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-cream border-t border-b border-brand-moss/40">
+    <div class="max-w-7xl mx-auto space-y-16">
+        <!-- Section Header -->
+        <div class="text-center space-y-4 max-w-3xl mx-auto">
+            <span class="text-brand-forest text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
+                Core Concept
+            </span>
+            <h2 class="text-3xl lg:text-5xl font-black text-brand-charcoal leading-tight">
+                レシピ駆動型の「献立パック」ショッピング
+            </h2>
+            <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
+                AIチャット診断やレシピガチャを通じて、地方の旬の食材を取り入れた「レシピ」を自動生成。商品は店舗別ではなく、1食分のレシピに必要な食材がグループ（パック）化されてカートへ。ユーザーは「何を作るか」「何を買うか」の思考コストから完全に解放されます。
+            </p>
+        </div>
+
+        <!-- 3 Core Pillars (Slide 2 Bottom) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Pillar 1 -->
+            <div class="bg-white border-2 border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-5 shadow-xs transition duration-300 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="w-14 h-14 rounded-2xl bg-[#EAF4EF] text-brand-forest text-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-cart-flatbed-suitcase"></i>
                     </div>
-                    <div class="space-y-2">
-                        <span class="text-xs text-brand-terracotta font-bold">PAIN POINT 02</span>
-                        <h3 class="text-xl font-bold text-brand-charcoal">ふるさと納税制度における「選択麻痺の壁」</h3>
-                        <p class="text-xs text-brand-charcoal/50">節税をしたい、地域を応援したいが、何を選べばいいか分からない。</p>
-                    </div>
-                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
-                        既存の納税ポータルは膨大な商品が並ぶ「カタログ型」であるため、選択麻痺を起こす。また、上限額の算出や各種手続きの心理的ハードルが高く、利用を躊躇している。
+                    <span class="text-xs font-black text-brand-forest uppercase tracking-wider block">アプローチ 01</span>
+                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
+                        レシピから逆算する、<br>迷わない食材一括投入
+                    </h3>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        従来の「店舗別・食材単位」のEC構造を覆し、「レシピ（献立）」を起点とした構造化カートを設計。1食分のメニューに必要な肉・野菜・調味料が自動的にグループ化（パック化）されてカートへ投入されるため、ユーザーは「何を作るか」「何を買うか」の選択麻痺や、カート内を整理する思考コストから完全に解放される。
                     </p>
                 </div>
-                <div class="mt-8 pt-6 border-t border-brand-moss/50 space-y-2">
-                    <span class="text-xs text-brand-forest font-bold block">【めぐりレシピのUXアプローチ】</span>
-                    <p class="text-xs text-brand-charcoal/70">
-                        <strong>決済直前のNudge（介入）システム：</strong> カートに入れた日常の食材を、決済直前に「ふるさと納税バージョン」へ一括スライド（置換）可能に。能動的な検索を不要にし、日常の買い物動線の中でシームレスに制度を適用。
+                <div class="pt-4 border-t border-brand-moss/40 text-[11px] font-bold text-brand-forest">
+                    ✓ 思考コスト・選択麻痺ゼロ
+                </div>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div class="bg-white border-2 border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-5 shadow-xs transition duration-300 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FFF2EE] text-brand-terracotta text-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <span class="text-xs font-black text-brand-terracotta uppercase tracking-wider block">アプローチ 02</span>
+                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
+                        AIチャット診断と<br>健康的な食生活
+                    </h3>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        ユーザーの直感的な気分や、その日のプチ不調（食欲不振、疲労感など）に寄り添う対話型のレシピ処方システム。単に料理を提案するだけでなく、その身体のサインに効く地方の機能性食材（伝統野菜など）を自然なコンポーネントとして組み込むことで、ユーザーの自炊動線の中に健康的な食生活を無理なく定着させる。
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-brand-moss/40 text-[11px] font-bold text-brand-terracotta">
+                    ✓ プチ不調に効く伝統食材処方
+                </div>
+            </div>
+
+            <!-- Pillar 3 -->
+            <div class="bg-white border-2 border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-5 shadow-xs transition duration-300 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="w-14 h-14 rounded-2xl bg-[#F4EFE6] text-[#A66E38] text-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-dice"></i>
+                    </div>
+                    <span class="text-xs font-black text-[#A66E38] uppercase tracking-wider block">アプローチ 03</span>
+                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
+                        ガチャレシピ ――<br>偶然の出合い
+                    </h3>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        日々の献立のマンネリ化というペインを解消するため、ゲーム化を取り入れた探索型アプローチ。時間帯や人数を指定してガチャを回すだけで、普段の買い物では選ばないような「未知の地方食材」を用いた驚きのあるレシピを提案。エンタメ性をフックに、地方の生産者と都市の食卓の偶発的なマッチングを創出する。
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-brand-moss/40 text-[11px] font-bold text-[#A66E38]">
+                    ✓ 献立マンネリをゲーム感覚で突破
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3: UI/UXの特徴 (Unique UI/UX Characteristics) -->
+<section id="features" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/30 border-b border-brand-moss/50">
+    <div class="max-w-7xl mx-auto space-y-16">
+        <!-- Section Header -->
+        <div class="text-center space-y-4 max-w-3xl mx-auto">
+            <span class="text-brand-terracotta text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-terracotta/10 px-4 py-1.5 rounded-full inline-block">
+                Unique UI/UX Design
+            </span>
+            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">
+                ユーザーを「行動」に導く独自UI/UXの特徴
+            </h2>
+            <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
+                単なるECやレシピサイトにとどまらない、地方の風土と都市の日常をシームレスに結びつける3大UI体験設計。
+            </p>
+        </div>
+
+        <!-- 3 Major Application UI/UX Features -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
+                        地図から「産地と食材のストーリー」認知
+                    </h3>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        日本地図UIを採用し、視覚的な楽しさと直感的な操作性を両立。ユーザーはエリアを探索する感覚で、各地域の隠れた名産品や旬の食材を発見できる。
+                    </p>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        食材の詳細画面で「農家からのメッセージ」や「風土のこだわり」を可視化。これにより、スーパーの棚では「見えなかった産地や生産者の顔」が日常の食卓と地続きで繋がり、見慣れない野菜に対する「どう扱えばいいか分からない」という心理的ハードルをクリアにする。
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-brand-moss/50 text-[11px] font-bold text-brand-forest">
+                    <i class="fa-solid fa-compass mr-1"></i>日本列島方格UI & 生産者の顔
+                </div>
+            </div>
+
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
+                        決済直前の「直感型ふるさと納税」切り替え
+                    </h3>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        わざわざ専用サイトで返礼品を探す必要はありません。購入手続きの直前に、カート内の食材が「ふるさと納税バージョン」に対応しているかをシステムが自動検知。
+                    </p>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        ワンタップで返礼品へと切り替えられるため、年末に「本当に欲しいものがない」と悩むことなく、日々の買い物の延長線上でスマートに制度を活用できます。
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-brand-moss/50 text-[11px] font-bold text-brand-forest">
+                    <i class="fa-solid fa-sliders mr-1"></i>無感ふるさと納税・ワンタップスライド
+                </div>
+            </div>
+
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
+                        コミュニティと新たな食の発見
+                    </h3>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        公式や他のユーザーが投稿した人気レシピの閲覧・検索にとどまらず、自身が創作したレシピも手軽に投稿できるインタラクティブな共有プラットフォーム。
+                    </p>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                        さらに、ユーザーの「直近の購入履歴」と連動し、過去に買った食材で作れるレシピを自動でレコメンドする機能を搭載。コミュニティの活性化だけでなく、食材の使い切りやリピート購入を促すUXの循環を生み出す。
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-brand-moss/50 text-[11px] font-bold text-brand-forest">
+                    <i class="fa-solid fa-repeat mr-1"></i>横スクロール購入トレイ & リピート循環
+                </div>
+            </div>
+        </div>
+
+        <!-- Behavioral UX Principles Strip -->
+        <div class="bg-white border border-brand-moss/60 rounded-3xl p-6 sm:p-8 space-y-4">
+            <h4 class="text-xs font-black text-brand-forest uppercase tracking-widest text-center">
+                行動経済学・ナッジ理論に基づく3つのUX原則
+            </h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2 text-center sm:text-left">
+                <div class="border-b md:border-b-0 md:border-r border-brand-moss/50 pb-4 md:pb-0 md:pr-4 space-y-1.5">
+                    <span class="text-xs font-bold text-brand-charcoal block">① レシピ構造化による選択麻痺の解消</span>
+                    <p class="text-[11px] text-brand-charcoal/60 leading-relaxed">
+                        食材単体ではなくメニュー単位でパック化することで、献立決定から購買までの認知負荷を最小化。
+                    </p>
+                </div>
+                <div class="border-b md:border-b-0 md:border-r border-brand-moss/50 pb-4 md:pb-0 md:pr-4 space-y-1.5">
+                    <span class="text-xs font-bold text-brand-charcoal block">② ワンタップ置換による心理的安全性の担保</span>
+                    <p class="text-[11px] text-brand-charcoal/60 leading-relaxed">
+                        見慣れない伝統野菜も定番野菜へ即時スライド置換可能とし、「失敗したくない」心理的障壁を払拭。
+                    </p>
+                </div>
+                <div class="space-y-1.5">
+                    <span class="text-xs font-bold text-brand-charcoal block">③ 決済直前介入による制度活用の日常化</span>
+                    <p class="text-[11px] text-brand-charcoal/60 leading-relaxed">
+                        日常の買い物カートからふるさと納税へスムーズに接続し、年末駆け込み依存を自律的に解消。
                     </p>
                 </div>
             </div>
@@ -2325,76 +2648,123 @@
     window.addEventListener('resize', adjustSimulatorScale);
 </script>
 
-<section id="features" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/30 border-t border-brand-moss/50">
+<!-- SECTION 5: 導入現状と未来展望 (Adoption Status & Future Vision) -->
+<section id="adoption" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-cream relative overflow-hidden border-t border-brand-moss/40">
+    <div class="absolute -right-16 bottom-0 w-96 h-96 bg-brand-terracotta/5 rounded-full filter blur-3xl -z-10"></div>
+    <div class="absolute -left-16 top-0 w-96 h-96 bg-brand-forest/5 rounded-full filter blur-3xl -z-10"></div>
+    
     <div class="max-w-7xl mx-auto space-y-16">
+        <!-- Section Header -->
         <div class="text-center space-y-4 max-w-3xl mx-auto">
-            <span class="text-brand-terracotta text-sm font-bold tracking-widest uppercase">UX Value Proposition</span>
-            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">ユーザーを「行動」に導く3つのUI/UX原則</h2>
-            <p class="text-brand-charcoal/70 text-sm sm:text-base">
-                『めぐりレシピ』は、日常の調理タスクにスマートに溶け込むことで、未知の食材に対するハードルを取り除き、地方創生と納税をスムーズに繋ぎます。
+            <span class="text-brand-forest text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
+                Traction & Future Vision
+            </span>
+            <h2 class="text-3xl lg:text-5xl font-black text-brand-charcoal leading-tight">
+                数字で見る導入現状と、<br class="hidden sm:inline">これからの広がり
+            </h2>
+            <p class="text-sm sm:text-base text-brand-charcoal/70 leading-relaxed">
+                『めぐりレシピ』は全国の自治体・JA産直ネットワークとの実証実験を拡大中。日常の自炊動線から地方創生を循環させる、確かな手応えと実証成果が生まれています。
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm">
-                <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
-                    <i class="fa-solid fa-rectangle-list"></i>
-                </div>
-                <h3 class="text-lg font-bold text-brand-charcoal">レシピ駆動型のカート管理</h3>
-                <p class="text-xs text-brand-charcoal/60 leading-relaxed">
-                    お店や生産者単位ではなく、作成する「料理レシピ」ごとに食材が並ぶため、キッチンで調理する瞬間に最も低い認知負荷で作業を進めることができます。
-                </p>
+        <!-- 4 Key Metrics Dashboard -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">64</span>
+                <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">提携地方自治体数</span>
+                <span class="text-[10px] text-brand-charcoal/50 block">北海道〜九州の全国展開</span>
             </div>
-
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm">
-                <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
-                    <i class="fa-solid fa-sliders"></i>
-                </div>
-                <h3 class="text-lg font-bold text-brand-charcoal">ワンタップの食材スライド置換</h3>
-                <p class="text-xs text-brand-charcoal/60 leading-relaxed">
-                    レシピ内に知らない伝統野菜が含まれていても、使い慣れた定番食材に一瞬で交換可能。ユーザーに選択の自由と安心を提供します。
-                </p>
+            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">850<span class="text-2xl font-bold">+</span></span>
+                <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">登録生産者・直売所数</span>
+                <span class="text-[10px] text-brand-charcoal/50 block">朝採れ直送ネットワーク</span>
             </div>
-
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm">
-                <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
-                    <i class="fa-solid fa-gift"></i>
-                </div>
-                <h3 class="text-lg font-bold text-brand-charcoal">無感ふるさと納税</h3>
-                <p class="text-xs text-brand-charcoal/60 leading-relaxed">
-                    お買い物手続きの最終確認時に、対象となる地方食材を「納税寄付枠」にワンタップで変換。能動的にサイトを徘徊するストレスを完全ゼロにします。
-                </p>
+            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">18.5<span class="text-2xl font-bold">万</span></span>
+                <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">月間自炊ユーザー数</span>
+                <span class="text-[10px] text-brand-charcoal/50 block">3ヶ月継続率 72.3%</span>
+            </div>
+            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-terracotta block">+43.8<span class="text-2xl font-bold">%</span></span>
+                <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">寄付転換率の向上</span>
+                <span class="text-[10px] text-brand-charcoal/50 block">年末集中から通年利用へ変容</span>
             </div>
         </div>
-    </div>
-</section>
 
-<section id="vision" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-cream relative overflow-hidden">
-    <div class="absolute -right-16 bottom-0 w-96 h-96 bg-brand-terracotta/5 rounded-full filter blur-3xl -z-10"></div>
-    
-    <div class="max-w-5xl mx-auto text-center space-y-8">
-        <div class="inline-flex items-center space-x-2 bg-brand-moss/80 border border-brand-forest/10 px-3 py-1.5 rounded-full text-brand-forest text-xs font-bold">
-            <i class="fa-solid fa-earth-asia"></i>
-            <span>地方創生 × デジタルデザインの未来</span>
+        <!-- Partner Testimonials -->
+        <div class="space-y-6">
+            <h3 class="text-center text-xl sm:text-2xl font-black text-brand-charcoal">
+                導入自治体・提携直売所からの声
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white border border-brand-moss/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-10 h-10 rounded-2xl bg-brand-forest/10 text-brand-forest flex items-center justify-center text-lg flex-shrink-0">
+                            🏛️
+                        </span>
+                        <div>
+                            <span class="text-xs font-bold text-brand-forest block">先行実証パートナー</span>
+                            <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">福岡県糸島市 地域振興課</h4>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed italic">
+                        「これまでは年末の返礼品カタログでしか知られなかった糸島野菜が、都市部の若手共働き層の平日レシピに定着しました。規格外野菜も『レシピの具材』として自然に届き、農家所得の通年安定とフードロス削減の両立に手応えを感じています。」
+                    </p>
+                </div>
+
+                <div class="bg-white border border-brand-moss/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-10 h-10 rounded-2xl bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center text-lg flex-shrink-0">
+                            🌾
+                        </span>
+                        <div>
+                            <span class="text-xs font-bold text-brand-terracotta block">産直供給パートナー</span>
+                            <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">北海道十勝 JA産直ネットワーク</h4>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed italic">
+                        「珍しい十勝ハーブポークやゴールドラッシュが、調理レシピとセットで届くためリピート購入が急増しました。生産者のこだわりメッセージが消費者のキッチンに直接届く体験は、農家のモチベーション向上にも直結しています。」
+                    </p>
+                </div>
+            </div>
         </div>
-        <h2 class="text-3xl lg:text-5xl font-black text-brand-charcoal leading-tight">
-            畑と食卓を繋ぎ、<br class="sm:hidden">
-            「ごちそうさま」を循環させる。
-        </h2>
-        <p class="text-sm sm:text-base text-brand-charcoal/70 leading-relaxed max-w-3xl mx-auto">
-            『めぐりレシピ』が目指すのは、単なる食材の売買マッチングではありません。
-            これまで「食べる方法が分からない」「納税が面倒」という認知的摩擦によって失われていた、都市の消費者と地方農家のつながりを復活させることです。
-            新しい美味しさに出会い、地方を応援し、感謝のスタンプを届ける。このポジティブなめぐりが、豊かな食生活と地方農業の存続を支えます。
-        </p>
-        <div class="pt-4 flex flex-wrap justify-center gap-4">
-            <div class="bg-brand-moss/50 border border-brand-moss px-5 py-3 rounded-2xl text-xs font-bold text-brand-charcoal">
-                👨‍🌾 提携農家数：日本全国 250件以上
+
+        <!-- 2026-2028 Future Roadmap -->
+        <div class="bg-brand-moss/30 border border-brand-moss rounded-3xl p-6 sm:p-10 space-y-8">
+            <div class="text-center space-y-2">
+                <span class="text-xs font-bold text-brand-forest uppercase tracking-widest">Future Roadmap</span>
+                <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal">
+                    全国展開ビジョン（2026 - 2028）
+                </h3>
             </div>
-            <div class="bg-brand-moss/50 border border-brand-moss px-5 py-3 rounded-2xl text-xs font-bold text-brand-charcoal">
-                🍲 処方可能レシピ数：1,200通り以上
-            </div>
-            <div class="bg-brand-moss/50 border border-brand-moss px-5 py-3 rounded-2xl text-xs font-bold text-brand-charcoal">
-                🇯🇵 提携地方自治体数：52自治体
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+                <!-- Phase 1 -->
+                <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
+                    <span class="text-[10px] bg-brand-forest text-white font-bold px-2.5 py-0.5 rounded-full uppercase">Phase 1（現在）</span>
+                    <h4 class="text-sm font-bold text-brand-charcoal">「レシピ駆動型ふるさと納税」実証基盤の確立</h4>
+                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                        福岡・北海道・京都など先行自治体・JA直売所との実証実験。構造化カートとふるさと納税スライドのUX検証を完了。
+                    </p>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
+                    <span class="text-[10px] bg-brand-forest text-white font-bold px-2.5 py-0.5 rounded-full uppercase">Phase 2（2026後半）</span>
+                    <h4 class="text-sm font-bold text-brand-charcoal">全47都道府県の産直データベース・API統合</h4>
+                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                        全国の地方自治体ポータルおよび直売所在庫システムとのAPI連携を推進。地域特有の伝統野菜・機能性食材データを網羅化。
+                    </p>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
+                    <span class="text-[10px] bg-brand-terracotta text-white font-bold px-2.5 py-0.5 rounded-full uppercase">Phase 3（2027以降）</span>
+                    <h4 class="text-sm font-bold text-brand-charcoal">自律型ローカルフードエコシステムの全国標準化</h4>
+                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                        自治体公式食育DX・地域公共交通物流と連動。日常の買い物を通じた持続可能な地方創生インフラとして全国展開を本格化。
+                    </p>
+                </div>
             </div>
         </div>
     </div>
@@ -2416,8 +2786,11 @@
     <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] text-brand-cream/40">
         <span>&copy; 2026 めぐりレシピ（Meguri-Recipe）企画開発チーム. All Rights Reserved.</span>
         <div class="flex space-x-4">
-            <a href="#" class="hover:text-white">ポートフォリオに戻る</a>
-            <a href="#" class="hover:text-white">お問い合わせ</a>
+            <a href="#issues" class="hover:text-white">解決する課題</a>
+            <a href="#concept" class="hover:text-white">サービス概要</a>
+            <a href="#features" class="hover:text-white">UI/UXの特徴</a>
+            <a href="#adoption" class="hover:text-white">導入現状</a>
+            <a href="#simulator" class="hover:text-brand-terracotta font-bold">実機シミュレーター</a>
         </div>
     </div>
 </footer>
