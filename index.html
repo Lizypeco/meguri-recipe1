@@ -2606,120 +2606,162 @@
 </script>
 
 <!-- SECTION 5: 活用事例と未来展望 (Case Studies & Future Vision) -->
-<section id="cases" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-cream relative overflow-hidden border-t border-brand-moss/40 scroll-mt-20">
+<section id="cases" class="py-20 lg:py-28 px-4 lg:px-8 text-white relative overflow-hidden border-t border-white/10 scroll-mt-20" style="background-color: #214E3A; background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.2px, transparent 1.2px); background-size: 24px 24px;">
     <span id="adoption" class="sr-only"></span>
-    <div class="absolute -right-16 bottom-0 w-96 h-96 bg-brand-terracotta/5 rounded-full filter blur-3xl -z-10"></div>
-    <div class="absolute -left-16 top-0 w-96 h-96 bg-brand-forest/5 rounded-full filter blur-3xl -z-10"></div>
     
-    <div class="max-w-7xl mx-auto space-y-16">
+    <div class="max-w-7xl mx-auto space-y-20">
+        <!-- Project Specification & Brand Banner (Reference Texture) -->
+        <div class="bg-black/20 border border-white/15 rounded-3xl p-6 sm:p-10 backdrop-blur-md shadow-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Left: Title, Tagline, Feature Tags -->
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <h3 class="text-3xl sm:text-4xl font-black text-white tracking-tight">めぐりレシピ</h3>
+                        <span class="bg-[#DF5F2C] text-white text-xs font-bold px-3.5 py-1 rounded-full tracking-wider shadow-xs">Meguri-Recipe</span>
+                    </div>
+                    <p class="text-white/85 text-sm sm:text-base leading-relaxed">
+                        「日本の『旬のめぐり』を食卓に。迷わない献立から始まる、新しい地方食材との出会い。」
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-2">
+                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">メニュー駆動型</span>
+                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">無感ふるさと納税</span>
+                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">AI診断×Gacha</span>
+                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">地方創生UX</span>
+                    </div>
+                </div>
+
+                <!-- Right: Specification Matrix Card -->
+                <div class="lg:col-span-5 bg-[#2a5241]/90 border border-white/20 rounded-2xl p-6 sm:p-7 shadow-lg backdrop-blur-sm">
+                    <div class="grid grid-cols-2 gap-y-5 gap-x-6">
+                        <div class="space-y-1">
+                            <span class="block text-white/60 text-xs font-medium">主要プラットフォーム</span>
+                            <span class="text-white font-bold text-sm block">iOS / Android アプリ</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="block text-white/60 text-xs font-medium">ターゲット層</span>
+                            <span class="text-white font-bold text-sm block">都市部自炊派 / 納税対象者</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="block text-white/60 text-xs font-medium">担当領域</span>
+                            <span class="text-white font-bold text-sm block leading-snug">UXリサーチ, 戦略策定, UIデザイン</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="block text-white/60 text-xs font-medium">提供コアバリュー</span>
+                            <span class="text-white font-bold text-sm block leading-snug">思考コストゼロの地方食体験</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- Section Header -->
         <div class="text-center space-y-4 max-w-5xl mx-auto">
-            <span class="text-brand-forest text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
+            <span class="text-white/90 text-xs sm:text-sm font-bold tracking-widest uppercase bg-white/10 border border-white/20 px-4 py-1.5 rounded-full inline-block">
                 Case Studies & Application
             </span>
-            <h2 class="text-3xl lg:text-5xl font-black text-brand-charcoal leading-tight">
+            <h2 class="text-3xl lg:text-5xl font-black text-white leading-tight">
                 数字で見る活用事例と、<br class="hidden sm:inline">これからの広がり
             </h2>
-            <p class="text-sm sm:text-base text-brand-charcoal/70 leading-relaxed max-w-4xl mx-auto">
+            <p class="text-sm sm:text-base text-white/80 leading-relaxed max-w-4xl mx-auto">
                 『めぐりレシピ』は全国の自治体・JA産直ネットワークとの実証実験を拡大中。<br class="hidden sm:inline">日常の自炊動線から地方創生を循環させる、確かな手応えと実証成果が生まれています。
             </p>
         </div>
 
-        <!-- 4 Key Metrics Dashboard -->
+        <!-- 4 Key Metrics Dashboard (Glass Texture) -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
-                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">64</span>
-                <span class="text-sm font-bold text-brand-charcoal block">提携地方自治体数</span>
-                <span class="text-xs sm:text-sm text-brand-charcoal/60 block">北海道〜九州の全国展開</span>
+            <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-lg hover:border-white/30 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-white block">64</span>
+                <span class="text-sm font-bold text-white block">提携地方自治体数</span>
+                <span class="text-xs sm:text-sm text-white/70 block">北海道〜九州の全国展開</span>
             </div>
-            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
-                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">850<span class="text-2xl font-bold">+</span></span>
-                <span class="text-sm font-bold text-brand-charcoal block">登録生産者・直売所数</span>
-                <span class="text-xs sm:text-sm text-brand-charcoal/60 block">朝採れ直送ネットワーク</span>
+            <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-lg hover:border-white/30 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-white block">850<span class="text-2xl font-bold">+</span></span>
+                <span class="text-sm font-bold text-white block">登録生産者・直売所数</span>
+                <span class="text-xs sm:text-sm text-white/70 block">朝採れ直送ネットワーク</span>
             </div>
-            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
-                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">18.5<span class="text-2xl font-bold">万</span></span>
-                <span class="text-sm font-bold text-brand-charcoal block">月間自炊ユーザー数</span>
-                <span class="text-xs sm:text-sm text-brand-charcoal/60 block">3ヶ月継続率 72.3%</span>
+            <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-lg hover:border-white/30 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-white block">18.5<span class="text-2xl font-bold">万</span></span>
+                <span class="text-sm font-bold text-white block">月間自炊ユーザー数</span>
+                <span class="text-xs sm:text-sm text-white/70 block">3ヶ月継続率 72.3%</span>
             </div>
-            <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
-                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-terracotta block">+43.8<span class="text-2xl font-bold">%</span></span>
-                <span class="text-sm font-bold text-brand-charcoal block">寄付転換率の向上</span>
-                <span class="text-xs sm:text-sm text-brand-charcoal/60 block">年末集中から通年利用へ変容</span>
+            <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-lg hover:border-white/30 transition">
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-[#DF5F2C] block">+43.8<span class="text-2xl font-bold">%</span></span>
+                <span class="text-sm font-bold text-white block">寄付転換率の向上</span>
+                <span class="text-xs sm:text-sm text-white/70 block">年末集中から通年利用へ変容</span>
             </div>
         </div>
 
-        <!-- Partner Testimonials -->
+        <!-- Partner Testimonials (Glass Texture) -->
         <div class="space-y-6">
-            <h3 class="text-center text-xl sm:text-2xl font-black text-brand-charcoal">
+            <h3 class="text-center text-xl sm:text-2xl font-black text-white">
                 導入自治体・提携直売所からの声
             </h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white border border-brand-moss/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
+                <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 space-y-4 shadow-lg text-white">
                     <div class="flex items-center space-x-3">
-                        <span class="w-10 h-10 rounded-2xl bg-brand-forest/10 text-brand-forest flex items-center justify-center text-base flex-shrink-0">
+                        <span class="w-10 h-10 rounded-2xl bg-white/15 text-white flex items-center justify-center text-base flex-shrink-0">
                             <i class="fa-solid fa-landmark"></i>
                         </span>
                         <div>
-                            <span class="text-xs sm:text-sm font-bold text-brand-forest block">先行実証パートナー</span>
-                            <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">福岡県糸島市 地域振興課</h4>
+                            <span class="text-xs sm:text-sm font-bold text-emerald-300 block">先行実証パートナー</span>
+                            <h4 class="text-sm sm:text-base font-bold text-white">福岡県糸島市 地域振興課</h4>
                         </div>
                     </div>
-                    <p class="text-sm sm:text-base text-brand-charcoal/70 leading-relaxed italic">
+                    <p class="text-sm sm:text-base text-white/85 leading-relaxed italic">
                         「これまでは年末の返礼品カタログでしか知られなかった糸島野菜が、都市部の若手共働き層の平日レシピに定着しました。規格外野菜も『レシピの具材』として自然に届き、農家所得の通年安定とフードロス削減の両立に手応えを感じています。」
                     </p>
                 </div>
 
-                <div class="bg-white border border-brand-moss/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
+                <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 space-y-4 shadow-lg text-white">
                     <div class="flex items-center space-x-3">
-                        <span class="w-10 h-10 rounded-2xl bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center text-base flex-shrink-0">
+                        <span class="w-10 h-10 rounded-2xl bg-[#DF5F2C]/20 text-[#DF5F2C] flex items-center justify-center text-base flex-shrink-0">
                             <i class="fa-solid fa-seedling"></i>
                         </span>
                         <div>
-                            <span class="text-xs sm:text-sm font-bold text-brand-terracotta block">産直供給パートナー</span>
-                            <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">北海道十勝 JA産直ネットワーク</h4>
+                            <span class="text-xs sm:text-sm font-bold text-[#DF5F2C] block">産直供給パートナー</span>
+                            <h4 class="text-sm sm:text-base font-bold text-white">北海道十勝 JA産直ネットワーク</h4>
                         </div>
                     </div>
-                    <p class="text-sm sm:text-base text-brand-charcoal/70 leading-relaxed italic">
+                    <p class="text-sm sm:text-base text-white/85 leading-relaxed italic">
                         「珍しい十勝ハーブポークやゴールドラッシュが、調理レシピとセットで届くためリピート購入が急増しました。生産者のこだわりメッセージが消費者のキッチンに直接届く体験は、農家のモチベーション向上にも直結しています。」
                     </p>
                 </div>
             </div>
         </div>
 
-        <!-- 2026-2028 Future Roadmap -->
-        <div class="bg-brand-moss/30 border border-brand-moss rounded-3xl p-6 sm:p-10 space-y-8">
+        <!-- 2026-2028 Future Roadmap (Glass Texture) -->
+        <div class="bg-black/25 backdrop-blur-sm border border-white/15 rounded-3xl p-6 sm:p-10 space-y-8">
             <div class="text-center space-y-2">
-                <span class="text-xs sm:text-sm font-bold text-brand-forest uppercase tracking-widest">Future Roadmap</span>
-                <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal">
+                <span class="text-xs sm:text-sm font-bold text-emerald-300 uppercase tracking-widest">Future Roadmap</span>
+                <h3 class="text-xl sm:text-2xl font-black text-white">
                     全国展開ビジョン（2026 - 2028）
                 </h3>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
                 <!-- Phase 1 -->
-                <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
-                    <span class="text-xs bg-brand-forest text-white font-bold px-3 py-1 rounded-full uppercase">Phase 1（現在）</span>
-                    <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">「レシピ駆動型ふるさと納税」実証基盤の確立</h4>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                <div class="bg-[#2a5241]/90 rounded-2xl p-6 space-y-3 shadow-md border border-white/15 relative">
+                    <span class="text-xs bg-emerald-600 text-white font-bold px-3 py-1 rounded-full uppercase">Phase 1（現在）</span>
+                    <h4 class="text-sm sm:text-base font-bold text-white">「レシピ駆動型ふるさと納税」実証基盤の確立</h4>
+                    <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
                         福岡・北海道・京都など先行自治体・JA直売所との実証実験。構造化カートとふるさと納税スライドのUX検証を完了。
                     </p>
                 </div>
 
                 <!-- Phase 2 -->
-                <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
-                    <span class="text-xs bg-brand-forest text-white font-bold px-3 py-1 rounded-full uppercase">Phase 2（2026後半）</span>
-                    <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">全47都道府県の産直データベース・API統合</h4>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                <div class="bg-[#2a5241]/90 rounded-2xl p-6 space-y-3 shadow-md border border-white/15 relative">
+                    <span class="text-xs bg-emerald-600 text-white font-bold px-3 py-1 rounded-full uppercase">Phase 2（2026後半）</span>
+                    <h4 class="text-sm sm:text-base font-bold text-white">全47都道府県の産直データベース・API統合</h4>
+                    <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
                         全国の地方自治体ポータルおよび直売所在庫システムとのAPI連携を推進。地域特有の伝統野菜・機能性食材データを網羅化。
                     </p>
                 </div>
 
                 <!-- Phase 3 -->
-                <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
-                    <span class="text-xs bg-brand-terracotta text-white font-bold px-3 py-1 rounded-full uppercase">Phase 3（2027以降）</span>
-                    <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">自律型ローカルフードエコシステムの全国標準化</h4>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
+                <div class="bg-[#2a5241]/90 rounded-2xl p-6 space-y-3 shadow-md border border-white/15 relative">
+                    <span class="text-xs bg-[#DF5F2C] text-white font-bold px-3 py-1 rounded-full uppercase">Phase 3（2027以降）</span>
+                    <h4 class="text-sm sm:text-base font-bold text-white">自律型ローカルフードエコシステムの全国標準化</h4>
+                    <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
                         自治体公式食育DX・地域公共交通物流と連動。日常の買い物を通じた持続可能な地方創生インフラとして全国展開を本格化。
                     </p>
                 </div>
