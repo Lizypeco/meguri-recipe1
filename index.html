@@ -19,8 +19,8 @@
                         brand: {
                             forest: '#2C6B4E',
                             forestLight: '#3D8C68',
-                            terracotta: '#E07A5F',
-                            terracottaLight: '#F29C85',
+                            terracotta: '#FF6F37',
+                            terracottaLight: '#FF8A5B',
                             cream: '#FDFBF7',
                             moss: '#EAECE6',
                             charcoal: '#1F2937',
@@ -55,7 +55,7 @@
             border-radius: 4px;
         }
         .glow-effect {
-            box-shadow: 0 0 15px rgba(224, 122, 95, 0.4);
+            box-shadow: 0 0 15px rgba(255, 111, 55, 0.4);
         }
         .no-scrollbar::-webkit-scrollbar {
             display: none;
@@ -760,7 +760,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">糸島トマトパスタ</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">福岡県糸島市</span>
                                             </div>
                                         </div>
                                         <!-- Card 2 -->
@@ -770,7 +770,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">北海道帯広市</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">北海道帯広市</span>
                                             </div>
                                         </div>
                                         <!-- Card 3 -->
@@ -780,7 +780,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">徳島すだちおにぎり</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">徳島県神山町</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">徳島県神山町</span>
                                             </div>
                                         </div>
                                         <!-- Card 4 -->
@@ -790,7 +790,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">糸島ゆずポン冷しゃぶ</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">福岡県糸島市</span>
                                             </div>
                                         </div>
                                         <!-- Card 5 -->
@@ -1048,7 +1048,7 @@
                                 <!-- Japan Grid Map Container (1:1 from Figma map Container) -->
                                 <div class="bg-[rgba(244,232,216,0.3)] h-[204px] relative rounded-[16px] w-full border border-brand-moss/60 overflow-hidden shadow-inner flex items-center justify-center p-2 select-none" id="japan-map-container">
                                     <!-- Floating Active Prefecture Badge (Top-Left) -->
-                                    <div class="absolute left-3 top-3 bg-[#f85f3b] text-white px-3 py-1 rounded-[10px] text-xs font-bold shadow-sm transition-all duration-300 flex items-center gap-1.5 z-20" id="map-active-badge">
+                                    <div class="absolute left-3 top-3 bg-[#FF6F37] text-white px-3 py-1 rounded-[10px] text-xs font-bold shadow-sm transition-all duration-300 flex items-center gap-1.5 z-20" id="map-active-badge">
                                         <i class="fa-solid fa-location-dot text-[10px]"></i>
                                         <span id="map-badge-text">福岡</span>
                                     </div>
@@ -1056,7 +1056,7 @@
                                     <!-- Tap Hint (Top-Right) -->
                                     <div class="absolute right-3 top-3 text-[10px] text-brand-charcoal/50 font-medium z-20">
                                         <span class="bg-white/80 backdrop-blur-sm px-2 py-0.5 rounded-full border border-brand-moss/40 shadow-xs flex items-center gap-1">
-                                            <i class="fa-solid fa-map-pin text-[9px] text-[#f85f3b]"></i>
+                                            <i class="fa-solid fa-map-pin text-[9px] text-[#FF6F37]"></i>
                                             <span>列島タップ切替</span>
                                         </span>
                                     </div>
@@ -1071,11 +1071,11 @@
                                             <!-- Block 3 (Okinawa) -->
                                             <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-0 mt-[164.99px] w-[15.727px] rounded-[2px]"></div>
                                             <!-- Block 4: 熊本県 (Interactive) -->
-                                            <button id="map-block-熊本県" onclick="selectPrefecture('熊本県')" data-default-color="#0c6a4a" title="熊本県" class="map-grid-item map-block bg-[#0c6a4a] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[18.15px] mt-[135.05px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
+                                            <button id="map-block-熊本県" onclick="selectPrefecture('熊本県')" data-default-color="#0c6a4a" title="熊本県" class="map-grid-item map-block bg-[#0c6a4a] hover:bg-[#FF6F37] cursor-pointer h-[13.377px] ml-[18.15px] mt-[135.05px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
                                             <!-- Block 5 (Kagoshima) -->
                                             <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-0 mt-[149.7px] w-[33.873px] rounded-[2px]"></div>
                                             <!-- Block 6: 福岡県 (Interactive - Active by default) -->
-                                            <button id="map-block-福岡県" onclick="selectPrefecture('福岡県')" data-default-color="#0c6a4a" title="福岡県" class="map-grid-item map-block bg-[#f85f3b] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[18.15px] mt-[120.4px] w-[15.727px] rounded-[2px] shadow-sm ring-2 ring-white scale-110 z-10 focus:outline-none"></button>
+                                            <button id="map-block-福岡県" onclick="selectPrefecture('福岡県')" data-default-color="#0c6a4a" title="福岡県" class="map-grid-item map-block bg-[#FF6F37] hover:bg-[#FF6F37] cursor-pointer h-[13.377px] ml-[18.15px] mt-[120.4px] w-[15.727px] rounded-[2px] shadow-sm ring-2 ring-white scale-110 z-10 focus:outline-none"></button>
                                             <!-- Block 7 (Chugoku - Shimane) -->
                                             <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[75.61px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
                                             <!-- Block 8 (Hyogo North) -->
@@ -1093,9 +1093,9 @@
                                             <!-- Block 14 (Aomori) -->
                                             <div class="map-grid-item bg-[#0c6a4a] h-[13.377px] ml-[198.4px] mt-[45.86px] w-[33.268px] rounded-[2px]"></div>
                                             <!-- Block 15: 北海道 (Interactive) -->
-                                            <button id="map-block-北海道" onclick="selectPrefecture('北海道')" data-default-color="#167e5a" title="北海道" class="map-grid-item map-block bg-[#167e5a] hover:bg-[#f85f3b] cursor-pointer h-[42.043px] ml-[198.4px] mt-0 w-[49.6px] rounded-[3px] focus:outline-none"></button>
+                                            <button id="map-block-北海道" onclick="selectPrefecture('北海道')" data-default-color="#167e5a" title="北海道" class="map-grid-item map-block bg-[#167e5a] hover:bg-[#FF6F37] cursor-pointer h-[42.043px] ml-[198.4px] mt-0 w-[49.6px] rounded-[3px] focus:outline-none"></button>
                                             <!-- Block 16: 高知県 (Interactive) -->
-                                            <button id="map-block-高知県" onclick="selectPrefecture('高知県')" data-default-color="#0c6a4a" title="高知県" class="map-grid-item map-block bg-[#0c6a4a] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[71.38px] mt-[165.62px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
+                                            <button id="map-block-高知県" onclick="selectPrefecture('高知県')" data-default-color="#0c6a4a" title="高知県" class="map-grid-item map-block bg-[#0c6a4a] hover:bg-[#FF6F37] cursor-pointer h-[13.377px] ml-[71.38px] mt-[165.62px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
                                             <!-- Block 17 (Okayama) -->
                                             <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[93.15px] mt-[135.68px] w-[15.727px] rounded-[2px]"></div>
                                             <!-- Block 18 (Osaka) -->
@@ -1109,7 +1109,7 @@
                                             <!-- Block 22 (Tottori) -->
                                             <div class="map-grid-item bg-[#167e5a] h-[13.377px] ml-[93.15px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
                                             <!-- Block 23: 京都府 (Interactive) -->
-                                            <button id="map-block-京都府" onclick="selectPrefecture('京都府')" data-default-color="#117150" title="京都府" class="map-grid-item map-block bg-[#117150] hover:bg-[#f85f3b] cursor-pointer h-[13.377px] ml-[128.23px] mt-[120.4px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
+                                            <button id="map-block-京都府" onclick="selectPrefecture('京都府')" data-default-color="#117150" title="京都府" class="map-grid-item map-block bg-[#117150] hover:bg-[#FF6F37] cursor-pointer h-[13.377px] ml-[128.23px] mt-[120.4px] w-[15.727px] rounded-[2px] focus:outline-none"></button>
                                             <!-- Block 24 (Shiga) -->
                                             <div class="map-grid-item bg-[#117150] h-[13.377px] ml-[145.78px] mt-[120.4px] w-[15.727px] rounded-[2px]"></div>
                                             <!-- Block 25 (Ishikawa) -->
@@ -1203,7 +1203,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">糸島トマトパスタ</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">福岡県糸島市</span>
                                             </div>
                                         </div>
                                         <!-- Card 2 -->
@@ -1213,7 +1213,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">十勝豚の生姜焼き</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">北海道帯広市</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">北海道帯広市</span>
                                             </div>
                                         </div>
                                         <!-- Card 3 -->
@@ -1223,7 +1223,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">徳島すだちおにぎり</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">徳島県神山町</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">徳島県神山町</span>
                                             </div>
                                         </div>
                                         <!-- Card 4 -->
@@ -1233,7 +1233,7 @@
                                             </div>
                                             <div>
                                                 <span class="text-xs font-bold text-brand-charcoal block truncate">糸島ゆずポン冷しゃぶ</span>
-                                                <span class="text-[9px] text-[#f85000] font-bold block">福岡県糸島市</span>
+                                                <span class="text-[9px] text-[#FF6F37] font-bold block">福岡県糸島市</span>
                                             </div>
                                         </div>
                                         <!-- Card 5 -->
@@ -1858,7 +1858,7 @@
             // If the recipe has replacement options available (e.g. diagnosis or any item with replacement array), provide change button
             const hasReplacement = ing.replacement && ing.replacement.length > 0;
             const changeBtn = hasReplacement ? `
-                <button onclick="openIngredientReplace(${idx})" class="bg-[#FFF5F2] border border-[#f85f3b]/30 text-[#f85f3b] hover:bg-[#ffe8e0] px-2.5 py-1 rounded-[10px] text-[11px] font-bold transition flex items-center gap-1 shadow-xs" title="別の食材に変更">
+                <button onclick="openIngredientReplace(${idx})" class="bg-[#FFF5F2] border border-[#FF6F37]/30 text-[#FF6F37] hover:bg-[#ffe8e0] px-2.5 py-1 rounded-[10px] text-[11px] font-bold transition flex items-center gap-1 shadow-xs" title="別の食材に変更">
                     <i class="fa-solid fa-arrows-rotate text-[10px]"></i>
                     <span>変更</span>
                 </button>
@@ -1873,8 +1873,8 @@
                         </div>
                         <span class="block text-xs font-bold text-[#3d3229] truncate">${ing.name}</span>
                         <div class="flex items-center gap-1 text-[11px]">
-                            <i class="fa-solid fa-star text-[#fc7153] text-[9px]"></i>
-                            <span class="text-[#fc7153] font-semibold">${rating}</span>
+                            <i class="fa-solid fa-star text-[#FF6F37] text-[9px]"></i>
+                            <span class="text-[#FF6F37] font-semibold">${rating}</span>
                             <span class="text-[#7d6f5f]">/ ¥${ing.price}</span>
                         </div>
                     </div>
@@ -2171,7 +2171,7 @@
 
         const targetBlock = document.getElementById('map-block-' + prefName);
         if (targetBlock) {
-            targetBlock.style.backgroundColor = '#f85f3b';
+            targetBlock.style.backgroundColor = '#FF6F37';
             targetBlock.classList.add('scale-110', 'ring-2', 'ring-white', 'z-10', 'shadow-md');
         }
 
@@ -2208,8 +2208,8 @@
                     <h5 class="text-[#3d3229] font-bold text-[13px] leading-tight truncate">${item.name}</h5>
                     <p class="text-[#7d6f5f] text-[10px] leading-snug line-clamp-2 mt-0.5">${item.desc}</p>
                     <div class="flex items-center gap-1 mt-1 text-[11px]">
-                        <i class="fa-solid fa-star text-[#fc7153] text-[9px]"></i>
-                        <span class="text-[#fc7153] font-semibold">${item.rating}</span>
+                        <i class="fa-solid fa-star text-[#FF6F37] text-[9px]"></i>
+                        <span class="text-[#FF6F37] font-semibold">${item.rating}</span>
                         <span class="text-[#7d6f5f]">/ ¥${item.price}</span>
                     </div>
                 </div>
@@ -2678,7 +2678,7 @@
                 <span class="text-xs sm:text-sm text-white/70 block">3ヶ月継続率 72.3%</span>
             </div>
             <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-lg hover:border-white/30 transition">
-                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-[#DF5F2C] block">+43.8<span class="text-2xl font-bold">%</span></span>
+                <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-[#FF6F37] block">+43.8<span class="text-2xl font-bold">%</span></span>
                 <span class="text-sm font-bold text-white block">寄付転換率の向上</span>
                 <span class="text-xs sm:text-sm text-white/70 block">年末集中から通年利用へ変容</span>
             </div>
@@ -2707,11 +2707,11 @@
 
                 <div class="bg-[#2a5241]/80 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 space-y-4 shadow-lg text-white">
                     <div class="flex items-center space-x-3">
-                        <span class="w-10 h-10 rounded-2xl bg-[#DF5F2C]/20 text-[#DF5F2C] flex items-center justify-center text-base flex-shrink-0">
+                        <span class="w-10 h-10 rounded-2xl bg-[#FF6F37]/20 text-[#FF6F37] flex items-center justify-center text-base flex-shrink-0">
                             <i class="fa-solid fa-seedling"></i>
                         </span>
                         <div>
-                            <span class="text-xs sm:text-sm font-bold text-[#DF5F2C] block">産直供給パートナー</span>
+                            <span class="text-xs sm:text-sm font-bold text-[#FF6F37] block">産直供給パートナー</span>
                             <h4 class="text-sm sm:text-base font-bold text-white">北海道十勝 JA産直ネットワーク</h4>
                         </div>
                     </div>
@@ -2752,7 +2752,7 @@
 
                 <!-- Phase 3 -->
                 <div class="bg-[#2a5241]/90 rounded-2xl p-6 space-y-3 shadow-md border border-white/15 relative">
-                    <span class="text-xs bg-[#DF5F2C] text-white font-bold px-3 py-1 rounded-full uppercase">Phase 3（2027以降）</span>
+                    <span class="text-xs bg-[#FF6F37] text-white font-bold px-3 py-1 rounded-full uppercase">Phase 3（2027以降）</span>
                     <h4 class="text-sm sm:text-base font-bold text-white">自律型ローカルフードエコシステムの全国標準化</h4>
                     <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
                         自治体公式食育DX・地域公共交通物流と連動。日常の買い物を通じた持続可能な地方創生インフラとして全国展開を本格化。
