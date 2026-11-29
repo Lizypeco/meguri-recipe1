@@ -178,7 +178,7 @@
         </nav>
 
         <div class="flex items-center space-x-4">
-            <a href="#demo" class="bg-brand-forest hover:bg-brand-forestLight text-white px-5 py-2.5 rounded-full text-xs font-bold tracking-wider shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
+            <a href="#demo" onclick="scrollToDemo(event)" class="bg-brand-forest hover:bg-brand-forestLight text-white px-5 py-2.5 rounded-full text-xs font-bold tracking-wider shadow-sm transition-all duration-300 transform hover:-translate-y-0.5">
                 <i class="fa-solid fa-mobile-screen-button mr-2"></i>実機シミュレーター
             </a>
         </div>
@@ -210,7 +210,7 @@
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                <a href="#demo" class="w-full sm:w-auto bg-brand-terracotta hover:bg-brand-terracottaLight text-white px-8 py-4 rounded-full text-sm font-bold tracking-widest shadow-md transition-all duration-300 text-center">
+                <a href="#demo" onclick="scrollToDemo(event)" class="w-full sm:w-auto bg-brand-terracotta hover:bg-brand-terracottaLight text-white px-8 py-4 rounded-full text-sm font-bold tracking-widest shadow-md transition-all duration-300 text-center">
                     <i class="fa-solid fa-circle-play mr-2"></i>今すぐ実機プロトタイプを試す
                 </a>
                 <a href="#issues" class="w-full sm:w-auto border border-brand-forest/30 hover:border-brand-forest text-brand-forest px-8 py-4 rounded-full text-sm font-bold tracking-widest transition-all duration-300 text-center">
@@ -255,7 +255,7 @@
                             </div>
                         </div>
                         <div class="space-y-2 mb-4">
-                            <a href="#demo" class="block w-full bg-brand-forest text-white py-2.5 rounded-xl text-xs font-bold shadow-md hover:bg-brand-forestLight transition">
+                            <a href="#demo" onclick="scrollToDemo(event)" class="block w-full bg-brand-forest text-white py-2.5 rounded-xl text-xs font-bold shadow-md hover:bg-brand-forestLight transition">
                                 シミュレーターを起動
                             </a>
                             <p class="text-[10px] text-brand-charcoal/40">※ 下部スクロールで実際の画面遷移が試せます</p>
@@ -272,11 +272,11 @@
     <div class="max-w-7xl mx-auto space-y-20">
         <!-- Screen 1: Section Header & Core Problem Cards (100% fits in viewport) -->
         <div class="min-h-[calc(100vh-110px)] flex flex-col justify-center space-y-10">
-            <div class="text-center space-y-4 max-w-5xl mx-auto">
+            <div class="text-center space-y-6 max-w-5xl mx-auto">
                 <span class="text-brand-terracotta text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-terracotta/10 px-4 py-1.5 rounded-full inline-block">
                     Problem Statement
                 </span>
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-charcoal leading-tight">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-charcoal leading-tight mt-3 sm:mt-4">
                     <span class="inline-block whitespace-nowrap">なぜ、日常の食卓と</span><span class="inline-block whitespace-nowrap">地方食材は分断されているのか</span>
                 </h2>
                 <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed max-w-4xl mx-auto">
@@ -344,15 +344,15 @@
 
         <!-- Screen 2: Research Evidence & Target Personas (Second slide/page) -->
         <div class="min-h-[calc(100vh-110px)] flex flex-col justify-center space-y-10 pt-16 border-t border-brand-moss/60">
-            <div class="text-center space-y-3 max-w-4xl mx-auto">
+            <div class="text-center space-y-6 max-w-4xl mx-auto">
                 <span class="text-xs sm:text-sm font-bold text-brand-forest uppercase tracking-widest bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
                     Research & Target Personas
                 </span>
-                <h3 class="text-2xl sm:text-3xl font-black text-brand-charcoal">
+                <h3 class="text-2xl sm:text-3xl font-black text-brand-charcoal mt-3 sm:mt-4">
                     生活者の実態調査データと、寄り添う2大ターゲット層
                 </h3>
-                <p class="text-sm sm:text-base text-brand-charcoal/70 max-w-3xl mx-auto">
-                    意識と購買行動のギャップを調査エビデンスから可視化し、明確な2つのユーザーペルソナを設定しました。
+                <p class="text-sm sm:text-base text-brand-charcoal/70 max-w-4xl mx-auto">
+                    <span class="inline-block">意識と購買行動のギャップを調査エビデンスから可視化し、</span><span class="inline-block">明確な2つのユーザーペルソナを設定しました。</span>
                 </p>
             </div>
 
@@ -433,12 +433,12 @@
 <section id="concept" class="py-16 lg:py-24 px-4 lg:px-8 bg-brand-cream border-t border-b border-brand-moss/40 scroll-mt-20">
     <div class="max-w-7xl mx-auto min-h-[calc(100vh-110px)] flex flex-col justify-center space-y-12 lg:space-y-16">
         <!-- Section Header -->
-        <div class="text-center space-y-4 max-w-5xl mx-auto">
+        <div class="text-center space-y-6 max-w-5xl mx-auto">
             <span class="text-brand-forest text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
                 Core Concept
             </span>
             <div class="overflow-x-auto sm:overflow-visible">
-                <h2 class="text-xl sm:text-3xl md:text-4xl font-black text-brand-charcoal tracking-tight" style="white-space: nowrap;">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-black text-brand-charcoal tracking-tight mt-3 sm:mt-4" style="white-space: nowrap;">
                     レシピ駆動型の「献立パック」ショッピング
                 </h2>
             </div>
@@ -516,11 +516,11 @@
 <section id="features" class="py-16 lg:py-24 px-4 lg:px-8 bg-brand-clay/30 border-b border-brand-moss/50 scroll-mt-20">
     <div class="max-w-7xl mx-auto min-h-[calc(100vh-110px)] flex flex-col justify-center space-y-12 lg:space-y-16">
         <!-- Section Header -->
-        <div class="text-center space-y-4 max-w-5xl mx-auto">
+        <div class="text-center space-y-6 max-w-5xl mx-auto">
             <span class="text-brand-terracotta text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-terracotta/10 px-4 py-1.5 rounded-full inline-block">
                 Unique UI/UX Design
             </span>
-            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">
+            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal mt-3 sm:mt-4">
                 行動を後押しする、3つの独自体験設計
             </h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed max-w-5xl mx-auto">
@@ -616,16 +616,20 @@
 
 <section id="simulator" class="py-20 lg:py-28 px-4 lg:px-8 scroll-mt-20">
     <div class="max-w-7xl mx-auto">
-        <div class="text-center space-y-4 max-w-5xl mx-auto mb-16">
-            <span class="text-brand-forest text-sm font-bold tracking-widest uppercase">INTERACTIVE PROTOTYPE</span>
-            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">プロダクト実機検証コンソール</h2>
+        <div class="text-center space-y-6 max-w-5xl mx-auto mb-12 sm:mb-16">
+            <span class="text-brand-forest text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
+                Interactive Prototype
+            </span>
+            <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal mt-3 sm:mt-4">
+                プロダクト実機検証コンソール
+            </h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed max-w-4xl mx-auto">
                 <span class="inline-block">主要画面のUI遷移とコア機能を、実機モックアップ上で直接体験いただけます。</span><br class="hidden sm:inline"><span class="inline-block">下部ナビゲーションや各ボタンをタップしてお試しください。</span>
             </p>
         </div>
 
-        <div id="demo" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start bg-brand-clay/30 rounded-[48px] p-6 lg:p-12 border border-brand-moss/50 scroll-mt-24">
-            <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
+        <div id="demo" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 lg:items-center bg-brand-clay/30 rounded-[48px] p-6 lg:py-8 lg:px-10 border border-brand-moss/50 scroll-mt-20">
+            <div class="lg:col-span-5 space-y-6 flex flex-col justify-center">
                 <div class="p-6 bg-brand-cream border border-brand-moss rounded-3xl space-y-4">
                     <h3 class="text-lg font-bold text-brand-charcoal flex items-center gap-2">
                         <i class="fa-solid fa-circle-info text-brand-forest"></i>
@@ -666,7 +670,7 @@
                 </div>
             </div>
 
-            <div class="lg:col-span-7 flex justify-center items-center overflow-visible lg:sticky lg:top-20 lg:h-[calc(100vh-140px)]" id="simulator-phone-wrapper">
+            <div class="lg:col-span-7 flex justify-center items-center overflow-visible" id="simulator-phone-wrapper">
                 <div id="simulator-phone" class="relative bg-neutral-900 rounded-[50px] p-3.5 shadow-2xl border-[6px] border-neutral-800 flex-shrink-0 transition-all duration-200">
                     <div class="absolute top-6 left-1/2 transform -translate-x-1/2 w-36 h-6 bg-neutral-900 rounded-full z-30 flex items-center justify-center">
                         <div class="w-3 h-3 rounded-full bg-neutral-800 mr-5"></div>
@@ -2568,8 +2572,8 @@
         const vw = window.innerWidth;
 
         // Leave sufficient room for header and margins
-        let targetMaxHeight = vh - 130;
-        if (targetMaxHeight < 420) targetMaxHeight = 420;
+        let targetMaxHeight = vh - 110;
+        if (targetMaxHeight < 360) targetMaxHeight = 360;
 
         let availableWidth = vw - 32;
         if (vw >= 1024) {
@@ -2582,9 +2586,9 @@
         let scaleW = availableWidth / basePhoneWidth;
         let scale = Math.min(scaleH, scaleW);
 
-        // Clamp between 0.45 and 1.0
+        // Clamp between 0.40 and 1.0
         if (scale > 1.0) scale = 1.0;
-        if (scale < 0.45) scale = 0.45;
+        if (scale < 0.40) scale = 0.40;
 
         simulatorEl.style.transform = `scale(${scale})`;
         simulatorEl.style.transformOrigin = 'center center';
@@ -2597,69 +2601,64 @@
         wrapperEl.style.alignItems = 'center';
     }
 
+    function scrollToDemo(e) {
+        if (e && e.preventDefault) e.preventDefault();
+        
+        adjustSimulatorScale();
+        
+        const phone = document.getElementById('simulator-phone') || document.getElementById('demo');
+        if (!phone) return;
+        
+        const header = document.querySelector('header');
+        const headerHeight = header ? header.offsetHeight : 64;
+        const vh = window.innerHeight;
+        
+        const rect = phone.getBoundingClientRect();
+        const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+        const phoneAbsoluteTop = currentScroll + rect.top;
+        const phoneHeight = rect.height;
+        
+        const availableSpace = vh - headerHeight;
+        const verticalMargin = Math.max(10, (availableSpace - phoneHeight) / 2);
+        const targetScroll = Math.max(0, phoneAbsoluteTop - headerHeight - verticalMargin);
+        
+        window.scrollTo({
+            top: Math.round(targetScroll),
+            behavior: 'smooth'
+        });
+        
+        if (window.history && window.history.pushState) {
+            history.pushState(null, null, '#demo');
+        }
+    }
+
     window.onload = function() {
         switchScreen('screen-home');
         initDraggableTrays();
         adjustSimulatorScale();
+        if (window.location.hash === '#demo') {
+            setTimeout(scrollToDemo, 200);
+        }
     }
     window.addEventListener('resize', adjustSimulatorScale);
+    window.addEventListener('hashchange', function() {
+        if (window.location.hash === '#demo') {
+            scrollToDemo();
+        }
+    });
 </script>
 
 <!-- SECTION 5: 活用事例と未来展望 (Case Studies & Future Vision) -->
 <section id="cases" class="py-20 lg:py-28 px-4 lg:px-8 text-white relative overflow-hidden border-t border-white/10 scroll-mt-20" style="background-color: #214E3A; background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.2px, transparent 1.2px); background-size: 24px 24px;">
     <span id="adoption" class="sr-only"></span>
     
-    <div class="max-w-7xl mx-auto space-y-20">
-        <!-- Project Specification & Brand Banner (Reference Texture) -->
-        <div class="bg-black/20 border border-white/15 rounded-3xl p-6 sm:p-10 backdrop-blur-md shadow-xl">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <!-- Left: Title, Tagline, Feature Tags -->
-                <div class="lg:col-span-7 space-y-4">
-                    <div class="flex items-center gap-3">
-                        <h3 class="text-3xl sm:text-4xl font-black text-white tracking-tight">めぐりレシピ</h3>
-                        <span class="bg-[#DF5F2C] text-white text-xs font-bold px-3.5 py-1 rounded-full tracking-wider shadow-xs">Meguri-Recipe</span>
-                    </div>
-                    <p class="text-white/85 text-sm sm:text-base leading-relaxed">
-                        「日本の『旬のめぐり』を食卓に。迷わない献立から始まる、新しい地方食材との出会い。」
-                    </p>
-                    <div class="flex flex-wrap gap-2.5 pt-2">
-                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">メニュー駆動型</span>
-                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">無感ふるさと納税</span>
-                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">AI診断×Gacha</span>
-                        <span class="bg-white/10 hover:bg-white/15 text-white/90 border border-white/20 px-3.5 py-1.5 rounded-xl text-xs font-medium transition">地方創生UX</span>
-                    </div>
-                </div>
-
-                <!-- Right: Specification Matrix Card -->
-                <div class="lg:col-span-5 bg-[#2a5241]/90 border border-white/20 rounded-2xl p-6 sm:p-7 shadow-lg backdrop-blur-sm">
-                    <div class="grid grid-cols-2 gap-y-5 gap-x-6">
-                        <div class="space-y-1">
-                            <span class="block text-white/60 text-xs font-medium">主要プラットフォーム</span>
-                            <span class="text-white font-bold text-sm block">iOS / Android アプリ</span>
-                        </div>
-                        <div class="space-y-1">
-                            <span class="block text-white/60 text-xs font-medium">ターゲット層</span>
-                            <span class="text-white font-bold text-sm block">都市部自炊派 / 納税対象者</span>
-                        </div>
-                        <div class="space-y-1">
-                            <span class="block text-white/60 text-xs font-medium">担当領域</span>
-                            <span class="text-white font-bold text-sm block leading-snug">UXリサーチ, 戦略策定, UIデザイン</span>
-                        </div>
-                        <div class="space-y-1">
-                            <span class="block text-white/60 text-xs font-medium">提供コアバリュー</span>
-                            <span class="text-white font-bold text-sm block leading-snug">思考コストゼロの地方食体験</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+    <div class="max-w-7xl mx-auto space-y-16">
         <!-- Section Header -->
-        <div class="text-center space-y-4 max-w-5xl mx-auto">
+        <div class="text-center space-y-6 max-w-5xl mx-auto">
             <span class="text-white/90 text-xs sm:text-sm font-bold tracking-widest uppercase bg-white/10 border border-white/20 px-4 py-1.5 rounded-full inline-block">
                 Case Studies & Application
             </span>
-            <h2 class="text-3xl lg:text-5xl font-black text-white leading-tight">
+            <h2 class="text-3xl lg:text-5xl font-black text-white leading-tight mt-3 sm:mt-4">
                 数字で見る活用事例と、<br class="hidden sm:inline">これからの広がり
             </h2>
             <p class="text-sm sm:text-base text-white/80 leading-relaxed max-w-4xl mx-auto">
@@ -2790,7 +2789,7 @@
             <a href="#concept" class="hover:text-white transition">サービス概要</a>
             <a href="#features" class="hover:text-white transition">UI/UXの特徴</a>
             <a href="#cases" class="hover:text-white transition">活用事例</a>
-            <a href="#demo" class="hover:text-brand-terracotta font-bold transition">実機シミュレーター</a>
+            <a href="#demo" onclick="scrollToDemo(event)" class="hover:text-brand-terracotta font-bold transition">実機シミュレーター</a>
         </div>
     </div>
 </footer>
