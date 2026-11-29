@@ -268,193 +268,113 @@
 </section>
 
 <!-- SECTION 1: 解決する課題 (Problem Statement & Research) -->
-<section id="issues" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/20 border-t border-brand-moss/40">
+<section id="issues" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-clay/30 border-t border-brand-moss/50">
     <div class="max-w-7xl mx-auto space-y-16">
         <!-- Section Header -->
         <div class="text-center space-y-4 max-w-3xl mx-auto">
             <span class="text-brand-terracotta text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-terracotta/10 px-4 py-1.5 rounded-full inline-block">
-                Problem Statement & Research
+                Problem Statement
             </span>
             <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal leading-tight">
-                食卓が抱える2大ペインと、購入を躊躇させる「認知的摩擦」
+                なぜ、日常の食卓と地方食材は分断されているのか
             </h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
-                生活者の「地方の食文化を体験し、地域貢献（エシカル消費）をしたい」という高い意向に反し、なぜ実際の購買は定番食材に終始し、ふるさと納税は年末に偏るのか。調査データと心理的障壁から、本質的な課題を導出します。
+                直売所などのリアルな「地産地消」から産直通販の「全国展開」まで。高い関心がありながら、実際の購買とふるさと納税の現場には2つの大きな認知的摩擦が存在しています。
             </p>
         </div>
 
-        <!-- Part 1: 地産食材とアプリの定義 (Slide 1 Top) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="bg-white border-2 border-brand-forest/20 rounded-3xl p-6 sm:p-8 shadow-xs space-y-3 relative overflow-hidden group hover:border-brand-forest/40 transition">
-                <div class="flex items-center space-x-3">
-                    <span class="w-8 h-8 rounded-xl bg-brand-forest/10 text-brand-forest font-black flex items-center justify-center text-sm">A</span>
-                    <h3 class="text-lg font-black text-brand-charcoal">地産食材の定義と展開</h3>
-                </div>
-                <p class="text-xs sm:text-sm text-brand-charcoal/80 leading-relaxed">
-                    直売所などを活用したリアルな「地産地消」から、産直通販サイトを通じた「全国販売」まで柔軟に対応。現地まで足を運ばなくても、その土地ならではの新鮮な食材をいつでも手軽に楽しめる仕組みをお届けします。
-                </p>
-            </div>
+        <!-- 2 Core Pain Points Grid (Web Native Card Style) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+            <!-- PAIN POINT 01 -->
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between space-y-8">
+                <div class="space-y-6">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-terracotta/10 flex items-center justify-center text-brand-terracotta text-xl">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <span class="text-xs text-brand-terracotta font-bold tracking-wider uppercase block">Pain Point 01</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-brand-charcoal">
+                            未知の食材に対する「選択マヒ」と調理の壁
+                        </h3>
+                    </div>
 
-            <div class="bg-white border-2 border-brand-terracotta/20 rounded-3xl p-6 sm:p-8 shadow-xs space-y-3 relative overflow-hidden group hover:border-brand-terracotta/40 transition">
-                <div class="flex items-center space-x-3">
-                    <span class="w-8 h-8 rounded-xl bg-brand-terracotta/10 text-brand-terracotta font-black flex items-center justify-center text-sm">B</span>
-                    <h3 class="text-lg font-black text-brand-charcoal">アプリが果たす役割</h3>
-                </div>
-                <p class="text-xs sm:text-sm text-brand-charcoal/80 leading-relaxed">
-                    ネット通販をサービスの核とし、ネットでの食材選びのプロセスをシンプルに最適化。ユーザーが受け取る情報量をあえて最小限に抑えることで、目移りや「選べない迷い」を無くし、直感的なお買い物をサポートします。
-                </p>
-            </div>
-        </div>
+                    <p class="text-sm text-brand-charcoal/75 leading-relaxed">
+                        「地方の食文化を楽しみたい」という意向は高い一方、実際の購買は定番食材に留まる硬直化（認知の慣性）がみられます。リアルでもECでも「扱い方や味付けがわからない」「失敗したくない」という心理的不安が働き、選択肢の多さがかえって購入を躊躇させるボトルネックとなっています。
+                    </p>
 
-        <!-- Part 2: リサーチ・背景調査 (Slide 1 Green Window Card) -->
-        <div class="rounded-3xl border border-brand-forest/30 shadow-lg overflow-hidden bg-white">
-            <div class="bg-[#166948] text-white px-6 py-4 flex items-center justify-between">
-                <div class="flex items-center space-x-2">
-                    <span class="w-3 h-3 rounded-full bg-[#FF5F56] inline-block"></span>
-                    <span class="w-3 h-3 rounded-full bg-[#FFBD2E] inline-block"></span>
-                    <span class="w-3 h-3 rounded-full bg-[#27C93F] inline-block"></span>
-                </div>
-                <span class="text-xs font-bold tracking-widest uppercase">リサーチ：生活者の購買行動と制度利用の実態調査</span>
-                <span class="text-xs text-white/60 hidden sm:inline"><i class="fa-solid fa-chart-pie mr-1"></i>Field Insights</span>
-            </div>
-
-            <div class="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 bg-white">
-                <!-- Research Column 1 -->
-                <div class="space-y-4 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-brand-moss/50 pb-8 lg:pb-0 lg:pr-8">
-                    <div class="space-y-3">
-                        <div class="inline-block px-3 py-1 bg-brand-forest/10 text-brand-forest text-[11px] font-bold rounded-full">
-                            調査テーマ 01
+                    <div class="bg-white/80 border border-brand-moss/80 rounded-2xl p-4 space-y-2 text-xs">
+                        <div class="font-bold text-brand-charcoal flex items-center gap-1.5">
+                            <i class="fa-solid fa-user-check text-brand-terracotta"></i>
+                            <span>ターゲット：こだわり自炊派の「献立マンネリ」層</span>
                         </div>
-                        <h4 class="text-base sm:text-lg font-black text-brand-charcoal">
-                            地域特有の「食習慣・味覚の偏り」と認知の慣性
-                        </h4>
-                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                            意識調査では、生活者の多くが「地方の食文化を体験し、地域貢献（エシカル消費）をしたい」という高い意向を持つ一方で、実際の購買データでは「自身が見慣れた定番食材」の消費に終始する硬直化（認知の慣性）がみられる。
-                        </p>
-                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                            これは、「その地域特有の味付けや、正しい調理方法が分からない」という失敗への恐怖が心理的障壁となっているためである。日常の食習慣を壊してまで未知の食材に挑戦するための<strong>「調理ナビゲーション」の不足</strong>が、購入を躊躇させる根本的な要因である。
+                        <p class="text-brand-charcoal/70 leading-relaxed">
+                            日常的に料理はするがレパートリー固定化に悩み、旬の食材に興味はあるものの扱い方が分からず購入を踏みとどまる層。
                         </p>
                     </div>
-                    <div class="pt-4 space-y-1.5 border-t border-brand-moss/30 text-[10px] text-brand-charcoal/60">
-                        <span class="font-bold text-brand-charcoal/80 block">【出典・エビデンス】</span>
-                        <a href="https://www.oisixradaichi.co.jp/news/posts/260601marusouda/" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
+
+                    <div class="pt-2 text-xs text-brand-charcoal/60 space-y-1">
+                        <span class="font-bold text-brand-charcoal/80 block">【背景調査・エビデンス】</span>
+                        <a href="https://www.oisixradaichi.co.jp/news/posts/260601marusouda/" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline">
                             <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Oisix「低・未利用魚」に関する意識調査（オイシックス・ラ・大地）
                         </a>
-                        <a href="https://www.yomiko.co.jp/special/5153/" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
-                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>地域ごとに〝おうち料理”の特徴を分析「47都道府県おうち料理調査」（読売広告社）
+                        <a href="https://www.yomiko.co.jp/special/5153/" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>「47都道府県おうち料理調査」（読売広告社）
                         </a>
                     </div>
                 </div>
 
-                <!-- Research Column 2 -->
-                <div class="space-y-4 flex flex-col justify-between">
-                    <div class="space-y-3">
-                        <div class="inline-block px-3 py-1 bg-brand-terracotta/10 text-brand-terracotta text-[11px] font-bold rounded-full">
-                            調査テーマ 02
-                        </div>
-                        <h4 class="text-base sm:text-lg font-black text-brand-charcoal">
-                            ふるさと納税における「年末の駆け込み利用」と認知的摩擦
-                        </h4>
-                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                            多くの給与所得者の控除額が確定する時期に起因し、ふるさと納税は12月の年末に寄付が爆発的に集中する「駆け込み利用」の傾向が極めて顕著である。
-                        </p>
-                        <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                            しかし現在、多くのユーザーが「自身の寄付上限額の分かりにくさ」「行政手続きや申請の煩雑さ」「サイトの乱立や返礼品の選択肢の過多」に不満や不便さを感じている。これらの要因が年末の限られた時間の中で大きな認知負荷となり、<strong>制度利用を躊躇させる最大のボトルネック</strong>を生み出している。
-                        </p>
-                    </div>
-                    <div class="pt-4 space-y-1.5 border-t border-brand-moss/30 text-[10px] text-brand-charcoal/60">
-                        <span class="font-bold text-brand-charcoal/80 block">【出典・エビデンス】</span>
-                        <a href="https://www.rieti.go.jp/jp/columns/a01_0785.html" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
-                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>速報！2024年度ふるさと納税の最新動向～ふるさと納税実態調査より～（RIETI）
-                        </a>
-                        <a href="https://www.rieti.go.jp/jp/papers/contribution/konishi-yoko/05.html" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline truncate">
-                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>ふるさと納税1万人調査！利用者の本音と最新トレンド ～ふるさと納税実態調査③～（RIETI）
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Part 3: 課題の深掘りと本質的課題 (Slide 2 Middle) -->
-        <div class="space-y-6">
-            <h3 class="text-center text-xl sm:text-2xl font-black text-brand-charcoal">
-                日常の買い物と制度利用における「ボトルネックの構造化」
-            </h3>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Bottleneck A -->
-                <div class="bg-brand-cream border border-brand-moss rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xs">
-                    <div class="space-y-4">
-                        <span class="text-xs font-black text-brand-terracotta uppercase tracking-wider block">Issue a</span>
-                        <h4 class="text-lg font-bold text-brand-charcoal">未知の食材における「選択マヒ」</h4>
-                        <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal/70">
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
-                                <span>リアル店舗では「扱い方がわからない」と購入を諦め、ECでは実物が見えない不安からさらに手が出せない。</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
-                                <span>従来のECは「自分で検索して選ぶ」ことが前提のため、選択肢が多すぎて情報過多に陥っている。</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-brand-moss bg-brand-moss/30 -mx-6 -mb-6 p-6 rounded-b-3xl">
-                        <span class="text-[11px] font-black text-brand-terracotta uppercase tracking-wide block mb-1">本質的な課題</span>
-                        <p class="text-xs sm:text-sm font-bold text-brand-charcoal">
-                            知識のないユーザーにとって、「自由度の高さ」が逆に購入の心理的障壁になっている。
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Bottleneck B -->
-                <div class="bg-brand-cream border border-brand-moss rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xs">
-                    <div class="space-y-4">
-                        <span class="text-xs font-black text-brand-forest uppercase tracking-wider block">Issue b</span>
-                        <h4 class="text-lg font-bold text-brand-charcoal">ふるさと納税と「日常」の断絶</h4>
-                        <ul class="space-y-2 text-xs sm:text-sm text-brand-charcoal/70">
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
-                                <span>制度自体をよく知らない、興味があっても「どこで、何を買えばいいか」迷ううちに離脱している。</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-xmark text-brand-terracotta mt-1 flex-shrink-0"></i>
-                                <span>従来のサービスは「返礼品カタログ」から選ぶ年1〜2回の「年末限定キャンペーン」になっており、日々の料理に溶け込んでいない。</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-brand-moss bg-brand-moss/30 -mx-6 -mb-6 p-6 rounded-b-3xl">
-                        <span class="text-[11px] font-black text-brand-forest uppercase tracking-wide block mb-1">本質的な課題</span>
-                        <p class="text-xs sm:text-sm font-bold text-brand-charcoal">
-                            「おトクな制度」と「今晩の献立」が結びついていないため、大きな機会損失が起きている。
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Part 4: ターゲットユーザーの定義 (Slide 2 Left) -->
-        <div class="space-y-6">
-            <div class="text-center space-y-2">
-                <span class="text-xs font-bold text-brand-forest uppercase tracking-widest">Target Audience</span>
-                <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal">課題を抱える2つのターゲット層</h3>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 space-y-3 shadow-xs">
-                    <div class="flex items-center space-x-3">
-                        <span class="w-9 h-9 rounded-2xl bg-brand-forest/10 text-brand-forest text-lg flex items-center justify-center">🍳</span>
-                        <h4 class="text-base sm:text-lg font-bold text-brand-charcoal">A. こだわり自炊派の「献立マンネリ」層</h4>
-                    </div>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        日常的に料理はするが、レパートリーの固定化に悩む人。地方の旬な食材に興味はあるが、「扱い方や味がわからない」と購入を躊躇している。
+                <div class="pt-6 border-t border-brand-moss/60 space-y-2">
+                    <span class="text-xs text-brand-forest font-bold block">【めぐりレシピのUXアプローチ】</span>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/80 leading-relaxed">
+                        <strong>レシピ駆動型の一括提案：</strong> 食材から選ばせるのではなく、1食分の献立として逆算投入。見慣れない伝統野菜もレシピの一部として自然に認知させ、定番食材への代替置換も可能にすることで心理的安全性を担保します。
                     </p>
                 </div>
+            </div>
 
-                <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 space-y-3 shadow-xs">
-                    <div class="flex items-center space-x-3">
-                        <span class="w-9 h-9 rounded-2xl bg-brand-terracotta/10 text-brand-terracotta text-lg flex items-center justify-center">🎁</span>
-                        <h4 class="text-base sm:text-lg font-bold text-brand-charcoal">B. ふるさと納税の「機会損失」層</h4>
+            <!-- PAIN POINT 02 -->
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between space-y-8">
+                <div class="space-y-6">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
+                        <i class="fa-solid fa-calendar-xmark"></i>
                     </div>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        制度対象者で関心もあるが、膨大な返礼品を前に「選ぶのが面倒」「調べる時間がない」と諦めてしまっているライトユーザー。
+                    
+                    <div class="space-y-2">
+                        <span class="text-xs text-brand-forest font-bold tracking-wider uppercase block">Pain Point 02</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-brand-charcoal">
+                            ふるさと納税における「日常との断絶」と年末集中
+                        </h3>
+                    </div>
+
+                    <p class="text-sm text-brand-charcoal/75 leading-relaxed">
+                        12月に寄付が爆発的に集中する「年末の駆け込み利用」が顕著な一方、多くのユーザーが「控除上限額の分かりにくさ」「膨大な返礼品カタログからの選択疲労」「申請の煩雑さ」に不満を感じています。「おトクな制度」と「日々の夕食」が結びついていないことが大きな機会損失を生んでいます。
+                    </p>
+
+                    <div class="bg-white/80 border border-brand-moss/80 rounded-2xl p-4 space-y-2 text-xs">
+                        <div class="font-bold text-brand-charcoal flex items-center gap-1.5">
+                            <i class="fa-solid fa-user-check text-brand-forest"></i>
+                            <span>ターゲット：ふるさと納税の「機会損失」層</span>
+                        </div>
+                        <p class="text-brand-charcoal/70 leading-relaxed">
+                            制度対象者で関心もあるが、膨大な返礼品を前に「選ぶのが面倒」「調べる時間がない」と諦めてしまっているライトユーザー層。
+                        </p>
+                    </div>
+
+                    <div class="pt-2 text-xs text-brand-charcoal/60 space-y-1">
+                        <span class="font-bold text-brand-charcoal/80 block">【背景調査・エビデンス】</span>
+                        <a href="https://www.rieti.go.jp/jp/columns/a01_0785.html" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>2024年度ふるさと納税の最新動向（RIETI実態調査）
+                        </a>
+                        <a href="https://www.rieti.go.jp/jp/papers/contribution/konishi-yoko/05.html" target="_blank" rel="noopener noreferrer" class="block hover:text-brand-forest hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>ふるさと納税1万人調査 本音と最新トレンド（RIETI）
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pt-6 border-t border-brand-moss/60 space-y-2">
+                    <span class="text-xs text-brand-forest font-bold block">【めぐりレシピのUXアプローチ】</span>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/80 leading-relaxed">
+                        <strong>決済直前のスライド介入（Nudge）：</strong> わざわざ専用サイトで返礼品を探す必要はありません。カートに入れた日常の食材を、決済直前にワンタップで「ふるさと納税バージョン」へ置換可能に。日々の自炊動線の中で無意識に制度を活用できます。
                     </p>
                 </div>
             </div>
@@ -466,74 +386,79 @@
 <section id="concept" class="py-20 lg:py-28 px-4 lg:px-8 bg-brand-cream border-t border-b border-brand-moss/40">
     <div class="max-w-7xl mx-auto space-y-16">
         <!-- Section Header -->
-        <div class="text-center space-y-4 max-w-3xl mx-auto">
+        <div class="text-center space-y-4 max-w-4xl mx-auto">
             <span class="text-brand-forest text-xs sm:text-sm font-bold tracking-widest uppercase bg-brand-forest/10 px-4 py-1.5 rounded-full inline-block">
                 Core Concept
             </span>
-            <h2 class="text-3xl lg:text-5xl font-black text-brand-charcoal leading-tight">
-                レシピ駆動型の「献立パック」ショッピング
-            </h2>
-            <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
-                AIチャット診断やレシピガチャを通じて、地方の旬の食材を取り入れた「レシピ」を自動生成。商品は店舗別ではなく、1食分のレシピに必要な食材がグループ（パック）化されてカートへ。ユーザーは「何を作るか」「何を買うか」の思考コストから完全に解放されます。
+            <div class="overflow-x-auto sm:overflow-visible">
+                <h2 class="text-xl sm:text-3xl md:text-4xl font-black text-brand-charcoal tracking-tight" style="white-space: nowrap;">
+                    レシピ駆動型の「献立パック」ショッピング
+                </h2>
+            </div>
+            <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+                「何を作るか（レシピ）」から逆算し、1食分に必要な食材をまるごとパッケージ化。献立の決定から食材選びまでの思考コストをゼロにします。
             </p>
         </div>
 
-        <!-- 3 Core Pillars (Slide 2 Bottom) -->
+        <!-- 3 Core Pillars -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <!-- Pillar 1 -->
-            <div class="bg-white border-2 border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-5 shadow-xs transition duration-300 flex flex-col justify-between">
+            <div class="bg-white border border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-6 shadow-xs transition duration-300 flex flex-col justify-between">
                 <div class="space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-[#EAF4EF] text-brand-forest text-2xl flex items-center justify-center">
-                        <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+                    <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
+                        <i class="fa-solid fa-basket-shopping"></i>
                     </div>
-                    <span class="text-xs font-black text-brand-forest uppercase tracking-wider block">アプローチ 01</span>
-                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
-                        レシピから逆算する、<br>迷わない食材一括投入
-                    </h3>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        従来の「店舗別・食材単位」のEC構造を覆し、「レシピ（献立）」を起点とした構造化カートを設計。1食分のメニューに必要な肉・野菜・調味料が自動的にグループ化（パック化）されてカートへ投入されるため、ユーザーは「何を作るか」「何を買うか」の選択麻痺や、カート内を整理する思考コストから完全に解放される。
+                    <div class="space-y-1">
+                        <span class="text-xs font-bold text-brand-forest tracking-wider uppercase block">Approach 01</span>
+                        <h3 class="text-lg font-bold text-brand-charcoal">レシピ逆算の一括投入</h3>
+                    </div>
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        従来の店舗別・単品ECと異なり、1食分の献立に必要な肉・野菜・調味料が自動的にパック化されてカートへ投入。食材選びの迷いや整理の思考コストをなくします。
                     </p>
                 </div>
-                <div class="pt-4 border-t border-brand-moss/40 text-[11px] font-bold text-brand-forest">
-                    ✓ 思考コスト・選択麻痺ゼロ
+                <div class="pt-4 border-t border-brand-moss/40 text-xs font-bold text-brand-forest flex items-center gap-1.5">
+                    <i class="fa-solid fa-check"></i>
+                    <span>思考コスト・選択麻痺ゼロ</span>
                 </div>
             </div>
 
             <!-- Pillar 2 -->
-            <div class="bg-white border-2 border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-5 shadow-xs transition duration-300 flex flex-col justify-between">
+            <div class="bg-white border border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-6 shadow-xs transition duration-300 flex flex-col justify-between">
                 <div class="space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FFF2EE] text-brand-terracotta text-2xl flex items-center justify-center">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-terracotta/10 flex items-center justify-center text-brand-terracotta text-xl">
                         <i class="fa-solid fa-wand-magic-sparkles"></i>
                     </div>
-                    <span class="text-xs font-black text-brand-terracotta uppercase tracking-wider block">アプローチ 02</span>
-                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
-                        AIチャット診断と<br>健康的な食生活
-                    </h3>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        ユーザーの直感的な気分や、その日のプチ不調（食欲不振、疲労感など）に寄り添う対話型のレシピ処方システム。単に料理を提案するだけでなく、その身体のサインに効く地方の機能性食材（伝統野菜など）を自然なコンポーネントとして組み込むことで、ユーザーの自炊動線の中に健康的な食生活を無理なく定着させる。
+                    <div class="space-y-1">
+                        <span class="text-xs font-bold text-brand-terracotta tracking-wider uppercase block">Approach 02</span>
+                        <h3 class="text-lg font-bold text-brand-charcoal">AIチャット健康処方</h3>
+                    </div>
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        その日の気分やプチ不調（疲労や食欲不振など）に合わせて、身体に効く地方の機能性食材を取り入れた献立を対話形式で自然に提案・処方します。
                     </p>
                 </div>
-                <div class="pt-4 border-t border-brand-moss/40 text-[11px] font-bold text-brand-terracotta">
-                    ✓ プチ不調に効く伝統食材処方
+                <div class="pt-4 border-t border-brand-moss/40 text-xs font-bold text-brand-terracotta flex items-center gap-1.5">
+                    <i class="fa-solid fa-check"></i>
+                    <span>プチ不調に効く伝統食材処方</span>
                 </div>
             </div>
 
             <!-- Pillar 3 -->
-            <div class="bg-white border-2 border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-5 shadow-xs transition duration-300 flex flex-col justify-between">
+            <div class="bg-white border border-brand-moss hover:border-brand-forest/40 rounded-3xl p-8 space-y-6 shadow-xs transition duration-300 flex flex-col justify-between">
                 <div class="space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-[#F4EFE6] text-[#A66E38] text-2xl flex items-center justify-center">
+                    <div class="w-12 h-12 rounded-2xl bg-[#A66E38]/10 flex items-center justify-center text-[#A66E38] text-xl">
                         <i class="fa-solid fa-dice"></i>
                     </div>
-                    <span class="text-xs font-black text-[#A66E38] uppercase tracking-wider block">アプローチ 03</span>
-                    <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
-                        ガチャレシピ ――<br>偶然の出合い
-                    </h3>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        日々の献立のマンネリ化というペインを解消するため、ゲーム化を取り入れた探索型アプローチ。時間帯や人数を指定してガチャを回すだけで、普段の買い物では選ばないような「未知の地方食材」を用いた驚きのあるレシピを提案。エンタメ性をフックに、地方の生産者と都市の食卓の偶発的なマッチングを創出する。
+                    <div class="space-y-1">
+                        <span class="text-xs font-bold text-[#A66E38] tracking-wider uppercase block">Approach 03</span>
+                        <h3 class="text-lg font-bold text-brand-charcoal">ガチャで偶然の出合い</h3>
+                    </div>
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        人数や時間帯を指定して回すだけで、普段選ばない地方の旬食材を用いた驚きのある献立を提案。ゲーム感覚で献立マンネリを打破し、産地との出会いを創出します。
                     </p>
                 </div>
-                <div class="pt-4 border-t border-brand-moss/40 text-[11px] font-bold text-[#A66E38]">
-                    ✓ 献立マンネリをゲーム感覚で突破
+                <div class="pt-4 border-t border-brand-moss/40 text-xs font-bold text-[#A66E38] flex items-center gap-1.5">
+                    <i class="fa-solid fa-check"></i>
+                    <span>献立マンネリを楽しく突破</span>
                 </div>
             </div>
         </div>
@@ -549,98 +474,92 @@
                 Unique UI/UX Design
             </span>
             <h2 class="text-3xl lg:text-4xl font-black text-brand-charcoal">
-                ユーザーを「行動」に導く独自UI/UXの特徴
+                行動を後押しする、3つの独自体験設計
             </h2>
             <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
-                単なるECやレシピサイトにとどまらない、地方の風土と都市の日常をシームレスに結びつける3大UI体験設計。
+                食材の背景を知り、迷わず買い、日常の中で自然に地方を応援できる仕組みをデザインしました。
             </p>
         </div>
 
-        <!-- 3 Major Application UI/UX Features -->
+        <!-- 3 Feature Cards -->
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm flex flex-col justify-between">
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-6 shadow-sm flex flex-col justify-between">
                 <div class="space-y-4">
                     <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
                         <i class="fa-solid fa-map-location-dot"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
-                        地図から「産地と食材のストーリー」認知
+                        地図探索と産地ストーリー
                     </h3>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        日本地図UIを採用し、視覚的な楽しさと直感的な操作性を両立。ユーザーはエリアを探索する感覚で、各地域の隠れた名産品や旬の食材を発見できる。
-                    </p>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        食材の詳細画面で「農家からのメッセージ」や「風土のこだわり」を可視化。これにより、スーパーの棚では「見えなかった産地や生産者の顔」が日常の食卓と地続きで繋がり、見慣れない野菜に対する「どう扱えばいいか分からない」という心理的ハードルをクリアにする。
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        日本列島マップをタップして各地の旬を発見。生産者のこだわりやメッセージを可視化し、見慣れない食材への心理的ハードルをクリアにします。
                     </p>
                 </div>
-                <div class="pt-4 border-t border-brand-moss/50 text-[11px] font-bold text-brand-forest">
-                    <i class="fa-solid fa-compass mr-1"></i>日本列島方格UI & 生産者の顔
+                <div class="pt-4 border-t border-brand-moss/50 text-xs font-bold text-brand-forest flex items-center gap-1.5">
+                    <i class="fa-solid fa-compass"></i>
+                    <span>日本列島方格UI & 生産者の顔</span>
                 </div>
             </div>
 
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm flex flex-col justify-between">
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-6 shadow-sm flex flex-col justify-between">
                 <div class="space-y-4">
                     <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
-                        <i class="fa-solid fa-gift"></i>
+                        <i class="fa-solid fa-sliders"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
-                        決済直前の「直感型ふるさと納税」切り替え
+                        決済直前のワンタップ納税切り替え
                     </h3>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        わざわざ専用サイトで返礼品を探す必要はありません。購入手続きの直前に、カート内の食材が「ふるさと納税バージョン」に対応しているかをシステムが自動検知。
-                    </p>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        ワンタップで返礼品へと切り替えられるため、年末に「本当に欲しいものがない」と悩むことなく、日々の買い物の延長線上でスマートに制度を活用できます。
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        専用サイトでの返礼品探しは不要。カート内の食材がふるさと納税に対応しているかを自動検知し、ワンタップで返礼品版へ切り替え可能です。
                     </p>
                 </div>
-                <div class="pt-4 border-t border-brand-moss/50 text-[11px] font-bold text-brand-forest">
-                    <i class="fa-solid fa-sliders mr-1"></i>無感ふるさと納税・ワンタップスライド
+                <div class="pt-4 border-t border-brand-moss/50 text-xs font-bold text-brand-forest flex items-center gap-1.5">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>無感ふるさと納税スライド</span>
                 </div>
             </div>
 
-            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-4 shadow-sm flex flex-col justify-between">
+            <div class="bg-brand-cream border border-brand-moss rounded-3xl p-8 space-y-6 shadow-sm flex flex-col justify-between">
                 <div class="space-y-4">
                     <div class="w-12 h-12 rounded-2xl bg-brand-forest/10 flex items-center justify-center text-brand-forest text-xl">
-                        <i class="fa-solid fa-users"></i>
+                        <i class="fa-solid fa-arrows-rotate"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-charcoal leading-snug">
-                        コミュニティと新たな食の発見
+                        購入履歴と連動するコミュニティ
                     </h3>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        公式や他のユーザーが投稿した人気レシピの閲覧・検索にとどまらず、自身が創作したレシピも手軽に投稿できるインタラクティブな共有プラットフォーム。
-                    </p>
-                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
-                        さらに、ユーザーの「直近の購入履歴」と連動し、過去に買った食材で作れるレシピを自動でレコメンドする機能を搭載。コミュニティの活性化だけでなく、食材の使い切りやリピート購入を促すUXの循環を生み出す。
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        レシピの投稿・閲覧だけでなく、過去に買った食材で作れるメニューを自動レコメンド。食材の使い切りと継続的なリピート循環を生み出します。
                     </p>
                 </div>
-                <div class="pt-4 border-t border-brand-moss/50 text-[11px] font-bold text-brand-forest">
-                    <i class="fa-solid fa-repeat mr-1"></i>横スクロール購入トレイ & リピート循環
+                <div class="pt-4 border-t border-brand-moss/50 text-xs font-bold text-brand-forest flex items-center gap-1.5">
+                    <i class="fa-solid fa-repeat"></i>
+                    <span>横スクロール購入トレイ & リピート循環</span>
                 </div>
             </div>
         </div>
 
         <!-- Behavioral UX Principles Strip -->
-        <div class="bg-white border border-brand-moss/60 rounded-3xl p-6 sm:p-8 space-y-4">
+        <div class="bg-white border border-brand-moss/60 rounded-3xl p-8 space-y-4">
             <h4 class="text-xs font-black text-brand-forest uppercase tracking-widest text-center">
                 行動経済学・ナッジ理論に基づく3つのUX原則
             </h4>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2 text-center sm:text-left">
                 <div class="border-b md:border-b-0 md:border-r border-brand-moss/50 pb-4 md:pb-0 md:pr-4 space-y-1.5">
-                    <span class="text-xs font-bold text-brand-charcoal block">① レシピ構造化による選択麻痺の解消</span>
-                    <p class="text-[11px] text-brand-charcoal/60 leading-relaxed">
-                        食材単体ではなくメニュー単位でパック化することで、献立決定から購買までの認知負荷を最小化。
+                    <span class="text-sm font-bold text-brand-charcoal block">1. 選択麻痺の解消</span>
+                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                        献立単位でパック化し、食材選びから購入までの認知負荷を最小化。
                     </p>
                 </div>
                 <div class="border-b md:border-b-0 md:border-r border-brand-moss/50 pb-4 md:pb-0 md:pr-4 space-y-1.5">
-                    <span class="text-xs font-bold text-brand-charcoal block">② ワンタップ置換による心理的安全性の担保</span>
-                    <p class="text-[11px] text-brand-charcoal/60 leading-relaxed">
-                        見慣れない伝統野菜も定番野菜へ即時スライド置換可能とし、「失敗したくない」心理的障壁を払拭。
+                    <span class="text-sm font-bold text-brand-charcoal block">2. 心理的安全の担保</span>
+                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                        未知の地方食材も定番野菜へ即時スライド置換可能とし、失敗の不安を払拭。
                     </p>
                 </div>
                 <div class="space-y-1.5">
-                    <span class="text-xs font-bold text-brand-charcoal block">③ 決済直前介入による制度活用の日常化</span>
-                    <p class="text-[11px] text-brand-charcoal/60 leading-relaxed">
-                        日常の買い物カートからふるさと納税へスムーズに接続し、年末駆け込み依存を自律的に解消。
+                    <span class="text-sm font-bold text-brand-charcoal block">3. 制度活用の日常化</span>
+                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                        日常の買い物カートからふるさと納税へ接続し、年末駆け込み依存を解消。
                     </p>
                 </div>
             </div>
@@ -852,19 +771,19 @@
                                     <h4 class="text-xs font-black text-brand-charcoal/80 uppercase">カテゴリ別に探す</h4>
                                     <div class="grid grid-cols-2 gap-2 text-xs">
                                         <button onclick="gachaWithCategory('和食')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
-                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🌾</span>
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs text-brand-forest"><i class="fa-solid fa-bowl-rice"></i></span>
                                             <span class="text-[11px] font-bold text-brand-charcoal">農家伝承の和食</span>
                                         </button>
                                         <button onclick="gachaWithCategory('洋風')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
-                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🍝</span>
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs text-brand-terracotta"><i class="fa-solid fa-utensils"></i></span>
                                             <span class="text-[11px] font-bold text-brand-charcoal">お洒落な洋風</span>
                                         </button>
                                         <button onclick="gachaWithCategory('酒の肴')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
-                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🍶</span>
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs text-[#A66E38]"><i class="fa-solid fa-wine-glass"></i></span>
                                             <span class="text-[11px] font-bold text-brand-charcoal">10分で作る酒肴</span>
                                         </button>
                                         <button onclick="gachaWithCategory('無農薬')" class="bg-white border border-brand-moss hover:border-brand-forest/40 p-2.5 rounded-xl text-left flex items-center gap-2 transition shadow-xs">
-                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs">🥗</span>
+                                            <span class="w-6 h-6 rounded-lg bg-[#F4E8D8]/50 flex items-center justify-center text-xs text-brand-forest"><i class="fa-solid fa-seedling"></i></span>
                                             <span class="text-[11px] font-bold text-brand-charcoal">無農薬レシピ</span>
                                         </button>
                                     </div>
@@ -1355,7 +1274,7 @@
                                     <div class="space-y-2">
                                         <div class="flex justify-between items-center bg-brand-cream border border-brand-moss/50 p-2 rounded-xl text-[10px]">
                                             <div class="flex items-center space-x-2">
-                                                <span>🍅</span>
+                                                <span class="w-6 h-6 rounded-lg bg-[#FAF4ED] text-brand-terracotta flex items-center justify-center text-xs"><i class="fa-solid fa-utensils"></i></span>
                                                 <div>
                                                     <span class="font-bold text-brand-charcoal block">極甘トマトと糸島豆腐の冷奴</span>
                                                     <span class="text-[8px] text-brand-charcoal/40">お気に入り: 24件</span>
@@ -1365,7 +1284,7 @@
                                         </div>
                                         <div class="flex justify-between items-center bg-brand-cream border border-brand-moss/50 p-2 rounded-xl text-[10px]">
                                             <div class="flex items-center space-x-2">
-                                                <span>🥬</span>
+                                                <span class="w-6 h-6 rounded-lg bg-[#EAF4EF] text-brand-forest flex items-center justify-center text-xs"><i class="fa-solid fa-seedling"></i></span>
                                                 <div>
                                                     <span class="font-bold text-brand-charcoal block">糸島つぼみ菜の焦がしバター醤油</span>
                                                     <span class="text-[8px] text-brand-charcoal/40">最終保存: 2日前</span>
@@ -1421,7 +1340,7 @@
                                         <p id="detail-nutrition" class="text-brand-charcoal/70 text-[11px]">アミノ酸の一種「GABA」が豊富。血圧降下やリラックス効果、胃腸の調子を調えるサポートに。</p>
                                     </div>
                                     <div class="bg-brand-moss/30 p-3 rounded-xl space-y-1 border border-brand-moss/60">
-                                        <span class="block font-bold text-brand-forest text-[11px]">👨‍🌾 生産者からのメッセージ</span>
+                                        <span class="block font-bold text-brand-forest text-xs flex items-center gap-1.5"><i class="fa-solid fa-user-pen"></i> 生産者からのメッセージ</span>
                                         <p id="detail-farmer-msg" class="text-brand-charcoal/80 text-[11px] italic">「糸島のきれいな水と、減農薬にこだわって丁寧に育てました。」</p>
                                     </div>
                                 </div>
@@ -1554,15 +1473,15 @@
                                     </h4>
                                     <div class="grid grid-cols-3 gap-1.5 pt-1 text-[9px] font-bold">
                                         <button onclick="sendFarmerStamp('みずみずしい！')" class="border border-brand-moss hover:border-brand-terracotta p-2 rounded-xl text-center hover:bg-brand-moss/20 transition">
-                                            <span class="block text-base">🥬</span>
+                                            <span class="block text-base text-brand-forest"><i class="fa-solid fa-leaf"></i></span>
                                             <span>みずみずしい！</span>
                                         </button>
                                         <button onclick="sendFarmerStamp('味が濃い！')" class="border border-brand-moss hover:border-brand-terracotta p-2 rounded-xl text-center hover:bg-brand-moss/20 transition">
-                                            <span class="block text-base">🍅</span>
+                                            <span class="block text-base text-brand-terracotta"><i class="fa-solid fa-utensils"></i></span>
                                             <span>味が濃い！</span>
                                         </button>
                                         <button onclick="sendFarmerStamp('また買うよ！')" class="border border-brand-moss hover:border-brand-terracotta p-2 rounded-xl text-center hover:bg-brand-moss/20 transition">
-                                            <span class="block text-base">👨‍🌾</span>
+                                            <span class="block text-base text-brand-forest"><i class="fa-solid fa-heart"></i></span>
                                             <span>また買うよ！</span>
                                         </button>
                                     </div>
@@ -1604,19 +1523,19 @@
             title: "熊本デコポンと博多蕾菜のシャキシャキ極上サラダ",
             desc: "阿蘇の火山灰土壌が育んだ甘酸っぱいデコポンと、シャキシャキした博多つぼみ菜による、疲れた身体と胃腸を調えるAI処方薬膳風サラダです。",
             ingredients: [
-                { id: "ing_tsubomina", name: "博多つぼみ菜 (蕾菜)", cate: "野菜", origin: "福岡県糸島市", price: 380, icon: "🥬", image: "assets/images/tsubomina.png", desc: "アミノ酸の「GABA」が豊富で、血圧降下や精神安定を助ける春の伝統野菜です。サッと茹でて食感を楽しんで。", msg: "糸島の肥沃な大地で育てました。今しか採れない極上つぼみ菜です！", replacement: [
+                { id: "ing_tsubomina", name: "博多つぼみ菜 (蕾菜)", cate: "野菜", origin: "福岡県糸島市", price: 380, image: "assets/images/tsubomina.png", desc: "アミノ酸の「GABA」が豊富で、血圧降下や精神安定を助ける春の伝統野菜です。サッと茹でて食感を楽しんで。", msg: "糸島の肥沃な大地で育てました。今しか採れない極上つぼみ菜です！", replacement: [
                     { name: "糸島有機ブロッコリー", price: 290, origin: "福岡県" },
                     { name: "朝採りアスパラガス", price: 350, origin: "佐賀県" }
                 ]},
-                { id: "ing_decopon", name: "熊本みすみデコポン", cate: "果物", origin: "熊本県宇城市", price: 580, icon: "🍊", image: "assets/images/decopon.png", desc: "豊富なビタミンC and クエン酸。さわやかな甘みが疲労回復を強力にサポート。", msg: "有明海の潮風と太陽をたくさん浴びて、糖度限界まで高めました！", replacement: [
+                { id: "ing_decopon", name: "熊本みすみデコポン", cate: "果物", origin: "熊本県宇城市", price: 580, image: "assets/images/decopon.png", desc: "豊富なビタミンC and クエン酸。さわやかな甘みが疲労回復を強力にサポート。", msg: "有明海の潮風と太陽をたくさん浴びて、糖度限界まで高めました！", replacement: [
                     { name: "博多あまおう苺", price: 680, origin: "福岡県" },
                     { name: "甘夏みかん", price: 320, origin: "熊本県" }
                 ]},
-                { id: "ing_pork", name: "十勝ハーブポーク (極薄豚肉)", cate: "肉", origin: "北海道十勝", price: 980, icon: "🥓", image: "assets/images/pork.png", desc: "ビタミンB1が極めて豊富。さわやかなデコポンソースと合わせることで、驚きの柔らかさと疲労回復を両立。", msg: "十勝の天然ハーブで育った健康な豚です。脂身の甘みが格別ですよ。", replacement: [
+                { id: "ing_pork", name: "十勝ハーブポーク (極薄豚肉)", cate: "肉", origin: "北海道十勝", price: 980, image: "assets/images/pork.png", desc: "ビタミンB1が極めて豊富。さわやかなデコポンソースと合わせることで、驚きの柔らかさと疲労回復を両立。", msg: "十勝の天然ハーブで育った健康な豚です。脂身の甘みが格別ですよ。", replacement: [
                     { name: "華味鳥 ささみスライス", price: 650, origin: "佐賀県" },
                     { name: "糸島産大豆の厚揚げ豆腐", price: 220, origin: "福岡県" }
                 ]},
-                { id: "ing_dressing", name: "糸島ゆずポン酢（生醤油ベース）", cate: "調味料", origin: "福岡県糸島市", price: 510, icon: "🍶", image: "assets/images/yuzu_ponzu.png", desc: "生搾りゆず果汁をたっぷり使った、無添加ポン酢しょうゆ。", msg: "伝統の木桶で1年かけて醸造した生醤油に、糸島産の青ゆずを搾りました。", replacement: [
+                { id: "ing_dressing", name: "糸島ゆずポン酢（生醤油ベース）", cate: "調味料", origin: "福岡県糸島市", price: 510, image: "assets/images/yuzu_ponzu.png", desc: "生搾りゆず果汁をたっぷり使った、無添加ポン酢しょうゆ。", msg: "伝統の木桶で1年かけて醸造した生醤油に、糸島産の青ゆずを搾りました。", replacement: [
                     { name: "無添加ごまドレッシング", price: 420, origin: "熊本県" }
                 ]}
             ]
@@ -1625,13 +1544,13 @@
             title: "高知四万十川の鮎と春野菜の香ばしアヒージョ",
             desc: "四万十川の豊かなコケを食べて育った極上の川鮎を、香ばしいニンニクオイルと、歯触りのよい旬のアスパラガス、原木しいたけでじっくり煮込んだ大人のごちそうレシピ。",
             ingredients: [
-                { id: "ing_ayu", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, icon: "🐟", desc: "清流四万十の香り高き鮎。内臓のほのかな苦味が、地産の春野菜の甘さを最大限引き立てます。", msg: "四万十川の伝統的な友釣りで、1尾ずつ丁寧に釣り上げました。香りが違います！", replacement: [
+                { id: "ing_ayu", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, desc: "清流四万十の香り高き鮎。内臓のほのかな苦味が、地産の春野菜の甘さを最大限引き立てます。", msg: "四万十川の伝統的な友釣りで、1尾ずつ丁寧に釣り上げました。香りが違います！", replacement: [
                     { name: "糸島サワラ切身", price: 850, origin: "福岡県" }
                 ]},
-                { id: "ing_asparagus", name: "朝採りアスパラガス", cate: "野菜", origin: "佐賀県唐津市", price: 350, icon: "🎋", desc: "アミノ酸の一種「アスパラギン酸」が、新陈代谢を活発にしスタミナを回復。", msg: "早朝のまだ涼しいうちに1本ずつ手作業で収穫しています。根元まで柔らかです。", replacement: [
+                { id: "ing_asparagus", name: "朝採りアスパラガス", cate: "野菜", origin: "佐賀県唐津市", price: 350, desc: "アミノ酸の一種「アスパラギン酸」が、新陈代谢を活発にしスタミナを回復。", msg: "早朝のまだ涼しいうちに1本ずつ手作業で収穫しています。根元まで柔らかです。", replacement: [
                     { name: "博多つぼみ菜 (蕾菜)", price: 380, origin: "福岡県" }
                 ]},
-                { id: "ing_shiitake", name: "原木栽培どんこ椎茸", cate: "野菜", origin: "大分県由布市", price: 480, icon: "🍄", desc: "肉厚で濃厚な旨味が特徴。オイルを吸うことで旨味がじわっと口に広がります。", msg: "くぬぎの原木を使って、自然に近い状態で育てました。香りと食感に自信あり！", replacement: [
+                { id: "ing_shiitake", name: "原木栽培どんこ椎茸", cate: "野菜", origin: "大分県由布市", price: 480, desc: "肉厚で濃厚な旨味が特徴。オイルを吸うことで旨味がじわっと口に広がります。", msg: "くぬぎの原木を使って、自然に近い状態で育てました。香りと食感に自信あり！", replacement: [
                     { name: "糸島舞茸", price: 300, origin: "福岡県" }
                 ]}
             ]
@@ -1645,10 +1564,10 @@
             origin: "福岡県糸島市",
             image: "assets/images/recipe_tomato_pasta.png",
             ingredients: [
-                { id: "feat_tomato", name: "糸島産濃厚完熟トマト (4玉)", cate: "特選野菜", origin: "福岡県糸島市", price: 420, icon: "🍅", rating: "4.9", image: "assets/images/recipe_tomato_pasta.png", desc: "自然熟成で糖度を高めた甘みたっぷりの濃厚トマト。", msg: "ソースにすると旨味がジュワッと凝縮されます！", replacement: [] },
-                { id: "feat_pasta", name: "糸島手延べもちもち生パスタ麺", cate: "主食", origin: "福岡県糸島市", price: 380, icon: "🍝", rating: "4.8", desc: "福岡県産小麦100%使用。ソースが絡む絶妙なコシ。", msg: "茹で時間3分で極上のアルデンテになります。", replacement: [] },
-                { id: "feat_basil", name: "糸島有機生バジル＆EXVオリーブオイル", cate: "調味料", origin: "福岡県糸島市", price: 410, icon: "🌿", rating: "4.7", desc: "摘みたてバジルの鮮烈な香りと最高級オリーブオイル。", msg: "仕上げにひと回しして豊かな香りをお楽しみください。", replacement: [] },
-                { id: "feat_salt", name: "糸島またいちの塩 (結晶塩)", cate: "調味料", origin: "福岡県糸島市", price: 220, icon: "🧂", rating: "4.8", desc: "立体塩田でじっくり天日濃縮した旨み塩。", msg: "塩ひとつでパスタ全体の味がキュッと引き締まります。", replacement: [] }
+                { id: "feat_tomato", name: "糸島産濃厚完熟トマト (4玉)", cate: "特選野菜", origin: "福岡県糸島市", price: 420, rating: "4.9", image: "assets/images/recipe_tomato_pasta.png", desc: "自然熟成で糖度を高めた甘みたっぷりの濃厚トマト。", msg: "ソースにすると旨味がジュワッと凝縮されます！", replacement: [] },
+                { id: "feat_pasta", name: "糸島手延べもちもち生パスタ麺", cate: "主食", origin: "福岡県糸島市", price: 380, rating: "4.8", desc: "福岡県産小麦100%使用。ソースが絡む絶妙なコシ。", msg: "茹で時間3分で極上のアルデンテになります。", replacement: [] },
+                { id: "feat_basil", name: "糸島有機生バジル＆EXVオリーブオイル", cate: "調味料", origin: "福岡県糸島市", price: 410, rating: "4.7", desc: "摘みたてバジルの鮮烈な香りと最高級オリーブオイル。", msg: "仕上げにひと回しして豊かな香りをお楽しみください。", replacement: [] },
+                { id: "feat_salt", name: "糸島またいちの塩 (結晶塩)", cate: "調味料", origin: "福岡県糸島市", price: 220, rating: "4.8", desc: "立体塩田でじっくり天日濃縮した旨み塩。", msg: "塩ひとつでパスタ全体の味がキュッと引き締まります。", replacement: [] }
             ]
         },
         "tokachi_pork": {
@@ -1657,9 +1576,9 @@
             origin: "北海道帯広市",
             image: "assets/images/recipe_pork_shogayaki.png",
             ingredients: [
-                { id: "feat_pork", name: "十勝ハーブポーク極薄スライス (300g)", cate: "特選肉", origin: "北海道十勝", price: 980, icon: "🥓", rating: "4.9", image: "assets/images/pork.png", desc: "ハーブ飼育で脂の融点が低く、口どけと甘みが最高峰。", msg: "サッと強火で両面を焼くだけで、極上の柔らかさに！", replacement: [] },
-                { id: "feat_ginger", name: "高知土佐有機栽培 囲い生姜", cate: "香味野菜", origin: "高知県香美市", price: 320, icon: "🫚", rating: "4.8", desc: "熟成させた生姜ならではの深みある辛みと豊かな芳香。", msg: "皮ごとすりおろして使うのが一番香り高いですよ！", replacement: [] },
-                { id: "feat_onion", name: "北海道北見産新たまねぎ (3玉)", cate: "野菜", origin: "北海道北見市", price: 260, icon: "🧅", rating: "4.7", desc: "日照時間の長さが育んだ、甘みが際立つ北の大地の玉ねぎ。", msg: "お肉と一緒に炒めて甘辛タレを吸わせてください。", replacement: [] }
+                { id: "feat_pork", name: "十勝ハーブポーク極薄スライス (300g)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", image: "assets/images/pork.png", desc: "ハーブ飼育で脂の融点が低く、口どけと甘みが最高峰。", msg: "サッと強火で両面を焼くだけで、極上の柔らかさに！", replacement: [] },
+                { id: "feat_ginger", name: "高知土佐有機栽培 囲い生姜", cate: "香味野菜", origin: "高知県香美市", price: 320, rating: "4.8", desc: "熟成させた生姜ならではの深みある辛みと豊かな芳香。", msg: "皮ごとすりおろして使うのが一番香り高いですよ！", replacement: [] },
+                { id: "feat_onion", name: "北海道北見産新たまねぎ (3玉)", cate: "野菜", origin: "北海道北見市", price: 260, rating: "4.7", desc: "日照時間の長さが育んだ、甘みが際立つ北の大地の玉ねぎ。", msg: "お肉と一緒に炒めて甘辛タレを吸わせてください。", replacement: [] }
             ]
         },
         "sudachi_onigiri": {
@@ -1668,9 +1587,9 @@
             origin: "徳島県神山町",
             image: "assets/images/recipe_sudachi_onigiri.png",
             ingredients: [
-                { id: "feat_sudachi", name: "徳島神山もぎたて露地すだち (4個入)", cate: "果実", origin: "徳島県神山町", price: 350, icon: "🍋", rating: "4.9", desc: "爽快な酸味とビタミンCがギュッと詰まった旬のすだち。", msg: "焼きあがった熱々のおにぎりにキュッと搾ってどうぞ！", replacement: [] },
-                { id: "feat_katsuobushi", name: "枕崎産一本釣り本枯節 削り粉", cate: "乾物", origin: "鹿児島県枕崎市", price: 420, icon: "🐟", rating: "4.9", desc: "伝統カビ付け製法で半年熟成させた芳醇な最高級鰹節。", msg: "ご飯の中にも外側にもたっぷりまぶして香ばしく！", replacement: [] },
-                { id: "feat_rice", name: "魚沼産特別栽培コシヒカリ新米 (1kg)", cate: "主食", origin: "新潟県魚沼市", price: 580, icon: "🍙", rating: "4.8", desc: "雪解け水で育った粒立ちと甘みが際立つプレミアム米。", msg: "少し固めに炊いて香ばしく焼き上げてください。", replacement: [] }
+                { id: "feat_sudachi", name: "徳島神山もぎたて露地すだち (4個入)", cate: "果実", origin: "徳島県神山町", price: 350, rating: "4.9", desc: "爽快な酸味とビタミンCがギュッと詰まった旬のすだち。", msg: "焼きあがった熱々のおにぎりにキュッと搾ってどうぞ！", replacement: [] },
+                { id: "feat_katsuobushi", name: "枕崎産一本釣り本枯節 削り粉", cate: "乾物", origin: "鹿児島県枕崎市", price: 420, rating: "4.9", desc: "伝統カビ付け製法で半年熟成させた芳醇な最高級鰹節。", msg: "ご飯の中にも外側にもたっぷりまぶして香ばしく！", replacement: [] },
+                { id: "feat_rice", name: "魚沼産特別栽培コシヒカリ新米 (1kg)", cate: "主食", origin: "新潟県魚沼市", price: 580, rating: "4.8", desc: "雪解け水で育った粒立ちと甘みが際立つプレミアム米。", msg: "少し固めに炊いて香ばしく焼き上げてください。", replacement: [] }
             ]
         },
         "itoshima_cold_shabu": {
@@ -1679,39 +1598,39 @@
             origin: "福岡県糸島市",
             image: "assets/images/itoshimapork_shabu.png",
             ingredients: [
-                { id: "feat_shabu_pork", name: "糸島豚しゃぶしゃぶ用薄切り (200g)", cate: "特選肉", origin: "福岡県糸島市", price: 980, icon: "🥓", rating: "4.9", image: "assets/images/pork.png", desc: "サッと湯通しするだけで上質な甘みが広がる極上豚肉。", msg: "お湯にくぐらせて自然に冷ますとふんわり仕上がります！", replacement: [] },
-                { id: "feat_tsubomi", name: "博多つぼみ菜 (蕾菜)", cate: "特選野菜", origin: "福岡県糸島市", price: 380, icon: "🥬", rating: "4.8", image: "assets/images/tsubomina.png", desc: "春を告げるシャキシャキ野菜。ほろ苦さがアクセント。", msg: "軽く塩茹でして冷しゃぶに添えてください！", replacement: [] },
-                { id: "feat_ponzu", name: "糸島ゆずポン酢（生醤油ベース）", cate: "特選調味料", origin: "福岡県糸島市", price: 510, icon: "🍶", rating: "4.7", image: "assets/images/yuzu_ponzu.png", desc: "生搾り青ゆずの爽やかな酸味と熟成醤油のまろやかさ。", msg: "食べる直前にたっぷりかけてお召し上がりください！", replacement: [] },
-                { id: "feat_cucumber", name: "糸島産有機栽培シャキシャキきゅうり", cate: "野菜", origin: "福岡県糸島市", price: 240, icon: "🥒", rating: "4.6", image: "assets/images/cucumber.png", desc: "みずみずしく歯切れの良い有機露地きゅうり。", msg: "千切りにして敷き詰めると清涼感が抜群です！", replacement: [] }
+                { id: "feat_shabu_pork", name: "糸島豚しゃぶしゃぶ用薄切り (200g)", cate: "特選肉", origin: "福岡県糸島市", price: 980, rating: "4.9", image: "assets/images/pork.png", desc: "サッと湯通しするだけで上質な甘みが広がる極上豚肉。", msg: "お湯にくぐらせて自然に冷ますとふんわり仕上がります！", replacement: [] },
+                { id: "feat_tsubomi", name: "博多つぼみ菜 (蕾菜)", cate: "特選野菜", origin: "福岡県糸島市", price: 380, rating: "4.8", image: "assets/images/tsubomina.png", desc: "春を告げるシャキシャキ野菜。ほろ苦さがアクセント。", msg: "軽く塩茹でして冷しゃぶに添えてください！", replacement: [] },
+                { id: "feat_ponzu", name: "糸島ゆずポン酢（生醤油ベース）", cate: "特選調味料", origin: "福岡県糸島市", price: 510, rating: "4.7", image: "assets/images/yuzu_ponzu.png", desc: "生搾り青ゆずの爽やかな酸味と熟成醤油のまろやかさ。", msg: "食べる直前にたっぷりかけてお召し上がりください！", replacement: [] },
+                { id: "feat_cucumber", name: "糸島産有機栽培シャキシャキきゅうり", cate: "野菜", origin: "福岡県糸島市", price: 240, rating: "4.6", image: "assets/images/cucumber.png", desc: "みずみずしく歯切れの良い有機露地きゅうり。", msg: "千切りにして敷き詰めると清涼感が抜群です！", replacement: [] }
             ]
         }
     };
 
     const PrefectureDatabase = {
         "福岡県": [
-            { name: "博多つぼみ菜 (蕾菜)", price: 380, rating: "4.8", icon: "🥬", image: "assets/images/tsubomina.png", desc: "福岡発の新しいお野菜、シャキシャキのほろ苦さ" },
-            { name: "博多あまおう苺", price: 680, rating: "4.9", icon: "🍓", image: "assets/images/amaou_strawberry.png", desc: "「あかい・まるい・おおきい・うまい」の代表格" },
-            { name: "糸島ゆずポン酢", price: 510, rating: "4.7", icon: "🍶", image: "assets/images/yuzu_ponzu.png", desc: "糸島産青ゆずをたっぷり使った芳醇ポン酢" }
+            { name: "博多つぼみ菜 (蕾菜)", price: 380, rating: "4.8", image: "assets/images/tsubomina.png", desc: "福岡発の新しいお野菜、シャキシャキのほろ苦さ" },
+            { name: "博多あまおう苺", price: 680, rating: "4.9", image: "assets/images/amaou_strawberry.png", desc: "「あかい・まるい・おおきい・うまい」の代表格" },
+            { name: "糸島ゆずポン酢", price: 510, rating: "4.7", image: "assets/images/yuzu_ponzu.png", desc: "糸島産青ゆずをたっぷり使った芳醇ポン酢" }
         ],
         "北海道": [
-            { name: "十勝ハーブポーク", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "ハーブで育った上品な肉質と甘い脂身" },
-            { name: "大粒ホタテ貝柱", price: 1400, rating: "4.8", icon: "🐚", image: "assets/images/hotate.png", desc: "オホーツク海で育った圧倒的な甘みと肉厚さ" },
-            { name: "完熟ゴールドラッシュ(トウモロコシ)", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "フルーツ並みに甘い、もぎたてとうもろこし" }
+            { name: "十勝ハーブポーク", price: 980, rating: "4.9", image: "assets/images/pork.png", desc: "ハーブで育った上品な肉質と甘い脂身" },
+            { name: "大粒ホタテ貝柱", price: 1400, rating: "4.8", image: "assets/images/hotate.png", desc: "オホーツク海で育った圧倒的な甘みと肉厚さ" },
+            { name: "完熟ゴールドラッシュ(トウモロコシ)", price: 280, rating: "4.6", image: "assets/images/corn.png", desc: "フルーツ並みに甘い、もぎたてとうもろこし" }
         ],
         "高知県": [
-            { name: "四万十川天然鮎 (2尾)", price: 1200, rating: "4.9", icon: "🐟", image: "assets/images/ayu.png", desc: "日本最後の清流から届く、体験したことのない川魚の香り" },
-            { name: "土佐のわら焼き戻り鰹（たたき）", price: 1580, rating: "4.9", icon: "🥩", image: "assets/images/katsuo.png", desc: "本格的な藁焼きの香ばしさと極上の脂のり" },
-            { name: "四万十原木キクラゲ", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "信じられないほどの極厚ぷるぷる食感" }
+            { name: "四万十川天然鮎 (2尾)", price: 1200, rating: "4.9", image: "assets/images/ayu.png", desc: "日本最後の清流から届く、体験したことのない川魚の香り" },
+            { name: "土佐のわら焼き戻り鰹（たたき）", price: 1580, rating: "4.9", image: "assets/images/katsuo.png", desc: "本格的な藁焼きの香ばしさと極上の脂のり" },
+            { name: "四万十原木キクラゲ", price: 450, rating: "4.5", image: "assets/images/kikurage.png", desc: "信じられないほどの極厚ぷるぷる食感" }
         ],
         "熊本県": [
-            { name: "熊本みすみデコポン", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーな果肉" },
-            { name: "阿蘇の大地赤牛ステーキ肉", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "アミノ酸たっぷりのヘルシーで旨味の強い赤身肉" },
-            { name: "湧水で育てたジャンボ舞茸", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "豊かな阿蘇の地下水で大きく育った、抜群の香り" }
+            { name: "熊本みすみデコポン", price: 580, rating: "4.8", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーな果肉" },
+            { name: "阿蘇の大地赤牛ステーキ肉", price: 2800, rating: "4.9", image: "assets/images/beef.png", desc: "アミノ酸たっぷりのヘルシーで旨味の強い赤身肉" },
+            { name: "湧水で育てたジャンボ舞茸", price: 390, rating: "4.6", image: "assets/images/maitake.png", desc: "豊かな阿蘇の地下水で大きく育った、抜群の香り" }
         ],
         "京都府": [
-            { name: "聖護院かぶら", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "きめ細かく絹のような美しさと深い甘み" },
-            { name: "宇治伝統 手摘み抹茶", price: 880, rating: "4.8", icon: "🍵", image: "assets/images/macha.png", desc: "お点前用の贅沢な香りと、上品な渋み" },
-            { name: "九条ねぎ (たっぷり束)", price: 320, rating: "4.6", icon: "🥬", image: "assets/images/kujonegi.png", desc: "じっくり育ち、甘くて柔らかい伝統京野菜" }
+            { name: "聖護院かぶら", price: 420, rating: "4.7", image: "assets/images/kabura.png", desc: "きめ細かく絹のような美しさと深い甘み" },
+            { name: "宇治伝統 手摘み抹茶", price: 880, rating: "4.8", image: "assets/images/macha.png", desc: "お点前用の贅沢な香りと、上品な渋み" },
+            { name: "九条ねぎ (たっぷり束)", price: 320, rating: "4.6", image: "assets/images/kujonegi.png", desc: "じっくり育ち、甘くて柔らかい伝統京野菜" }
         ]
     };
 
@@ -1887,7 +1806,7 @@
             
             const mediaHtml = ing.image 
                 ? `<div class="size-14 rounded-xl bg-[rgba(244,232,216,0.4)] overflow-hidden shrink-0 shadow-inner flex items-center justify-center"><img src="${ing.image}" class="w-full h-full object-cover"></div>`
-                : `<div class="size-14 rounded-xl bg-[rgba(244,232,216,0.5)] flex items-center justify-center text-2xl shrink-0 shadow-inner">${ing.icon || '🥬'}</div>`;
+                : `<div class="size-14 rounded-xl bg-[rgba(244,232,216,0.5)] flex items-center justify-center text-lg shrink-0 shadow-inner text-brand-forest"><i class="fa-solid fa-leaf"></i></div>`;
             
             const rating = ing.rating || (4.6 + (idx * 0.1)).toFixed(1);
             
@@ -1909,7 +1828,7 @@
                         </div>
                         <span class="block text-xs font-bold text-[#3d3229] truncate">${ing.name}</span>
                         <div class="flex items-center gap-1 text-[11px]">
-                            <span class="text-[#fc7153] font-bold">★</span>
+                            <i class="fa-solid fa-star text-[#fc7153] text-[9px]"></i>
                             <span class="text-[#fc7153] font-semibold">${rating}</span>
                             <span class="text-[#7d6f5f]">/ ¥${ing.price}</span>
                         </div>
@@ -1935,7 +1854,7 @@
         if (ing.image) {
             document.getElementById('detail-img-box').innerHTML = `<img src="${ing.image}" class="w-24 h-24 rounded-2xl object-cover shadow-md mx-auto">`;
         } else {
-            document.getElementById('detail-img-box').innerHTML = `<span class="text-5xl">${ing.icon}</span>`;
+            document.getElementById('detail-img-box').innerHTML = `<span class="text-4xl text-brand-forest"><i class="fa-solid fa-seedling"></i></span>`;
         }
 
         const sheet = document.getElementById('ingredient-detail-sheet');
@@ -2000,7 +1919,7 @@
         ing.name = selectedOpt.name;
         ing.price = selectedOpt.price;
         ing.origin = selectedOpt.origin;
-        ing.icon = "🔄"; 
+        ing.icon = "fa-solid fa-arrows-rotate"; 
 
         if (selectedOpt.name.includes("アスパラ")) ing.image = "assets/images/asparagus.png";
         else if (selectedOpt.name.includes("あまおう")) ing.image = "assets/images/amaou_strawberry.png";
@@ -2072,7 +1991,7 @@
             item.className = "flex items-center justify-between text-xs py-2.5 border-b border-brand-moss/40 last:border-0";
             const mediaHtml = ing.image 
                 ? `<img src="${ing.image}" class="w-full h-full object-cover">`
-                : `<span class="text-xl">${ing.icon || '🥬'}</span>`;
+                : `<div class="text-brand-forest text-base flex items-center justify-center w-full h-full"><i class="fa-solid fa-leaf"></i></div>`;
             item.innerHTML = `
                 <div class="flex items-center space-x-3 min-w-0 flex-1 pr-2">
                     <div class="size-11 rounded-xl bg-[rgba(244,232,216,0.4)] overflow-hidden shrink-0 shadow-inner flex items-center justify-center">${mediaHtml}</div>
@@ -2139,7 +2058,7 @@
             document.getElementById('checkout-furusato-total').innerText = `¥${fTotal}`;
             document.getElementById('checkout-final-pay').innerText = `¥${fTotal + 450}`;
             document.getElementById('checkout-tax-note').innerHTML = `
-                <span class="text-brand-forest font-bold block">✨ ふるさと納税が適用されました！</span>
+                <span class="text-brand-forest font-bold block flex items-center gap-1.5"><i class="fa-solid fa-circle-check"></i> ふるさと納税が適用されました！</span>
                 寄付金から実質2,000円を超える部分は、翌年の住民税や所得税から全額控除されます。実質負担¥2,000＋送料のみで楽しめます。
             `;
         } else {
@@ -2147,7 +2066,7 @@
             document.getElementById('checkout-furusato-total').innerText = "¥0";
             document.getElementById('checkout-final-pay').innerText = `¥${totalVal + 450}`;
             document.getElementById('checkout-tax-note').innerHTML = `
-                <span class="text-brand-terracotta font-bold block">⚠️ ふるさと納税は未適用です</span>
+                <span class="text-brand-terracotta font-bold block flex items-center gap-1.5"><i class="fa-solid fa-circle-exclamation"></i> ふるさと納税は未適用です</span>
                 この購入は通常の決済となり、翌年の住民税からの控除や税制優遇は受けられません。
             `;
         }
@@ -2235,7 +2154,7 @@
             card.className = "bg-white border border-brand-moss/60 rounded-[16px] p-3 shadow-xs hover:border-brand-forest/40 transition duration-200 flex items-center justify-between gap-3";
             const mediaHtml = item.image
                 ? `<img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">`
-                : `<span class="text-2xl">${item.icon || '🥬'}</span>`;
+                : `<div class="text-brand-forest text-base flex items-center justify-center w-full h-full"><i class="fa-solid fa-leaf"></i></div>`;
             card.innerHTML = `
                 <div class="relative rounded-[13px] bg-[rgba(244,232,216,0.5)] size-[62px] flex items-center justify-center overflow-hidden shrink-0 shadow-inner">
                     ${mediaHtml}
@@ -2244,7 +2163,7 @@
                     <h5 class="text-[#3d3229] font-bold text-[13px] leading-tight truncate">${item.name}</h5>
                     <p class="text-[#7d6f5f] text-[10px] leading-snug line-clamp-2 mt-0.5">${item.desc}</p>
                     <div class="flex items-center gap-1 mt-1 text-[11px]">
-                        <span class="text-[#fc7153] font-bold">★</span>
+                        <i class="fa-solid fa-star text-[#fc7153] text-[9px]"></i>
                         <span class="text-[#fc7153] font-semibold">${item.rating}</span>
                         <span class="text-[#7d6f5f]">/ ¥${item.price}</span>
                     </div>
@@ -2279,7 +2198,6 @@
                         origin: "福岡県糸島市",
                         price: 380,
                         rating: "4.8",
-                        icon: "🥬",
                         image: "assets/images/tsubomina.png",
                         desc: "アミノ酸のGABAが豊富で、ほんのり香る苦味とパリッとした歯ごたえが特徴の伝統春野菜。",
                         msg: "糸島の朝採りつぼみ菜を新鮮な状態でお届けします！",
@@ -2292,7 +2210,6 @@
                         origin: "福岡県糸島市",
                         price: 880,
                         rating: "4.9",
-                        icon: "🥓",
                         image: "assets/images/pork.png",
                         desc: "大自然で育った糸島豚は、脂身の雑味がなく上品な甘みが特徴です。",
                         msg: "つぼみ菜にぎゅっと巻きつけて焼くと、肉汁と野菜の旨味が溶け合いますよ！",
@@ -2305,7 +2222,6 @@
                         origin: "福岡県糸島市",
                         price: 220,
                         rating: "4.7",
-                        icon: "🧂",
                         desc: "玄界灘の海水を立体塩田でじっくり結晶化させた、旨味の強い最高品質天然塩。",
                         msg: "余計なタレは不要。この旨み塩をパラパラと振ってシンプルにお召し上がりください。",
                         replacement: [{ name: "普通塩コショウ", price: 100, origin: "一般流通" }]
@@ -2324,7 +2240,6 @@
                         origin: "福岡県八女市",
                         price: 680,
                         rating: "4.9",
-                        icon: "🍓",
                         image: "assets/images/amaou_strawberry.png",
                         desc: "「あ」かい・「ま」るい・「お」おきい・「う」まい、糖度の限界に挑む大粒プレミアム苺。",
                         msg: "甘みと酸味のバランスが抜群。サラダとしてオリーブオイルとも高相性です！",
@@ -2337,7 +2252,6 @@
                         origin: "福岡県糸島市",
                         price: 540,
                         rating: "4.8",
-                        icon: "🧀",
                         desc: "今朝搾りたての新鮮な牛乳を100%使用し、職人が練り上げたぷるぷるクリーミーな仕上がり。",
                         msg: "手で食べやすい大きさに優しくちぎって、いちごと盛り付けてください。",
                         replacement: [{ name: "国産市販モッツァレラ", price: 380, origin: "一般流通" }]
@@ -2349,7 +2263,6 @@
                         origin: "福岡県糸島市",
                         price: 720,
                         rating: "4.8",
-                        icon: "🍖",
                         desc: "じっくり乾燥熟成。程よい塩分があまおうの瑞々しい果肉の甘さを極限まで引き出します。",
                         msg: "カプレーゼの周りにふんわりとお皿に添えるように美しく飾ってね！",
                         replacement: [{ name: "通常スライスハム", price: 300, origin: "一般流通" }]
@@ -2368,7 +2281,6 @@
                         origin: "福岡県糸島市",
                         price: 510,
                         rating: "4.7",
-                        icon: "🍶",
                         image: "assets/images/yuzu_ponzu.png",
                         desc: "化学調味料・保存料不使用。生搾りのフレッシュな青ゆず果汁をふんだんに使用した芳醇ポン酢。",
                         msg: "木桶仕込みのコク醤油とゆずの爽快感が、お肉の美味しさを最大限引き立てます！",
@@ -2381,7 +2293,6 @@
                         origin: "福岡県糸島市",
                         price: 980,
                         rating: "4.9",
-                        icon: "🥓",
                         image: "assets/images/pork.png",
                         desc: "サッと湯通しするだけで、上質な脂が溶けて驚くほど柔らかくなるしゃぶしゃぶ専用肉。",
                         msg: "お湯に日本酒をひと回ししてサッと茹で、自然に冷ますと固くなりません！",
@@ -2394,7 +2305,6 @@
                         origin: "福岡県糸島市",
                         price: 240,
                         rating: "4.6",
-                        icon: "🥒",
                         image: "assets/images/cucumber.png",
                         desc: "みずみずしく、皮まで柔らかい有機きゅうり。千切りにして添えるのがおすすめ。",
                         msg: "このきゅうりのシャキシャキ食感が、冷しゃぶの素晴らしいアクセントになりますよ。",
@@ -2409,9 +2319,9 @@
                 recipeOrigin = "熊本県宇城市";
                 recipeHeroImg = "assets/images/decopon.png";
                 ingredientsList = [
-                    { id: "map_ing_deco", name: "熊本みすみデコポン", cate: "特選果物", origin: "熊本県宇城市", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーで濃厚な果肉。", msg: "薄皮をむいて、果肉を贅沢に盛り付けてください！", replacement: [] },
-                    { id: "map_ing_deco_beef", name: "阿蘇の大地赤牛ステーキ肉", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "アミノ酸豊富でヘルシーな阿蘇あか牛のロースト。", msg: "薄切りにしてデコポンと合わせると絶品です！", replacement: [] },
-                    { id: "map_ing_maitake", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "阿蘇の清冽な伏流水で育った驚きの芳香と食感。", msg: "サッとグリルしてサラダにトッピングしてね！", replacement: [] }
+                    { id: "map_ing_deco", name: "熊本みすみデコポン", cate: "特選果物", origin: "熊本県宇城市", price: 580, rating: "4.8", image: "assets/images/decopon.png", desc: "酸味と甘みの黄金比、ジューシーで濃厚な果肉。", msg: "薄皮をむいて、果肉を贅沢に盛り付けてください！", replacement: [] },
+                    { id: "map_ing_deco_beef", name: "阿蘇の大地赤牛ステーキ肉", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", image: "assets/images/beef.png", desc: "アミノ酸豊富でヘルシーな阿蘇あか牛のロースト。", msg: "薄切りにしてデコポンと合わせると絶品です！", replacement: [] },
+                    { id: "map_ing_maitake", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", image: "assets/images/maitake.png", desc: "阿蘇の清冽な伏流水で育った驚きの芳香と食感。", msg: "サッとグリルしてサラダにトッピングしてね！", replacement: [] }
                 ];
             } else if (item.name.includes("赤牛")) {
                 recipeTitle = "熊本阿蘇名物：「阿蘇赤牛ステーキとジャンボ舞茸の芳醇ソテー」";
@@ -2419,9 +2329,9 @@
                 recipeOrigin = "熊本県阿蘇市";
                 recipeHeroImg = "assets/images/beef.png";
                 ingredientsList = [
-                    { id: "map_ing_beef_main", name: "阿蘇の大地赤牛ステーキ肉 (250g)", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "噛むほどに旨味が溢れ出るヘルシーな赤身肉。", msg: "ミディアムレアに焼き上げるのが一番のおすすめ！", replacement: [] },
-                    { id: "map_ing_maitake_beef", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "阿蘇の地下水で大きく育った肉厚舞茸。", msg: "肉汁を吸わせるようにソテーしてください。", replacement: [] },
-                    { id: "map_ing_deco_garnish", name: "熊本みすみデコポン", cate: "特選果物", origin: "熊本県宇城市", price: 580, rating: "4.8", icon: "🍊", image: "assets/images/decopon.png", desc: "ステーキの爽やかな口直しに最適な完熟柑橘。", msg: "お肉の後にさっぱりとお楽しみください。", replacement: [] }
+                    { id: "map_ing_beef_main", name: "阿蘇の大地赤牛ステーキ肉 (250g)", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", image: "assets/images/beef.png", desc: "噛むほどに旨味が溢れ出るヘルシーな赤身肉。", msg: "ミディアムレアに焼き上げるのが一番のおすすめ！", replacement: [] },
+                    { id: "map_ing_maitake_beef", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", image: "assets/images/maitake.png", desc: "阿蘇の地下水で大きく育った肉厚舞茸。", msg: "肉汁を吸わせるようにソテーしてください。", replacement: [] },
+                    { id: "map_ing_deco_garnish", name: "熊本みすみデコポン", cate: "特選果物", origin: "熊本県宇城市", price: 580, rating: "4.8", image: "assets/images/decopon.png", desc: "ステーキの爽やかな口直しに最適な完熟柑橘。", msg: "お肉の後にさっぱりとお楽しみください。", replacement: [] }
                 ];
             } else {
                 recipeTitle = "南阿蘇の恵み：「湧水ジャンボ舞茸と地鶏の極上炊き込みご飯」";
@@ -2429,8 +2339,8 @@
                 recipeOrigin = "熊本県南阿蘇村";
                 recipeHeroImg = "assets/images/maitake.png";
                 ingredientsList = [
-                    { id: "map_ing_maitake_solo", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", icon: "🍄", image: "assets/images/maitake.png", desc: "阿蘇の湧水が育んだ豊かな香りとシャキッとした歯切れ。", msg: "手で大きめにほぐして炊飯器に入れると香りが格別！", replacement: [] },
-                    { id: "map_ing_beef_rice", name: "阿蘇の大地赤牛ステーキ肉", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", icon: "🥩", image: "assets/images/beef.png", desc: "赤牛の上品な牛脂がご飯全体にコクをプラス。", msg: "角切りにして一緒に炊き込んでください。", replacement: [] }
+                    { id: "map_ing_maitake_solo", name: "湧水で育てたジャンボ舞茸", cate: "特選野菜", origin: "熊本県南阿蘇村", price: 390, rating: "4.6", image: "assets/images/maitake.png", desc: "阿蘇の湧水が育んだ豊かな香りとシャキッとした歯切れ。", msg: "手で大きめにほぐして炊飯器に入れると香りが格別！", replacement: [] },
+                    { id: "map_ing_beef_rice", name: "阿蘇の大地赤牛ステーキ肉", cate: "特選肉", origin: "熊本県阿蘇市", price: 2800, rating: "4.9", image: "assets/images/beef.png", desc: "赤牛の上品な牛脂がご飯全体にコクをプラス。", msg: "角切りにして一緒に炊き込んでください。", replacement: [] }
                 ];
             }
         } else if (prefName === "高知県") {
@@ -2440,9 +2350,9 @@
                 recipeOrigin = "高知県四万十市";
                 recipeHeroImg = "assets/images/ayu.png";
                 ingredientsList = [
-                    { id: "map_ing_ayu", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, rating: "4.9", icon: "🐟", image: "assets/images/ayu.png", desc: "清流四万十の香り高き天然鮎。ふんわりとした白身の旨味。", msg: "オリーブオイルでじっくり煮込むと骨まで柔らか！", replacement: [] },
-                    { id: "map_ing_kikurage", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "極厚ぷるぷる食感。オイルの旨味をたっぷり吸い込みます。", msg: "水で戻して大きめにちぎってアヒージョに投入！", replacement: [] },
-                    { id: "map_ing_aspa", name: "朝採りアスパラガス", cate: "特選野菜", origin: "佐賀県唐津市", price: 350, rating: "4.7", icon: "🎋", image: "assets/images/asparagus.png", desc: "みずみずしく甘みのある旬のアスパラガス。", msg: "鮎の香ばしさとアスパラの甘みがベストマッチ！", replacement: [] }
+                    { id: "map_ing_ayu", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, rating: "4.9", image: "assets/images/ayu.png", desc: "清流四万十の香り高き天然鮎。ふんわりとした白身の旨味。", msg: "オリーブオイルでじっくり煮込むと骨まで柔らか！", replacement: [] },
+                    { id: "map_ing_kikurage", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", image: "assets/images/kikurage.png", desc: "極厚ぷるぷる食感。オイルの旨味をたっぷり吸い込みます。", msg: "水で戻して大きめにちぎってアヒージョに投入！", replacement: [] },
+                    { id: "map_ing_aspa", name: "朝採りアスパラガス", cate: "特選野菜", origin: "佐賀県唐津市", price: 350, rating: "4.7", image: "assets/images/asparagus.png", desc: "みずみずしく甘みのある旬のアスパラガス。", msg: "鮎の香ばしさとアスパラの甘みがベストマッチ！", replacement: [] }
                 ];
             } else if (item.name.includes("鰹")) {
                 recipeTitle = "土佐伝統：「土佐一本釣りわら焼き戻り鰹の極厚塩たたき」";
@@ -2450,8 +2360,8 @@
                 recipeOrigin = "高知県黒潮町";
                 recipeHeroImg = "assets/images/katsuo.png";
                 ingredientsList = [
-                    { id: "map_ing_katsuo", name: "土佐のわら焼き戻り鰹（たたき）", cate: "特選鮮魚", origin: "高知県黒潮町", price: 1580, rating: "4.9", icon: "🥩", image: "assets/images/katsuo.png", desc: "藁焼きの芳ばしさと極上の脂のりを持つ本場たたき。", msg: "厚さ1.5cmに豪快に切って塩とニンニクでどうぞ！", replacement: [] },
-                    { id: "map_ing_kikurage_side", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "ぷるぷる食感が箸休めの酢の物に最高。", msg: "さっと湯通ししてポン酢和えにするのがおすすめ！", replacement: [] }
+                    { id: "map_ing_katsuo", name: "土佐のわら焼き戻り鰹（たたき）", cate: "特選鮮魚", origin: "高知県黒潮町", price: 1580, rating: "4.9", image: "assets/images/katsuo.png", desc: "藁焼きの芳ばしさと極上の脂のりを持つ本場たたき。", msg: "厚さ1.5cmに豪快に切って塩とニンニクでどうぞ！", replacement: [] },
+                    { id: "map_ing_kikurage_side", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", image: "assets/images/kikurage.png", desc: "ぷるぷる食感が箸休めの酢の物に最高。", msg: "さっと湯通ししてポン酢和えにするのがおすすめ！", replacement: [] }
                 ];
             } else {
                 recipeTitle = "四万十清流仕立て：「四万十原木キクラゲと天然鮎の中華風卵とじ」";
@@ -2459,8 +2369,8 @@
                 recipeOrigin = "高知県四万十町";
                 recipeHeroImg = "assets/images/kikurage.png";
                 ingredientsList = [
-                    { id: "map_ing_kikurage_main", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", icon: "🍄", image: "assets/images/kikurage.png", desc: "原木栽培ならではの圧倒的な肉厚感と心地よい歯ごたえ。", msg: "火を通してもプルプルの弾力がそのまま残ります！", replacement: [] },
-                    { id: "map_ing_ayu_dashi", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, rating: "4.9", icon: "🐟", image: "assets/images/ayu.png", desc: "清流の天然鮎から出る極上の出汁。", msg: "身をほぐしてスープに溶け込ませて召し上がれ。", replacement: [] }
+                    { id: "map_ing_kikurage_main", name: "四万十原木キクラゲ", cate: "特選きのこ", origin: "高知県四万十町", price: 450, rating: "4.5", image: "assets/images/kikurage.png", desc: "原木栽培ならではの圧倒的な肉厚感と心地よい歯ごたえ。", msg: "火を通してもプルプルの弾力がそのまま残ります！", replacement: [] },
+                    { id: "map_ing_ayu_dashi", name: "四万十川天然鮎 (2尾)", cate: "鮮魚", origin: "高知県四万十市", price: 1200, rating: "4.9", image: "assets/images/ayu.png", desc: "清流の天然鮎から出る極上の出汁。", msg: "身をほぐしてスープに溶け込ませて召し上がれ。", replacement: [] }
                 ];
             }
         } else if (prefName === "北海道") {
@@ -2470,9 +2380,9 @@
                 recipeOrigin = "北海道オホーツク";
                 recipeHeroImg = "assets/images/hotate.png";
                 ingredientsList = [
-                    { id: "map_ing_hotate", name: "大粒ホタテ貝柱 (特大5玉)", cate: "特選海鮮", origin: "北海道オホーツク", price: 1400, rating: "4.8", icon: "🐚", image: "assets/images/hotate.png", desc: "圧倒的な甘みと肉厚さを持つオホーツクの恵み。", msg: "焼きすぎ厳禁！さっと両面を香ばしく焼いてね。", replacement: [] },
-                    { id: "map_ing_corn_side", name: "完熟ゴールドラッシュ(トウモロコシ)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "生でも甘いもぎたてとうもろこし。", msg: "ホタテと一緒にバターで炒めると最高です！", replacement: [] },
-                    { id: "map_ing_pork_side", name: "十勝ハーブポーク (スライス)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "ハーブ育ちのすっきりした甘い脂身。", msg: "ホタテに巻いて焼くアレンジも絶品ですよ！", replacement: [] }
+                    { id: "map_ing_hotate", name: "大粒ホタテ貝柱 (特大5玉)", cate: "特選海鮮", origin: "北海道オホーツク", price: 1400, rating: "4.8", image: "assets/images/hotate.png", desc: "圧倒的な甘みと肉厚さを持つオホーツクの恵み。", msg: "焼きすぎ厳禁！さっと両面を香ばしく焼いてね。", replacement: [] },
+                    { id: "map_ing_corn_side", name: "完熟ゴールドラッシュ(トウモロコシ)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", image: "assets/images/corn.png", desc: "生でも甘いもぎたてとうもろこし。", msg: "ホタテと一緒にバターで炒めると最高です！", replacement: [] },
+                    { id: "map_ing_pork_side", name: "十勝ハーブポーク (スライス)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", image: "assets/images/pork.png", desc: "ハーブ育ちのすっきりした甘い脂身。", msg: "ホタテに巻いて焼くアレンジも絶品ですよ！", replacement: [] }
                 ];
             } else if (item.name.includes("ゴールドラッシュ")) {
                 recipeTitle = "富良野の夏味：「完熟ゴールドラッシュの贅沢生とうもろこしご飯」";
@@ -2480,8 +2390,8 @@
                 recipeOrigin = "北海道富良野市";
                 recipeHeroImg = "assets/images/corn.png";
                 ingredientsList = [
-                    { id: "map_ing_corn_main", name: "完熟ゴールドラッシュ(トウモロコシ 2本)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "果汁が弾けるようなジューシーな甘み。", msg: "包丁で実をそぎ落とし、芯も一緒に入れて炊いてください！", replacement: [] },
-                    { id: "map_ing_hotate_rice", name: "大粒ホタテ貝柱", cate: "特選海鮮", origin: "北海道オホーツク", price: 1400, rating: "4.8", icon: "🐚", image: "assets/images/hotate.png", desc: "ホタテの旨味がご飯全体に染み渡ります。", msg: "仕上げにホタテをほぐして混ぜ合わせると贅沢！", replacement: [] }
+                    { id: "map_ing_corn_main", name: "完熟ゴールドラッシュ(トウモロコシ 2本)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", image: "assets/images/corn.png", desc: "果汁が弾けるようなジューシーな甘み。", msg: "包丁で実をそぎ落とし、芯も一緒に入れて炊いてください！", replacement: [] },
+                    { id: "map_ing_hotate_rice", name: "大粒ホタテ貝柱", cate: "特選海鮮", origin: "北海道オホーツク", price: 1400, rating: "4.8", image: "assets/images/hotate.png", desc: "ホタテの旨味がご飯全体に染み渡ります。", msg: "仕上げにホタテをほぐして混ぜ合わせると贅沢！", replacement: [] }
                 ];
             } else {
                 recipeTitle = "十勝平野の恵み：「十勝ハーブポークと完熟コーンの甘辛味噌炒め」";
@@ -2489,8 +2399,8 @@
                 recipeOrigin = "北海道十勝";
                 recipeHeroImg = "assets/images/pork.png";
                 ingredientsList = [
-                    { id: "map_ing_pork_main", name: "十勝ハーブポーク (300g)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", icon: "🥓", image: "assets/images/pork.png", desc: "上質な脂と赤身のバランスが完璧な十勝ブランド豚。", msg: "強火でさっと炒めて野菜と絡めてください！", replacement: [] },
-                    { id: "map_ing_corn_pork", name: "完熟ゴールドラッシュ(トウモロコシ)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", icon: "🌽", image: "assets/images/corn.png", desc: "もぎたての甘みが豚肉の旨味を引き立てます。", msg: "粒ごとたっぷり入れて炒め合わせてね！", replacement: [] }
+                    { id: "map_ing_pork_main", name: "十勝ハーブポーク (300g)", cate: "特選肉", origin: "北海道十勝", price: 980, rating: "4.9", image: "assets/images/pork.png", desc: "上質な脂と赤身のバランスが完璧な十勝ブランド豚。", msg: "強火でさっと炒めて野菜と絡めてください！", replacement: [] },
+                    { id: "map_ing_corn_pork", name: "完熟ゴールドラッシュ(トウモロコシ)", cate: "野菜", origin: "北海道富良野市", price: 280, rating: "4.6", image: "assets/images/corn.png", desc: "もぎたての甘みが豚肉の旨味を引き立てます。", msg: "粒ごとたっぷり入れて炒め合わせてね！", replacement: [] }
                 ];
             }
         } else if (prefName === "京都府") {
@@ -2500,9 +2410,9 @@
                 recipeOrigin = "京都府京都市";
                 recipeHeroImg = "assets/images/kabura.png";
                 ingredientsList = [
-                    { id: "map_ing_kabura", name: "聖護院かぶら (大玉 1個)", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "きめ細かく絹のような美しさと深い甘みを持つ伝統かぶ。", msg: "厚めに皮を剥いて、弱火でコトコト煮込んでください！", replacement: [] },
-                    { id: "map_ing_negi", name: "九条ねぎ (たっぷり束)", cate: "伝統京野菜", origin: "京都府宇治市", price: 320, rating: "4.6", icon: "🥬", image: "assets/images/kujonegi.png", desc: "じっくり育ち、甘くて柔らかい伝統の青ねぎ。", msg: "小口切りにして熱々のふろふきにたっぷりのせて！", replacement: [] },
-                    { id: "map_ing_macha_side", name: "宇治伝統 手摘み抹茶", cate: "特選茶", origin: "京都府宇治市", price: 880, rating: "4.8", icon: "🍵", image: "assets/images/macha.png", desc: "お点前用の贅沢な香りと上品な渋み。", msg: "食後に心落ち着く一服をお楽しみください。", replacement: [] }
+                    { id: "map_ing_kabura", name: "聖護院かぶら (大玉 1個)", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", image: "assets/images/kabura.png", desc: "きめ細かく絹のような美しさと深い甘みを持つ伝統かぶ。", msg: "厚めに皮を剥いて、弱火でコトコト煮込んでください！", replacement: [] },
+                    { id: "map_ing_negi", name: "九条ねぎ (たっぷり束)", cate: "伝統京野菜", origin: "京都府宇治市", price: 320, rating: "4.6", image: "assets/images/kujonegi.png", desc: "じっくり育ち、甘くて柔らかい伝統の青ねぎ。", msg: "小口切りにして熱々のふろふきにたっぷりのせて！", replacement: [] },
+                    { id: "map_ing_macha_side", name: "宇治伝統 手摘み抹茶", cate: "特選茶", origin: "京都府宇治市", price: 880, rating: "4.8", image: "assets/images/macha.png", desc: "お点前用の贅沢な香りと上品な渋み。", msg: "食後に心落ち着く一服をお楽しみください。", replacement: [] }
                 ];
             } else if (item.name.includes("抹茶")) {
                 recipeTitle = "宇治の雅び：「手摘み宇治抹茶と聖護院かぶらの濃厚和風リゾット」";
@@ -2510,8 +2420,8 @@
                 recipeOrigin = "京都府宇治市";
                 recipeHeroImg = "assets/images/macha.png";
                 ingredientsList = [
-                    { id: "map_ing_macha_main", name: "宇治伝統 手摘み抹茶 (30g缶)", cate: "特選茶", origin: "京都府宇治市", price: 880, rating: "4.8", icon: "🍵", image: "assets/images/macha.png", desc: "芳醇な香りと鮮やかな緑、上質な甘みを持つ宇治抹茶。", msg: "火を止める直前に溶いて混ぜ合わせると色鮮やか！", replacement: [] },
-                    { id: "map_ing_kabura_risotto", name: "聖護院かぶら", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "リゾットに柔らかな甘みと優しい食感を加えます。", msg: "角切りにして米と一緒に炒めて炊いてください。", replacement: [] }
+                    { id: "map_ing_macha_main", name: "宇治伝統 手摘み抹茶 (30g缶)", cate: "特選茶", origin: "京都府宇治市", price: 880, rating: "4.8", image: "assets/images/macha.png", desc: "芳醇な香りと鮮やかな緑、上質な甘みを持つ宇治抹茶。", msg: "火を止める直前に溶いて混ぜ合わせると色鮮やか！", replacement: [] },
+                    { id: "map_ing_kabura_risotto", name: "聖護院かぶら", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", image: "assets/images/kabura.png", desc: "リゾットに柔らかな甘みと優しい食感を加えます。", msg: "角切りにして米と一緒に炒めて炊いてください。", replacement: [] }
                 ];
             } else {
                 recipeTitle = "京の旬彩：「九条ねぎと地鶏の香ばし治部煮風煮込み」";
@@ -2519,8 +2429,8 @@
                 recipeOrigin = "京都府宇治市";
                 recipeHeroImg = "assets/images/kujonegi.png";
                 ingredientsList = [
-                    { id: "map_ing_negi_main", name: "九条ねぎ (たっぷり束)", cate: "伝統京野菜", origin: "京都府宇治市", price: 320, rating: "4.6", icon: "🥬", image: "assets/images/kujonegi.png", desc: "ぬめりと甘みが強く、加熱するととろける柔らかさに。", msg: "5cm幅に切って、最後にどっさり入れてさっと火を通して！", replacement: [] },
-                    { id: "map_ing_kabura_soup", name: "聖護院かぶら", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", icon: "🧅", image: "assets/images/kabura.png", desc: "出汁をたっぷり吸い込んだ聖護院かぶらのとろける味わい。", msg: "乱切りにして一緒にお鍋で煮込んでください。", replacement: [] }
+                    { id: "map_ing_negi_main", name: "九条ねぎ (たっぷり束)", cate: "伝統京野菜", origin: "京都府宇治市", price: 320, rating: "4.6", image: "assets/images/kujonegi.png", desc: "ぬめりと甘みが強く、加熱するととろける柔らかさに。", msg: "5cm幅に切って、最後にどっさり入れてさっと火を通して！", replacement: [] },
+                    { id: "map_ing_kabura_soup", name: "聖護院かぶら", cate: "伝統京野菜", origin: "京都府京都市", price: 420, rating: "4.7", image: "assets/images/kabura.png", desc: "出汁をたっぷり吸い込んだ聖護院かぶらのとろける味わい。", msg: "乱切りにして一緒にお鍋で煮込んでください。", replacement: [] }
                 ];
             }
         }
@@ -2672,22 +2582,22 @@
             <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
                 <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">64</span>
                 <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">提携地方自治体数</span>
-                <span class="text-[10px] text-brand-charcoal/50 block">北海道〜九州の全国展開</span>
+                <span class="text-xs text-brand-charcoal/60 block">北海道〜九州の全国展開</span>
             </div>
             <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
                 <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">850<span class="text-2xl font-bold">+</span></span>
                 <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">登録生産者・直売所数</span>
-                <span class="text-[10px] text-brand-charcoal/50 block">朝採れ直送ネットワーク</span>
+                <span class="text-xs text-brand-charcoal/60 block">朝採れ直送ネットワーク</span>
             </div>
             <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
                 <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-forest block">18.5<span class="text-2xl font-bold">万</span></span>
                 <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">月間自炊ユーザー数</span>
-                <span class="text-[10px] text-brand-charcoal/50 block">3ヶ月継続率 72.3%</span>
+                <span class="text-xs text-brand-charcoal/60 block">3ヶ月継続率 72.3%</span>
             </div>
             <div class="bg-white border-2 border-brand-moss rounded-3xl p-6 sm:p-8 text-center space-y-2 shadow-xs hover:border-brand-forest/40 transition">
                 <span class="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-terracotta block">+43.8<span class="text-2xl font-bold">%</span></span>
                 <span class="text-xs sm:text-sm font-bold text-brand-charcoal block">寄付転換率の向上</span>
-                <span class="text-[10px] text-brand-charcoal/50 block">年末集中から通年利用へ変容</span>
+                <span class="text-xs text-brand-charcoal/60 block">年末集中から通年利用へ変容</span>
             </div>
         </div>
 
@@ -2699,8 +2609,8 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="bg-white border border-brand-moss/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
                     <div class="flex items-center space-x-3">
-                        <span class="w-10 h-10 rounded-2xl bg-brand-forest/10 text-brand-forest flex items-center justify-center text-lg flex-shrink-0">
-                            🏛️
+                        <span class="w-10 h-10 rounded-2xl bg-brand-forest/10 text-brand-forest flex items-center justify-center text-base flex-shrink-0">
+                            <i class="fa-solid fa-landmark"></i>
                         </span>
                         <div>
                             <span class="text-xs font-bold text-brand-forest block">先行実証パートナー</span>
@@ -2714,8 +2624,8 @@
 
                 <div class="bg-white border border-brand-moss/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
                     <div class="flex items-center space-x-3">
-                        <span class="w-10 h-10 rounded-2xl bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center text-lg flex-shrink-0">
-                            🌾
+                        <span class="w-10 h-10 rounded-2xl bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center text-base flex-shrink-0">
+                            <i class="fa-solid fa-seedling"></i>
                         </span>
                         <div>
                             <span class="text-xs font-bold text-brand-terracotta block">産直供給パートナー</span>
@@ -2741,27 +2651,27 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
                 <!-- Phase 1 -->
                 <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
-                    <span class="text-[10px] bg-brand-forest text-white font-bold px-2.5 py-0.5 rounded-full uppercase">Phase 1（現在）</span>
-                    <h4 class="text-sm font-bold text-brand-charcoal">「レシピ駆動型ふるさと納税」実証基盤の確立</h4>
-                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                    <span class="text-xs bg-brand-forest text-white font-bold px-3 py-1 rounded-full uppercase">Phase 1（現在）</span>
+                    <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">「レシピ駆動型ふるさと納税」実証基盤の確立</h4>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
                         福岡・北海道・京都など先行自治体・JA直売所との実証実験。構造化カートとふるさと納税スライドのUX検証を完了。
                     </p>
                 </div>
 
                 <!-- Phase 2 -->
                 <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
-                    <span class="text-[10px] bg-brand-forest text-white font-bold px-2.5 py-0.5 rounded-full uppercase">Phase 2（2026後半）</span>
-                    <h4 class="text-sm font-bold text-brand-charcoal">全47都道府県の産直データベース・API統合</h4>
-                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                    <span class="text-xs bg-brand-forest text-white font-bold px-3 py-1 rounded-full uppercase">Phase 2（2026後半）</span>
+                    <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">全47都道府県の産直データベース・API統合</h4>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
                         全国の地方自治体ポータルおよび直売所在庫システムとのAPI連携を推進。地域特有の伝統野菜・機能性食材データを網羅化。
                     </p>
                 </div>
 
                 <!-- Phase 3 -->
                 <div class="bg-white rounded-2xl p-6 space-y-3 shadow-xs border border-brand-moss relative">
-                    <span class="text-[10px] bg-brand-terracotta text-white font-bold px-2.5 py-0.5 rounded-full uppercase">Phase 3（2027以降）</span>
-                    <h4 class="text-sm font-bold text-brand-charcoal">自律型ローカルフードエコシステムの全国標準化</h4>
-                    <p class="text-xs text-brand-charcoal/70 leading-relaxed">
+                    <span class="text-xs bg-brand-terracotta text-white font-bold px-3 py-1 rounded-full uppercase">Phase 3（2027以降）</span>
+                    <h4 class="text-sm sm:text-base font-bold text-brand-charcoal">自律型ローカルフードエコシステムの全国標準化</h4>
+                    <p class="text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed">
                         自治体公式食育DX・地域公共交通物流と連動。日常の買い物を通じた持続可能な地方創生インフラとして全国展開を本格化。
                     </p>
                 </div>
