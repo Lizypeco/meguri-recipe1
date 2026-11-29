@@ -73,27 +73,37 @@
             max-width: 100%;
         }
         #simulator-phone {
-            width: 418px !important;
-            min-width: 418px !important;
-            max-width: 418px !important;
-            height: 864px !important;
-            min-height: 864px !important;
-            max-height: 864px !important;
-            aspect-ratio: 418 / 864 !important;
+            width: 430px !important;
+            min-width: 430px !important;
+            max-width: 430px !important;
+            height: 884px !important;
+            min-height: 884px !important;
+            max-height: 884px !important;
+            aspect-ratio: 430 / 884 !important;
             flex-shrink: 0 !important;
             overflow: hidden !important;
             box-sizing: border-box !important;
+            padding: 14px !important;
+            border: 6px solid #262626 !important;
+            border-radius: 54px !important;
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            position: relative !important;
             box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
         }
         #app-container {
             width: 390px !important;
             min-width: 390px !important;
             max-width: 390px !important;
-            height: 836px !important;
-            min-height: 836px !important;
-            max-height: 836px !important;
+            height: 844px !important;
+            min-height: 844px !important;
+            max-height: 844px !important;
             overflow: hidden !important;
             box-sizing: border-box !important;
+            margin: 0 auto !important;
+            border-radius: 40px !important;
+            position: relative !important;
         }
         #screen-viewport {
             width: 390px !important;
@@ -2266,8 +2276,8 @@
         });
     }
 
-    const basePhoneWidth = 418;
-    const basePhoneHeight = 864;
+    const basePhoneWidth = 430;
+    const basePhoneHeight = 884;
 
     function adjustSimulatorScale() {
         const simulatorEl = document.getElementById('simulator-phone');
